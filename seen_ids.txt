@@ -47,10 +47,6 @@
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
  },
- "Line 1 Yonge-University: No serv": {
-  "desc": "Line 1 Yonge-University: No service between Bloor-Yonge and Union stations due to the power being shut off at track level. Thank you for your patience.",
-  "header": "Line 1 Yonge-University: No serv"
- },
  "Line 2 Bloor-Danforth: There is": {
   "desc": "There is no subway service on Line 2 Bloor-Danforth between Warden and Kennedy stations due to planned track work. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume November 30.",
   "header": "Line 2 Bloor-Danforth: There is"
