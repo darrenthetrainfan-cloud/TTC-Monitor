@@ -1,4 +1,8 @@
 {
+ "14 Glencairn: Detour eastbound v": {
+  "desc": "14 Glencairn: Detour eastbound via Chaplin Cres and Briar Hill Ave due to a collision.",
+  "header": "14 Glencairn: Detour eastbound v"
+ },
  "17 Birchmount: Detour northbound": {
   "desc": "17 Birchmount: Detour northbound via Mcnicoll Ave, Kennedy Rd and Steeles Ave E due to a collision.",
   "header": "17 Birchmount: Detour northbound"
