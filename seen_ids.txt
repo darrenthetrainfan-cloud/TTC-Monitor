@@ -31,6 +31,10 @@
   "desc": "510 Spadina: Detour southbound via College St, Bathurst St and Dundas St W while we deal with an operational problem.",
   "header": "510 Spadina: Detour southbound v"
  },
+ "53 Steeles East: Detour eastboun": {
+  "desc": "53 Steeles East: Detour eastbound via Abitibi Ave and Willowdale Ave due to a collision.",
+  "header": "53 Steeles East: Detour eastboun"
+ },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
