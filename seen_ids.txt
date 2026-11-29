@@ -15,10 +15,6 @@
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
  },
- "511 Bathurst: Detour southbound": {
-  "desc": "511 Bathurst: Detour southbound via King St W, Spadina Ave and Queens Quay W while we deal with an operational problem.",
-  "header": "511 Bathurst: Detour southbound"
- },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
@@ -30,6 +26,14 @@
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
+ },
+ "Dundas West: Elevator 8B2L out o": {
+  "desc": "Dundas West: Elevator out of service between concourse and Line 2 westbound platform due to a technical problem.",
+  "header": "Dundas West: Elevator 8B2L out o"
+ },
+ "Finch: Elevator 22Y4L out of ser": {
+  "desc": "Finch: Elevator out of service between Passenger Pick-up and Drop-off entrance and fares concourse due to a technical problem.",
+  "header": "Finch: Elevator 22Y4L out of ser"
  },
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
