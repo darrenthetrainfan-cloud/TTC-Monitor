@@ -7,6 +7,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "334 Eglinton: Detour via Rosemou": {
+  "desc": "334 Eglinton: Detour via Rosemount Ave, Bertrand Ave and Birchmount Rd due to a collision.",
+  "header": "334 Eglinton: Detour via Rosemou"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
