@@ -27,10 +27,6 @@
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
  },
- "Dundas West: Elevator 8B2L out o": {
-  "desc": "Dundas West: Elevator out of service between concourse and Line 2 westbound platform due to a technical problem.",
-  "header": "Dundas West: Elevator 8B2L out o"
- },
  "Finch: Elevator 22Y4L out of ser": {
   "desc": "Finch: Elevator out of service between Passenger Pick-up and Drop-off entrance and fares concourse due to a technical problem.",
   "header": "Finch: Elevator 22Y4L out of ser"
