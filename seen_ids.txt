@@ -15,6 +15,10 @@
   "desc": "305 Dundas: Detour westbound via Mccaul St, Queen St W and Spadina Ave due to a blocked track.",
   "header": "305 Dundas: Detour westbound via"
  },
+ "334 Eglinton: Detour westbound v": {
+  "desc": "334 Eglinton: Detour westbound via Rosemount Dr and Bertrand Ave due to a Toronto Police investigation.",
+  "header": "334 Eglinton: Detour westbound v"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
