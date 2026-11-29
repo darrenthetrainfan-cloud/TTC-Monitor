@@ -7,9 +7,9 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "334 Eglinton: Detour via Rosemou": {
-  "desc": "334 Eglinton: Detour via Rosemount Ave, Bertrand Ave and Birchmount Rd due to a collision.",
-  "header": "334 Eglinton: Detour via Rosemou"
+ "334 Eglinton: Detour westbound v": {
+  "desc": "334 Eglinton: Detour westbound via Rosemount Ave, Bertrand Ave and Birchmount Rd due to a collision.",
+  "header": "334 Eglinton: Detour westbound v"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -62,5 +62,9 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
+ },
+ "Wilson: Elevator 8S3L out of ser": {
+  "desc": "Wilson: Elevator out of service between concourse, lower bus platform and upper bus platform while we perform maintenance.",
+  "header": "Wilson: Elevator 8S3L out of ser"
  }
 }
