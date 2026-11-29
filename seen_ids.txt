@@ -1,12 +1,4 @@
 {
- "14 Glencairn: Detour eastbound v": {
-  "desc": "14 Glencairn: Detour eastbound via Chaplin Cres and Briar Hill Ave due to a collision.",
-  "header": "14 Glencairn: Detour eastbound v"
- },
- "17 Birchmount: Detour northbound": {
-  "desc": "17 Birchmount: Detour northbound via Mcnicoll Ave, Kennedy Rd and Steeles Ave E due to a collision.",
-  "header": "17 Birchmount: Detour northbound"
- },
  "29 Dufferin: Detour via Princes'": {
   "desc": "29 Dufferin: Detour via Princes' Boulevard, Upper Canada Dr and Manitoba Dr due to an event.",
   "header": "29 Dufferin: Detour via Princes'"
@@ -38,6 +30,10 @@
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
+ },
+ "53 Steeles East: Detour westboun": {
+  "desc": "53 Steeles East: Detour westbound via Hilda Ave and Moore Park Ave due to a collision.",
+  "header": "53 Steeles East: Detour westboun"
  },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
