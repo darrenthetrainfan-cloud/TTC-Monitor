@@ -35,6 +35,10 @@
   "desc": "53 Steeles East: Detour westbound via Hilda Ave and Moore Park Ave due to a collision.",
   "header": "53 Steeles East: Detour westboun"
  },
+ "60 Steeles West: Detour via Moor": {
+  "desc": "60 Steeles West: Detour via Moore Park Ave, Hilda Ave and Steeles Ave W due to a collision.",
+  "header": "60 Steeles West: Detour via Moor"
+ },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
@@ -46,6 +50,10 @@
  "82 Rosedale: Detour westbound vi": {
   "desc": "82 Rosedale: Detour westbound via Glen Rd, Elm Rd and Sherbourne St due to construction.",
   "header": "82 Rosedale: Detour westbound vi"
+ },
+ "960 Steeles West Express: Detour": {
+  "desc": "960 Steeles West Express: Detour via Moore Park Ave, Hilda Ave and Steeles Ave W due to a collision.",
+  "header": "960 Steeles West Express: Detour"
  },
  "Caledonia: Elevator ELV02-B out": {
   "desc": "Caledonia: Elevator out of service between Eglinton Avenue north side entrance and concourse due to a technical problem.",
