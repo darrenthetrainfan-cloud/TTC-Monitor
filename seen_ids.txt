@@ -7,10 +7,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "334 Eglinton: Detour westbound v": {
-  "desc": "334 Eglinton: Detour westbound via Rosemount Ave, Bertrand Ave and Birchmount Rd due to a collision.",
-  "header": "334 Eglinton: Detour westbound v"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -54,10 +50,6 @@
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
- },
- "Line 5 Eglinton: Delays westboun": {
-  "desc": "Line 5 Eglinton: Delays westbound at Birchmount station due to a TPS investigation. Shuttle buses are on the way. Thank you for your patience.",
-  "header": "Line 5 Eglinton: Delays westboun"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
