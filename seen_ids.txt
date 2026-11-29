@@ -32,7 +32,7 @@
   "header": "53 Steeles East: Detour via Maxo"
  },
  "53 Steeles East: Detour westboun": {
-  "desc": "53 Steeles East: Detour westbound via Hilda Ave and Moore Park Ave due to a collision.",
+  "desc": "53 Steeles East: Detour westbound via Willowdale Ave and Madawaska Ave due to a collision.",
   "header": "53 Steeles East: Detour westboun"
  },
  "60 Steeles West: Detour via Moor": {
