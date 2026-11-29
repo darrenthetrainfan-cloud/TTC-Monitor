@@ -19,6 +19,10 @@
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
  },
+ "505 Dundas: Detour via Parliamen": {
+  "desc": "505 Dundas: Detour via Parliament St, King St E and Spadina Ave due to police activity.",
+  "header": "505 Dundas: Detour via Parliamen"
+ },
  "506 Carlton: Detour eastbound vi": {
   "desc": "506 Carlton: Detour eastbound via Church St, King St E and Parliament St due to police activity.",
   "header": "506 Carlton: Detour eastbound vi"
