@@ -1,7 +1,7 @@
 {
- "25 Don Mills: Detour via Bronoco": {
-  "desc": "25 Don Mills: Detour via Bronoco Ave and Don Mills Rd due to police activity.",
-  "header": "25 Don Mills: Detour via Bronoco"
+ "25 Don Mills: Detour southbound": {
+  "desc": "25 Don Mills: Detour southbound via Don Mills Rd, Overlea Blvd, Thorncliffe Ave, Overlea Blvd, Don Mills Rd, O'connor Dr and Broadview Ave due to police activity.",
+  "header": "25 Don Mills: Detour southbound"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
@@ -54,9 +54,5 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
- },
- "Wilson: Elevator 8S3L out of ser": {
-  "desc": "Wilson: Elevator out of service between concourse, lower bus platform and upper bus platform while we perform maintenance.",
-  "header": "Wilson: Elevator 8S3L out of ser"
  }
 }
