@@ -1,4 +1,8 @@
 {
+ "100 Flemingdon Park: Detour via": {
+  "desc": "100 Flemingdon Park: Detour via Don Mills Rd, Overlea Blvd, Thorncliffe Ave, Overlea Blvd, Don Mills Rd, Oconnor Dr and Broadview Ave due to police activity.",
+  "header": "100 Flemingdon Park: Detour via"
+ },
  "25 Don Mills: Detour southbound": {
   "desc": "25 Don Mills: Detour southbound via Don Mills Rd, Overlea Blvd, Thorncliffe Ave, Overlea Blvd, Don Mills Rd, O'connor Dr and Broadview Ave due to police activity.",
   "header": "25 Don Mills: Detour southbound"
