@@ -11,9 +11,9 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "40B Junction-Dundas West: No ser": {
-  "desc": "40B Junction-Dundas West: No service between Dundas St West at Runnymede Rd and St Clair Ave West at Jane St East Side due to an event.",
-  "header": "40B Junction-Dundas West: No ser"
+ "40 Junction-Dundas West: Delays": {
+  "desc": "40 Junction-Dundas West: Delays near St Clair Ave West at Jane St East Side due to an event.",
+  "header": "40 Junction-Dundas West: Delays"
  },
  "41 Keele: Detour northbound via": {
   "desc": "41 Keele: Detour northbound via Junction Rd and Old Weston Rd due to a collision.",
@@ -22,6 +22,14 @@
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
+ },
+ "501 Queen: Detour via Roncesvall": {
+  "desc": "501 Queen: Detour via Roncesvalles Ave, Howard Park Ave, Dundas St W and Bathurst St due to a collision.",
+  "header": "501 Queen: Detour via Roncesvall"
+ },
+ "504 King: Detour via Bathurst St": {
+  "desc": "504 King: Detour via Bathurst St, Dundas St W and Dundas West Station due to a collision.",
+  "header": "504 King: Detour via Bathurst St"
  },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
