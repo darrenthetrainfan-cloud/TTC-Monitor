@@ -1,12 +1,4 @@
 {
- "103 Mount Pleasant North: Detour": {
-  "desc": "103 Mount Pleasant North: Detour southbound via Blythwood Rd, Yonge St and Roehampton Ave due to a collision.",
-  "header": "103 Mount Pleasant North: Detour"
- },
- "103 Mount Pleasant North: Detour #2": {
-  "desc": "103 Mount Pleasant North: Detour northbound via Broadview Ave, Yonge St and 2a W Kingston Rd Ramp due to a collision.",
-  "header": "103 Mount Pleasant North: Detour"
- },
  "29 Dufferin: Detour via 2a W Kin": {
   "desc": "29 Dufferin: Detour via 2a W Kingston Rd Ramp, 2a W Kingston Rd Ramp and Manitoba Dr due to a blocked road.",
   "header": "29 Dufferin: Detour via 2a W Kin"
