@@ -11,6 +11,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "40B Junction-Dundas West: No ser": {
+  "desc": "40B Junction-Dundas West: No service between Dundas St West at Runnymede Rd and St Clair Ave West at Jane St East Side due to an event.",
+  "header": "40B Junction-Dundas West: No ser"
+ },
  "41 Keele: Detour northbound via": {
   "desc": "41 Keele: Detour northbound via Junction Rd and Old Weston Rd due to a collision.",
   "header": "41 Keele: Detour northbound via"
