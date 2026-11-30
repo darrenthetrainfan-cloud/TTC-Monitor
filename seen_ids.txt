@@ -15,10 +15,6 @@
   "desc": "40 Junction-Dundas West: Delays near St Clair Ave West at Jane St East Side due to an event.",
   "header": "40 Junction-Dundas West: Delays"
  },
- "41 Keele: Detour southbound via": {
-  "desc": "41 Keele: Detour southbound via Ingram Dr, Kincort St and Castlefield Ave due to a blocked road.",
-  "header": "41 Keele: Detour southbound via"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -54,6 +50,10 @@
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
+ },
+ "65 Parliament: Detour via Shuter": {
+  "desc": "65 Parliament: Detour via Shuter St, Sherbourne St and Gerrard St E due to a collision.",
+  "header": "65 Parliament: Detour via Shuter"
  },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
