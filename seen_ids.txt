@@ -1,4 +1,12 @@
 {
+ "103 Mount Pleasant North: Detour": {
+  "desc": "103 Mount Pleasant North: Detour southbound via Blythwood Rd, Yonge St and Roehampton Ave due to a collision.",
+  "header": "103 Mount Pleasant North: Detour"
+ },
+ "103 Mount Pleasant North: Detour #2": {
+  "desc": "103 Mount Pleasant North: Detour northbound via Broadview Ave, Yonge St and 2a W Kingston Rd Ramp due to a collision.",
+  "header": "103 Mount Pleasant North: Detour"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -30,10 +38,6 @@
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
- },
- "Finch: Elevator 22Y1L out of ser": {
-  "desc": "Finch: Elevator out of service between fares concourse and Line 1 centre platform while we perform maintenance.",
-  "header": "Finch: Elevator 22Y1L out of ser"
  },
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
