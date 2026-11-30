@@ -23,10 +23,6 @@
   "desc": "501 Queen: Detour via Roncesvalles Ave, Howard Park Ave, Dundas St W and Bathurst St due to a collision.",
   "header": "501 Queen: Detour via Roncesvall"
  },
- "504 King: Detour via Bathurst St": {
-  "desc": "504 King: Detour via Bathurst St, Dundas St W and Dundas West Station due to a collision.",
-  "header": "504 King: Detour via Bathurst St"
- },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
