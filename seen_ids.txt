@@ -39,6 +39,10 @@
   "desc": "506 Carlton: Detour eastbound via Church St, King St E, Queen St E and Broadview Ave due to a blocked track.",
   "header": "506 Carlton: Detour eastbound vi"
  },
+ "506 Carlton: Detour westbound vi": {
+  "desc": "506 Carlton: Detour westbound via Broadview Ave, Queen St W, King St W and Spadina Ave due to a blocked track.",
+  "header": "506 Carlton: Detour westbound vi"
+ },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
