@@ -31,6 +31,10 @@
   "desc": "95 York Mills: Delays eastbound from York Mills Rd at Bayview Ave to York Mills Rd at Don Mills Rd due to traffic congestion.",
   "header": "95 York Mills: Delays eastbound"
  },
+ "98 Willowdale-Senlac: Detour via": {
+  "desc": "98 Willowdale-Senlac: Detour via Ellerslie Ave, Cobden St and Horsham Ave due to a collision.",
+  "header": "98 Willowdale-Senlac: Detour via"
+ },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
