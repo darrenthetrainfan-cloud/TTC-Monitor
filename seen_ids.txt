@@ -27,10 +27,6 @@
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
  },
- "Eglinton: Elevator ELV02-B out o": {
-  "desc": "Eglinton: Elevator out of service between Line 5 platform, Line 5 concourse, and Line 1 platform due to a technical problem.",
-  "header": "Eglinton: Elevator ELV02-B out o"
- },
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
