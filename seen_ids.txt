@@ -35,6 +35,10 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "8 Broadview: Detour northbound v": {
+  "desc": "8 Broadview: Detour northbound via Pharmacy Ave, Nancy Ave and Herron Ave due to a collision.",
+  "header": "8 Broadview: Detour northbound v"
+ },
  "95 York Mills: Delays eastbound": {
   "desc": "95 York Mills: Delays eastbound from York Mills Rd at Bayview Ave to York Mills Rd at Don Mills Rd due to traffic congestion.",
   "header": "95 York Mills: Delays eastbound"
