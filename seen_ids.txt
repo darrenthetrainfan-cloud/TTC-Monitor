@@ -1,4 +1,8 @@
 {
+ "164 Castlefield: Detour via Cast": {
+  "desc": "164 Castlefield: Detour via Castlefield Ave and Strathnairn Ave due to a collision.",
+  "header": "164 Castlefield: Detour via Cast"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -46,6 +50,10 @@
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
+ },
+ "59 Maple Leaf: Detour via Keele": {
+  "desc": "59 Maple Leaf: Detour via Keele St, Lawrence Ave W and Culford Rd due to a blocked road.",
+  "header": "59 Maple Leaf: Detour via Keele"
  },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
