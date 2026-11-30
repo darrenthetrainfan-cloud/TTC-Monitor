@@ -1,8 +1,4 @@
 {
- "29 Dufferin: Delays between Duff": {
-  "desc": "29 Dufferin: Delays between Dufferin St at Bloor St West - Dufferin Station and Dufferin St at Lawrence Ave West North Side due to traffic congestion.",
-  "header": "29 Dufferin: Delays between Duff"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -14,10 +10,6 @@
  "40 Junction-Dundas West: Delays": {
   "desc": "40 Junction-Dundas West: Delays near St Clair Ave West at Jane St East Side due to an event.",
   "header": "40 Junction-Dundas West: Delays"
- },
- "41 Keele: Detour northbound via": {
-  "desc": "41 Keele: Detour northbound via Junction Rd and Old Weston Rd due to a collision.",
-  "header": "41 Keele: Detour northbound via"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -42,10 +34,6 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "929 Dufferin Express: Delays bet": {
-  "desc": "929 Dufferin Express: Delays between Dufferin St at Bloor St West - Dufferin Station and Dufferin St at Lawrence Ave West North Side due to traffic congestion.",
-  "header": "929 Dufferin Express: Delays bet"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
