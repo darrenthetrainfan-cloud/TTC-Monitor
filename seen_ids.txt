@@ -39,6 +39,10 @@
   "desc": "Leaside: Elevator out of service between Eglinton Avenue south side entrance and concourse while we perform maintenance. Elevator is expected to be back in service November 30, 2026.",
   "header": "Leaside: Elevator ELV03-C out of"
  },
+ "Line 1 Yonge-University: Delays": {
+  "desc": "Line 1 Yonge-University: Delays southbound at North York Centre station due to an emergency alarm on board a train. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Delays"
+ },
  "Line 2 Bloor-Danforth: There is": {
   "desc": "There is no subway service on Line 2 Bloor-Danforth between Warden and Kennedy stations due to planned track work. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume November 30.",
   "header": "Line 2 Bloor-Danforth: There is"
