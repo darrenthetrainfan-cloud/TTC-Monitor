@@ -27,14 +27,6 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
- "90 Vaughan: Detour northbound vi": {
-  "desc": "90 Vaughan: Detour northbound via St Clair Ave W, Oakwood Ave and Jesmond Ave due to a fire.",
-  "header": "90 Vaughan: Detour northbound vi"
- },
- "90 Vaughan: Detour southbound vi": {
-  "desc": "90 Vaughan: Detour southbound via Jesmond Ave, Oakwood Ave and St Clair Ave W due to a fire.",
-  "header": "90 Vaughan: Detour southbound vi"
- },
  "95 York Mills: Delays eastbound": {
   "desc": "95 York Mills: Delays eastbound from York Mills Rd at Bayview Ave to York Mills Rd at Don Mills Rd due to traffic congestion.",
   "header": "95 York Mills: Delays eastbound"
