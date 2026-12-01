@@ -43,10 +43,6 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
- "70 O'connor: Buses are not stopp": {
-  "desc": "70 O'connor: Bypass near Coxwell Ave at Danforth Ave while we respond to a security incident.",
-  "header": "70 O'connor: Buses are not stopp"
- },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
