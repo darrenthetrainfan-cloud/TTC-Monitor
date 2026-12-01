@@ -3,10 +3,6 @@
   "desc": "116 Morningside: Detour via Guildwood Pkwy, Poplar Rd and Gardentree St due to defective railway crossing arms.",
   "header": "116 Morningside: Detour via Guil"
  },
- "165 Weston Rd North: Detour west": {
-  "desc": "165 Weston Rd North: Detour westbound via King High Ave, Invermay Ave and Faywood Blvd due to a collision.",
-  "header": "165 Weston Rd North: Detour west"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
