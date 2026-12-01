@@ -1,6 +1,6 @@
 {
  "116 Morningside: Detour eastboun": {
-  "desc": "116 Morningside: Detour eastbound via Kingston Rd and Morningside Ave due to defective railway crossing arms.",
+  "desc": "116 Morningside: Detour eastbound via Guildwood Pkwy, Poplar Rd and Gardentree St due to defective railway crossing arms.",
   "header": "116 Morningside: Detour eastboun"
  },
  "116 Morningside: Detour westboun": {
@@ -34,6 +34,14 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
+ },
+ "924 Victoria Park Express: Detou": {
+  "desc": "924 Victoria Park Express: Detour northbound via Surrey Ave, Pharmacy Ave and Lawrence Ave E due to a collision.",
+  "header": "924 Victoria Park Express: Detou"
+ },
+ "924 Victoria Park Express: Detou #2": {
+  "desc": "924 Victoria Park Express: Detour northbound via Surrey Ave, Pharmacy Ave and Lawrence Ave E due to a collision.",
+  "header": "924 Victoria Park Express: Detou"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
