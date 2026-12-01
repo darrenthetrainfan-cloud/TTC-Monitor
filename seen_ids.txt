@@ -1,27 +1,7 @@
 {
- "101 Downsview Park: Buses are no": {
-  "desc": "101 Downsview Park: Bypass near Wilson Station at Bus Bay 7 while we respond to a security incident.",
-  "header": "101 Downsview Park: Buses are no"
- },
- "104 Faywood: Buses are not stopp": {
-  "desc": "104 Faywood: Bypass near Wilson Station at Bus Bay 7 while we respond to a security incident.",
-  "header": "104 Faywood: Buses are not stopp"
- },
  "116 Morningside: Detour via Guil": {
   "desc": "116 Morningside: Detour via Guildwood Pkwy, Poplar Rd and Gardentree St due to defective railway crossing arms.",
   "header": "116 Morningside: Detour via Guil"
- },
- "118 Thistle Down: Buses are not": {
-  "desc": "118 Thistle Down: Bypass near Wilson Station at Bus Bay 7 while we respond to a security incident.",
-  "header": "118 Thistle Down: Buses are not"
- },
- "119 Torbarrie: Buses are not sto": {
-  "desc": "119 Torbarrie: Bypass near Wilson Station at Bus Bay 7 while we respond to a security incident.",
-  "header": "119 Torbarrie: Buses are not sto"
- },
- "120 Calvington: Buses are not st": {
-  "desc": "120 Calvington: Bypass near Wilson Station at Bus Bay 7 while we respond to a security incident.",
-  "header": "120 Calvington: Buses are not st"
  },
  "131 Nugget: Detour westbound via": {
   "desc": "131 Nugget: Detour westbound via Lawrence Ave E, Midland Ave and Eglinton Ave E due to construction.",
@@ -30,22 +10,6 @@
  "134 Progress: Detour southbound": {
   "desc": "134 Progress: Detour southbound via Lawrence Ave E, Midland Ave and Eglinton Ave E due to construction.",
   "header": "134 Progress: Detour southbound"
- },
- "160 Bathurst North: Buses are no": {
-  "desc": "160 Bathurst North: Bypass near Wilson Station at Bus Bay 7 while we respond to a security incident.",
-  "header": "160 Bathurst North: Buses are no"
- },
- "165 Weston Rd North: Buses are n": {
-  "desc": "165 Weston Rd North: Bypass near Wilson Station at Bus Bay 7 while we respond to a security incident.",
-  "header": "165 Weston Rd North: Buses are n"
- },
- "184 Ancaster Park: Buses are not": {
-  "desc": "184 Ancaster Park: Bypass near Wilson Station at Bus Bay 7 while we respond to a security incident.",
-  "header": "184 Ancaster Park: Buses are not"
- },
- "29 Dufferin: Buses are not stopp": {
-  "desc": "29 Dufferin: Bypass near Wilson Station at Bus Bay 7 while we respond to a security incident.",
-  "header": "29 Dufferin: Buses are not stopp"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
@@ -78,18 +42,6 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "929 Dufferin Express: Buses are": {
-  "desc": "929 Dufferin Express: Bypass near Wilson Station at Bus Bay 7 while we respond to a security incident.",
-  "header": "929 Dufferin Express: Buses are"
- },
- "96 Wilson: Buses are not stoppin": {
-  "desc": "96 Wilson: Bypass near Wilson Station at Bus Bay 7 while we respond to a security incident.",
-  "header": "96 Wilson: Buses are not stoppin"
- },
- "996 Wilson Express: Buses are no": {
-  "desc": "996 Wilson Express: Bypass near Wilson Station at Bus Bay 7 while we respond to a security incident.",
-  "header": "996 Wilson Express: Buses are no"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
