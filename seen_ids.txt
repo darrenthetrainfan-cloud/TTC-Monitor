@@ -1,7 +1,43 @@
 {
+ "101 Downsview Park: Buses are no": {
+  "desc": "101 Downsview Park: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "101 Downsview Park: Buses are no"
+ },
+ "104 Faywood: Buses are not stopp": {
+  "desc": "104 Faywood: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "104 Faywood: Buses are not stopp"
+ },
  "116 Morningside: Detour via Guil": {
   "desc": "116 Morningside: Detour via Guildwood Pkwy, Poplar Rd and Gardentree St due to defective railway crossing arms.",
   "header": "116 Morningside: Detour via Guil"
+ },
+ "118 Thistle Down: Buses are not": {
+  "desc": "118 Thistle Down: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "118 Thistle Down: Buses are not"
+ },
+ "119 Torbarrie: Buses are not sto": {
+  "desc": "119 Torbarrie: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "119 Torbarrie: Buses are not sto"
+ },
+ "120 Calvington: Buses are not st": {
+  "desc": "120 Calvington: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "120 Calvington: Buses are not st"
+ },
+ "160 Bathurst North: Buses are no": {
+  "desc": "160 Bathurst North: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "160 Bathurst North: Buses are no"
+ },
+ "165 Weston Rd North: Buses are n": {
+  "desc": "165 Weston Rd North: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "165 Weston Rd North: Buses are n"
+ },
+ "184 Ancaster Park: Buses are not": {
+  "desc": "184 Ancaster Park: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "184 Ancaster Park: Buses are not"
+ },
+ "29 Dufferin: Buses are not stopp": {
+  "desc": "29 Dufferin: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "29 Dufferin: Buses are not stopp"
  },
  "29 Dufferin: Detour via Manitoba": {
   "desc": "29 Dufferin: Detour via Manitoba Dr due to construction.",
@@ -18,6 +54,14 @@
  "31 Routing": {
   "desc": "Effective 6 a.m., December 2, 31 Greenwood buses will resume regular routing via Greenwood, Queen, Leslie, Eastern in both directions.",
   "header": "31 Routing"
+ },
+ "329 Dufferin: Buses are not stop": {
+  "desc": "329 Dufferin: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "329 Dufferin: Buses are not stop"
+ },
+ "396 Wilson: Buses are not stoppi": {
+  "desc": "396 Wilson: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "396 Wilson: Buses are not stoppi"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -43,6 +87,18 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "929 Dufferin Express: Buses are": {
+  "desc": "929 Dufferin Express: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "929 Dufferin Express: Buses are"
+ },
+ "96 Wilson: Buses are not stoppin": {
+  "desc": "96 Wilson: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "96 Wilson: Buses are not stoppin"
+ },
+ "996 Wilson Express: Buses are no": {
+  "desc": "996 Wilson Express: Bypass near Wilson Station at Lower Platform Bus Bay 7 due to police activity.",
+  "header": "996 Wilson Express: Buses are no"
+ },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
@@ -51,9 +107,17 @@
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
  },
+ "Line 1 Yonge-University: Trains": {
+  "desc": "Line 1 Yonge-University: Bypass at Wilson station due to a TPS investigation. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Trains"
+ },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
+ },
+ "Line 5 Eglinton: No service betw": {
+  "desc": "Line 5 Eglinton: No service between Don Valley and Kennedy stations while the maintainer fixes a signal issue. Thank you for your patience. Line 5 is owned by Metrolinx, maintained by Crosslinx Transit Solutions Maintenance and proudly operated by the TTC.",
+  "header": "Line 5 Eglinton: No service betw"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
