@@ -1,8 +1,4 @@
 {
- "29 Dufferin: Detour northbound v": {
-  "desc": "29 Dufferin: Detour northbound via St Clair Ave W, Oakwood Ave and Eglinton Ave W due to a Toronto fire investigation.",
-  "header": "29 Dufferin: Detour northbound v"
- },
  "29C Dufferin: Detour via Manitob": {
   "desc": "29C Dufferin: Detour via Manitoba Dr due to a blocked road.",
   "header": "29C Dufferin: Detour via Manitob"
