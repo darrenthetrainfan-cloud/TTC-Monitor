@@ -1,4 +1,12 @@
 {
+ "116 Morningside: Detour eastboun": {
+  "desc": "116 Morningside: Detour eastbound via Kingston Rd and Morningside Ave due to defective railway crossing arms.",
+  "header": "116 Morningside: Detour eastboun"
+ },
+ "116 Morningside: Detour westboun": {
+  "desc": "116 Morningside: Detour westbound via Kingston Rd and Eglinton Ave E due to defective railway crossing arms.",
+  "header": "116 Morningside: Detour westboun"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
