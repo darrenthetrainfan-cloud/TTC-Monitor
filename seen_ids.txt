@@ -35,10 +35,6 @@
   "desc": "924 Victoria Park Express: Detour northbound via Surrey Ave, Pharmacy Ave and Lawrence Ave E due to a collision.",
   "header": "924 Victoria Park Express: Detou"
  },
- "924 Victoria Park Express: Detou #2": {
-  "desc": "924 Victoria Park Express: Detour northbound via Surrey Ave, Pharmacy Ave and Lawrence Ave E due to a collision.",
-  "header": "924 Victoria Park Express: Detou"
- },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
