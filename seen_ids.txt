@@ -3,6 +3,10 @@
   "desc": "116 Morningside: Detour via Guildwood Pkwy, Poplar Rd and Gardentree St due to defective railway crossing arms.",
   "header": "116 Morningside: Detour via Guil"
  },
+ "129 Mccowan North: No service be": {
+  "desc": "129 Mccowan North: No service between Kennedy Station at Bus Bay 15 (Platform B) and Lawrence East due to construction.",
+  "header": "129 Mccowan North: No service be"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -26,6 +30,10 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
+ },
+ "943 Kennedy Express: No service": {
+  "desc": "943 Kennedy Express: No service southbound from Kennedy Station at Bus Bay 15 (Platform B) to Lawrence East due to construction.",
+  "header": "943 Kennedy Express: No service"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
