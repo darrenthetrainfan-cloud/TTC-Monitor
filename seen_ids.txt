@@ -19,10 +19,6 @@
   "desc": "Effective 6 a.m., December 2, 31 Greenwood buses will resume regular routing via Greenwood, Queen, Leslie, Eastern in both directions.",
   "header": "31 Routing"
  },
- "48 Rathburn: Detour westbound vi": {
-  "desc": "48 Rathburn: Detour westbound via The Kingsway and Edenbridge Dr due to a collision.",
-  "header": "48 Rathburn: Detour westbound vi"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
