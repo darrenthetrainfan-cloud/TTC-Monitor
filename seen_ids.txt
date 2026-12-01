@@ -1,11 +1,7 @@
 {
- "116 Morningside: Detour eastboun": {
-  "desc": "116 Morningside: Detour eastbound via Guildwood Pkwy, Poplar Rd and Gardentree St due to defective railway crossing arms.",
-  "header": "116 Morningside: Detour eastboun"
- },
- "116 Morningside: Detour westboun": {
-  "desc": "116 Morningside: Detour westbound via Kingston Rd and Eglinton Ave E due to defective railway crossing arms.",
-  "header": "116 Morningside: Detour westboun"
+ "116 Morningside: Detour via Guil": {
+  "desc": "116 Morningside: Detour via Guildwood Pkwy, Poplar Rd and Gardentree St due to defective railway crossing arms.",
+  "header": "116 Morningside: Detour via Guil"
  },
  "24 Victoria Park: Detour northbo": {
   "desc": "24 Victoria Park: Detour northbound via Surrey Ave, Pharmacy Ave and Lawrence Ave E due to a collision.",
