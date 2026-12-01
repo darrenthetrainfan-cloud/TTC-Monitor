@@ -43,6 +43,10 @@
   "desc": "Leaside: Elevator out of service between Eglinton Avenue south side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 1, 2026.",
   "header": "Leaside: Elevator ELV03-C out of"
  },
+ "Line 1 Yonge-University: Delays": {
+  "desc": "Line 1 Yonge-University: Delays southbound at Highway 407 station due to an emergency alarm on board a train. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Delays"
+ },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
