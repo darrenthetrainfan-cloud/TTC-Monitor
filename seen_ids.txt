@@ -3,6 +3,10 @@
   "desc": "116 Morningside: Detour via Guildwood Pkwy, Poplar Rd and Gardentree St due to defective railway crossing arms.",
   "header": "116 Morningside: Detour via Guil"
  },
+ "22 Coxwell: No service between C": {
+  "desc": "22 Coxwell: No service between Coxwell Ave at Danforth Ave and Coxwell Ave at Danforth Ave while we respond to a security incident.",
+  "header": "22 Coxwell: No service between C"
+ },
  "29 Dufferin: Detour via Manitoba": {
   "desc": "29 Dufferin: Detour via Manitoba Dr due to construction.",
   "header": "29 Dufferin: Detour via Manitoba"
@@ -39,6 +43,10 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
+ "70 O'connor: Buses are not stopp": {
+  "desc": "70 O'connor: Bypass near Coxwell Ave at Danforth Ave while we respond to a security incident.",
+  "header": "70 O'connor: Buses are not stopp"
+ },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
@@ -50,6 +58,10 @@
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
+ },
+ "Line 2 Bloor-Danforth: No servic": {
+  "desc": "Line 2 Bloor-Danforth: No service between Broadview and Woodbine stations due to a security incident. Thank you for your patience.",
+  "header": "Line 2 Bloor-Danforth: No servic"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
