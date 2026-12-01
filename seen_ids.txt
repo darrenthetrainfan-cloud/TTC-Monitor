@@ -7,14 +7,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "37 Islington: Detour southbound": {
-  "desc": "37 Islington: Detour southbound via Dundas St W and Bloor St W due to construction.",
-  "header": "37 Islington: Detour southbound"
- },
- "50 Burnhamthorpe: Detour eastbou": {
-  "desc": "50 Burnhamthorpe: Detour eastbound via Burnhamthorpe Rd, Dundas St W and Bloor St W due to construction.",
-  "header": "50 Burnhamthorpe: Detour eastbou"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
