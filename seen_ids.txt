@@ -3,6 +3,18 @@
   "desc": "116 Morningside: Detour via Guildwood Pkwy, Poplar Rd and Gardentree St due to defective railway crossing arms.",
   "header": "116 Morningside: Detour via Guil"
  },
+ "149 Etobicoke-Bloor: Buses are n": {
+  "desc": "149 Etobicoke-Bloor: Bypass between Jane Station at Bus Bay 3 and Jane Station at Bus Bay 4 while we respond to a security incident.",
+  "header": "149 Etobicoke-Bloor: Buses are n"
+ },
+ "26 Dupont: Buses are not stoppin": {
+  "desc": "26 Dupont: Bypass between Jane Station at Bus Bay 3 and Jane Station at Bus Bay 4 while we respond to a security incident.",
+  "header": "26 Dupont: Buses are not stoppin"
+ },
+ "27 Jane South: Buses are not sto": {
+  "desc": "27 Jane South: Bypass between Jane Station at Bus Bay 3 and Jane Station at Bus Bay 4 while we respond to a security incident.",
+  "header": "27 Jane South: Buses are not sto"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -10,6 +22,10 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
+ },
+ "35 Jane: Buses are not stopping": {
+  "desc": "35 Jane: Bypass between Jane Station at Bus Bay 3 and Jane Station at Bus Bay 4 while we respond to a security incident.",
+  "header": "35 Jane: Buses are not stopping"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -23,9 +39,17 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
+ "55 Warren Park: Buses are not st": {
+  "desc": "55 Warren Park: Bypass between Jane Station at Bus Bay 3 and Jane Station at Bus Bay 4 while we respond to a security incident.",
+  "header": "55 Warren Park: Buses are not st"
+ },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
+ },
+ "935 Jane Express: Buses are not": {
+  "desc": "935 Jane Express: Bypass between Jane Station at Bus Bay 3 and Jane Station at Bus Bay 4 while we respond to a security incident.",
+  "header": "935 Jane Express: Buses are not"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
