@@ -11,6 +11,14 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "50 Burnhamthorpe: Detour eastbou": {
+  "desc": "50 Burnhamthorpe: Detour eastbound via Burnhamthorpe Rd, Dundas St W and Bloor St W due to construction.",
+  "header": "50 Burnhamthorpe: Detour eastbou"
+ },
+ "50 Burnhamthorpe: Detour eastbou #2": {
+  "desc": "50 Burnhamthorpe: Detour eastbound via Burnhamthorpe Rd, Dundas St W and Bloor St W due to construction.",
+  "header": "50 Burnhamthorpe: Detour eastbou"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -42,6 +50,10 @@
  "Leaside: Elevator ELV03-C out of": {
   "desc": "Leaside: Elevator out of service between Eglinton Avenue south side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 1, 2026.",
   "header": "Leaside: Elevator ELV03-C out of"
+ },
+ "Line 2 Bloor-Danforth: Delays ea": {
+  "desc": "Line 2 Bloor-Danforth: Delays eastbound at Donlands station due to a medical emergency. Thank you for your patience.",
+  "header": "Line 2 Bloor-Danforth: Delays ea"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
