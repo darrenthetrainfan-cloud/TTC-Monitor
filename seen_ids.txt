@@ -7,10 +7,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "334B Eglinton: Detour via Kingst": {
-  "desc": "334B Eglinton: Detour via Kingston Rd and Morningside Ave due to a blocked road.",
-  "header": "334B Eglinton: Detour via Kingst"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
