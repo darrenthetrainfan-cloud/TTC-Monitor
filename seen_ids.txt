@@ -3,10 +3,6 @@
   "desc": "116 Morningside: Detour via Guildwood Pkwy, Poplar Rd and Gardentree St due to defective railway crossing arms.",
   "header": "116 Morningside: Detour via Guil"
  },
- "19 Bay: Buses are not stopping n": {
-  "desc": "19 Bay: Bypass near Bay St at Cumberland St - Bay Station while we respond to a security incident.",
-  "header": "19 Bay: Buses are not stopping n"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -41,10 +37,6 @@
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
-  "header": "Line 2 Bloor-Danforth: Trains ar"
- },
- "Line 2 Bloor-Danforth: Trains ar #2": {
-  "desc": "Line 2 Bloor-Danforth: Bypass at Bay station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
  "Please look both ways": {
