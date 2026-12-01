@@ -39,6 +39,10 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
+ "73 Royal York: Detour southbound": {
+  "desc": "73 Royal York: Detour southbound via Eglinton Ave W and Royal York Rd due to a collision.",
+  "header": "73 Royal York: Detour southbound"
+ },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
