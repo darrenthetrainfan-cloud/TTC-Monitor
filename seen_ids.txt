@@ -11,6 +11,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "329 Dufferin: Detour southbound": {
+  "desc": "329 Dufferin: Detour southbound via Castlefield Ave, Roselawn Ave, Marlee Ave, Eglinton Ave W, Oakwood Ave and Rogers Rd due to a blocked road.",
+  "header": "329 Dufferin: Detour southbound"
+ },
  "334 Eglinton: Detour via Kingsto": {
   "desc": "334 Eglinton: Detour via Kingston Rd and Morningside Ave due to a blocked road.",
   "header": "334 Eglinton: Detour via Kingsto"
