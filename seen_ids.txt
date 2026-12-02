@@ -39,10 +39,6 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
- "54 Lawrence East: Detour westbou": {
-  "desc": "54 Lawrence East: Detour westbound via Pharmacy Ave, Janet Blvd and Victoria Park Ave due to a collision.",
-  "header": "54 Lawrence East: Detour westbou"
- },
  "62 Mortimer: Detour via Broadvie": {
   "desc": "62 Mortimer: Detour via Broadview Ave, Westwood Ave and Burley Ave due to police activity.",
   "header": "62 Mortimer: Detour via Broadvie"
