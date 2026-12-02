@@ -1,7 +1,7 @@
 {
- "116 Morningside: Detour via Guil": {
-  "desc": "116 Morningside: Detour via Guildwood Pkwy, Poplar Rd and Gardentree St due to defective railway crossing arms.",
-  "header": "116 Morningside: Detour via Guil"
+ "116 Morningside: Detour eastboun": {
+  "desc": "116 Morningside: Detour eastbound via Cumber Ave, Poplar Rd and Gardentree St due to defective railway crossing arms.",
+  "header": "116 Morningside: Detour eastboun"
  },
  "29C Dufferin: Detour via Manitob": {
   "desc": "29C Dufferin: Detour via Manitoba Dr due to construction.",
