@@ -55,9 +55,9 @@
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
- "Line 5 Eglinton: Delays eastboun": {
-  "desc": "Line 5 Eglinton: Delays eastbound at Aga Khan Park & Museum station due to an emergency alarm on board a train. Thank you for your patience.",
-  "header": "Line 5 Eglinton: Delays eastboun"
+ "Line 5 Eglinton: No service east": {
+  "desc": "Line 5 Eglinton: No service eastbound from Aga Khan Park & Museum to Sloane stations due to a medical emergency. Thank you for your patience.",
+  "header": "Line 5 Eglinton: No service east"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
