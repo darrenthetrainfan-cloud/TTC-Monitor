@@ -59,10 +59,6 @@
   "desc": "Donlands: Elevator out of service between Donlands Ave entrance, concourse and Line 2 eastbound platform while we perform maintenance.",
   "header": "Donlands: Elevator 9D1L out of s"
  },
- "Dundas West: Elevator 8B1L out o": {
-  "desc": "Dundas West: Elevator out of service between Dundas St W entrance and bus platform, concourse and Line 2 eastbound platform while we perform maintenance.",
-  "header": "Dundas West: Elevator 8B1L out o"
- },
  "Greenwood: Elevator 10D1L out of": {
   "desc": "Greenwood: Elevator out of service Street to Concourse to Line 2 Kennedy Platform while we perform maintenance.",
   "header": "Greenwood: Elevator 10D1L out of"
