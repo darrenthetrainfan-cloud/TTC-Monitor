@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour northbound via Whitehorse Rd and Kodiak Cres due to construction.",
   "header": "107 Alness-Chesswood: Detour nor"
  },
- "116 Morningside: Detour eastboun": {
-  "desc": "116 Morningside: Detour eastbound via Cumber Ave, Poplar Ave and Gardentree St due to construction.",
-  "header": "116 Morningside: Detour eastboun"
- },
  "160 Bathurst North: Detour north": {
   "desc": "160 Bathurst North: Detour northbound via Promenade Cir, E Promenade, Centre Ave and New Westminster Dr due to construction.",
   "header": "160 Bathurst North: Detour north"
