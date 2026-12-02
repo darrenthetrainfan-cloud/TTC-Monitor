@@ -35,6 +35,10 @@
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
  },
+ "52 Lawrence West: Detour eastbou": {
+  "desc": "52 Lawrence West: Detour eastbound via Marlee Ave, Glencairn Ave and Shermount Ave due to a collision.",
+  "header": "52 Lawrence West: Detour eastbou"
+ },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
@@ -42,6 +46,10 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
+ },
+ "952 Lawrence West Express: Detou": {
+  "desc": "952 Lawrence West Express: Detour eastbound via Marlee Ave, Glencairn Ave and Shermount Ave due to a collision.",
+  "header": "952 Lawrence West Express: Detou"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
