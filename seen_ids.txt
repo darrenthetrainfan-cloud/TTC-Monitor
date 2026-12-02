@@ -58,5 +58,9 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
+ },
+ "Wilson: Elevator 8S3L out of ser": {
+  "desc": "Wilson: Elevator out of service between concourse, lower bus platform and upper bus platform due to a technical problem.",
+  "header": "Wilson: Elevator 8S3L out of ser"
  }
 }
