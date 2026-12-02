@@ -19,10 +19,6 @@
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
- "501 Queen: No service between La": {
-  "desc": "501 Queen: No service between Lake Shore Blvd West at Kipling Ave and Long Branch Loop while we respond to a medical emergency.",
-  "header": "501 Queen: No service between La"
- },
  "501B/301B Routing": {
   "desc": "Effective 6 a.m., December 2, 501B Queen buses will resume service on Queen Street East between Coxwell Avenue to Leslie Street",
   "header": "501B/301B Routing"
@@ -47,10 +43,6 @@
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
  },
- "Davisville: Elevator 17Y1L out o": {
-  "desc": "Davisville: Elevator out of service between Davisville Ave south side entrance and concourse due to a technical problem.",
-  "header": "Davisville: Elevator 17Y1L out o"
- },
  "Greenwood: Elevator 10D1L out of": {
   "desc": "Greenwood: Elevator out of service Street to Concourse to Line 2 Kennedy Platform while we perform maintenance.",
   "header": "Greenwood: Elevator 10D1L out of"
@@ -62,6 +54,10 @@
  "Leaside: Elevator ELV03-C out of": {
   "desc": "Leaside: Elevator out of service between Eglinton Avenue south side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 2, 2026.",
   "header": "Leaside: Elevator ELV03-C out of"
+ },
+ "Line 1 Yonge-University: There i": {
+  "desc": "There is no subway service on Line 1 Yonge-University between Bloor-Yonge and Osgoode stations due to planned track work. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 2.",
+  "header": "Line 1 Yonge-University: There i"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
