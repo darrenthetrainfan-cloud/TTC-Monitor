@@ -11,6 +11,10 @@
   "desc": "Effective 6 a.m., December 2, 31 Greenwood buses will resume regular routing via Greenwood, Queen, Leslie, Eastern in both directions.",
   "header": "31 Routing"
  },
+ "310 Spadina: No service between": {
+  "desc": "310 Spadina: No service between Spadina Ave at King St West and Queens Quay West at Lower Spadina Ave East Side due to a security incident.",
+  "header": "310 Spadina: No service between"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -26,10 +30,6 @@
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
- },
- "510 Spadina: No service between": {
-  "desc": "510 Spadina: No service between Spadina Ave at King St West and Queens Quay West at Lower Spadina Ave East Side due to a security incident.",
-  "header": "510 Spadina: No service between"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
