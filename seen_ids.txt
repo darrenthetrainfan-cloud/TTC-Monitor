@@ -1,7 +1,7 @@
 {
- "14 Glencairn: Detour westbound v": {
-  "desc": "14 Glencairn: Detour westbound via Marlee Ave, Glen Park Ave and Capitol Ave due to construction.",
-  "header": "14 Glencairn: Detour westbound v"
+ "14 Glencairn: Detour via Marlee": {
+  "desc": "14 Glencairn: Detour via Marlee Ave, Glen Park Ave and Capitol Ave due to construction.",
+  "header": "14 Glencairn: Detour via Marlee"
  },
  "21 Brimley: Detour northbound vi": {
   "desc": "21 Brimley: Detour northbound via Mcnicoll Ave, Hutchcroft Ave, Goldhawk Trl and Wenlock Gt due to a collision.",
@@ -26,6 +26,10 @@
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
+ },
+ "501 Queen: No service between Qu": {
+  "desc": "501 Queen: No service between Queen St East at Neville Park Blvd and Queen St East at Kingston Rd due to a security incident.",
+  "header": "501 Queen: No service between Qu"
  },
  "501B/301B Routing": {
   "desc": "Effective 6 a.m., December 2, 501B Queen buses will resume service on Queen Street East between Coxwell Avenue to Leslie Street",
