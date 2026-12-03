@@ -1,7 +1,15 @@
 {
- "23 Dawes: Detour northbound via": {
-  "desc": "23 Dawes: Detour northbound via Secord Ave, Barrington Ave, Don Caster and Main St due to a collision.",
-  "header": "23 Dawes: Detour northbound via"
+ "113 Danforth: Detour via Dawes R": {
+  "desc": "113 Danforth: Detour via Dawes Rd, Secord Ave, Barrington Ave and Doncaster Ave due to a road closure.",
+  "header": "113 Danforth: Detour via Dawes R"
+ },
+ "20 Cliffside: Detour via Dawes R": {
+  "desc": "20 Cliffside: Detour via Dawes Rd, Secord Ave, Barrington Ave and Doncaster Ave due to a road closure.",
+  "header": "20 Cliffside: Detour via Dawes R"
+ },
+ "23 Dawes: Detour via Secord Ave,": {
+  "desc": "23 Dawes: Detour via Secord Ave, Barrington Ave, Don Caster and Main St due to a collision.",
+  "header": "23 Dawes: Detour via Secord Ave,"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
@@ -50,6 +58,10 @@
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
+ },
+ "Line 2 Bloor-Danforth: No servic": {
+  "desc": "Line 2 Bloor-Danforth: No service between Victoria Park and Kennedy stations due to a TPS investigation. Thank you for your patience.",
+  "header": "Line 2 Bloor-Danforth: No servic"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
