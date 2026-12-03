@@ -52,7 +52,7 @@
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
  "Line 5 Eglinton: No service betw": {
-  "desc": "Line 5 Eglinton: No service between Mount Dennis and Kennedy stations due to a communication issue. Thank you for your patience.",
+  "desc": "Line 5 Eglinton: No service between Mount Dennis and Kennedy stations due to a communication issue. Shuttle buses are on the way. Thank you for your patience.",
   "header": "Line 5 Eglinton: No service betw"
  },
  "Please look both ways": {
