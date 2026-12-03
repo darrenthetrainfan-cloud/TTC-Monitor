@@ -19,10 +19,6 @@
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
- "501 Queen: No service between Qu": {
-  "desc": "501 Queen: No service between Queen St East at Neville Park Blvd and Queen St East at Kingston Rd while we respond to a medical emergency.",
-  "header": "501 Queen: No service between Qu"
- },
  "501B/301B Routing": {
   "desc": "Effective 6 a.m., December 2, 501B Queen buses will resume service on Queen Street East between Coxwell Avenue to Leslie Street",
   "header": "501B/301B Routing"
@@ -34,6 +30,10 @@
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
+ },
+ "505 Dundas: Detour via Parliamen": {
+  "desc": "505 Dundas: Detour via Parliament St and Gerrard St E due to a blocked track.",
+  "header": "505 Dundas: Detour via Parliamen"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
