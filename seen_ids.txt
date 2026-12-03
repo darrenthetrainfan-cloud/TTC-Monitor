@@ -54,9 +54,5 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
- },
- "Sheppard-Yonge: Elevator 51P3L o": {
-  "desc": "Sheppard-Yonge: Elevator out of service between north concourse and north tunnel while we perform maintenance.",
-  "header": "Sheppard-Yonge: Elevator 51P3L o"
  }
 }
