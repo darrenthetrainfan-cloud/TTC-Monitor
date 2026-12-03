@@ -1,4 +1,8 @@
 {
+ "14 Glencairn: Detour westbound v": {
+  "desc": "14 Glencairn: Detour westbound via Marlee Ave, Glen Park Ave and Capitol Ave due to construction.",
+  "header": "14 Glencairn: Detour westbound v"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
