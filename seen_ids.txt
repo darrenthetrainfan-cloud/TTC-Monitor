@@ -1,8 +1,4 @@
 {
- "23 Dawes: Detour via Main St, Do": {
-  "desc": "23 Dawes: Detour via Main St, Doncaster Ave, Barrington Ave and Secord Ave due to construction.",
-  "header": "23 Dawes: Detour via Main St, Do"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
