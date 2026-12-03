@@ -66,5 +66,9 @@
  "Royal York: Elevator 14B2L out o": {
   "desc": "Royal York: Elevator out of service between west concourse and Line 2 westbound platform while we perform maintenance.",
   "header": "Royal York: Elevator 14B2L out o"
+ },
+ "Wilson: Elevator 8S3L out of ser": {
+  "desc": "Wilson: Elevator out of service between concourse, lower bus platform and upper bus platform while we perform maintenance.",
+  "header": "Wilson: Elevator 8S3L out of ser"
  }
 }
