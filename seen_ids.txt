@@ -3,6 +3,10 @@
   "desc": "113 Danforth: Detour via Dawes Rd, Secord Ave, Barrington Ave and Doncaster Ave due to a road closure.",
   "header": "113 Danforth: Detour via Dawes R"
  },
+ "123 Sherway: Detour northbound v": {
+  "desc": "123 Sherway: Detour northbound via Valermo Dr, Beta St, Evans Ave and Browns Line due to a collision.",
+  "header": "123 Sherway: Detour northbound v"
+ },
  "20 Cliffside: Detour via Dawes R": {
   "desc": "20 Cliffside: Detour via Dawes Rd, Secord Ave, Barrington Ave and Doncaster Ave due to a road closure.",
   "header": "20 Cliffside: Detour via Dawes R"
