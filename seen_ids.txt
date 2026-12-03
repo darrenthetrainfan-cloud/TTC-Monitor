@@ -7,6 +7,10 @@
   "desc": "21 Brimley: Detour northbound via Mcnicoll Ave, Hutchcroft Ave, Goldhawk Trl and Wenlock Gt due to a collision.",
   "header": "21 Brimley: Detour northbound vi"
  },
+ "26 Dupont: Detour westbound via": {
+  "desc": "26 Dupont: Detour westbound via Spadina Ave, Davenport Rd and Christie St due to a collision.",
+  "header": "26 Dupont: Detour westbound via"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
