@@ -35,6 +35,10 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "924 Victoria Park Express: Detou": {
+  "desc": "924 Victoria Park Express: Detour northbound via Steeles Ave E, Pharmacy Ave and Gordon Baker Rd due to a blocked road.",
+  "header": "924 Victoria Park Express: Detou"
+ },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
