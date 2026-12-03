@@ -3,6 +3,10 @@
   "desc": "14 Glencairn: Detour westbound via Marlee Ave, Glen Park Ave and Capitol Ave due to construction.",
   "header": "14 Glencairn: Detour westbound v"
  },
+ "21 Brimley: Detour northbound vi": {
+  "desc": "21 Brimley: Detour northbound via Mcnicoll Ave, Hutchcroft Ave, Goldhawk Trl and Wenlock Gt due to a collision.",
+  "header": "21 Brimley: Detour northbound vi"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
