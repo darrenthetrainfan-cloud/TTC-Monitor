@@ -55,9 +55,9 @@
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
- "Line 4 Sheppard: Delays westboun": {
-  "desc": "Line 4 Sheppard: Delays westbound at Leslie station due to an operational issue. Thank you for your patience.",
-  "header": "Line 4 Sheppard: Delays westboun"
+ "Line 4 Sheppard: No service betw": {
+  "desc": "Line 4 Sheppard: No service between Don Mills and Sheppard-Yonge stations due to an operational issue. Thank you for your patience.",
+  "header": "Line 4 Sheppard: No service betw"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
