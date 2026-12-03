@@ -19,10 +19,6 @@
   "desc": "Effective 6 a.m., December 2, 31 Greenwood buses will resume regular routing via Greenwood, Queen, Leslie, Eastern in both directions.",
   "header": "31 Routing"
  },
- "42 Cummer: Detour westbound via": {
-  "desc": "42 Cummer: Detour westbound via Brimley Rd, Finch Ave E and Midland Ave due to a collision.",
-  "header": "42 Cummer: Detour westbound via"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
