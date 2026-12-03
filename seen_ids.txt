@@ -1,4 +1,8 @@
 {
+ "15 Evans: Detour eastbound via K": {
+  "desc": "15 Evans: Detour eastbound via Kipling Ave and Horner Ave due to a Toronto fire investigation.",
+  "header": "15 Evans: Detour eastbound via K"
+ },
  "160 Bathurst North: Detour north": {
   "desc": "160 Bathurst North: Detour northbound via Promenade Cir, E Promenade, Centre Ave and New Westminster Dr due to construction.",
   "header": "160 Bathurst North: Detour north"
