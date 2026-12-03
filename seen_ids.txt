@@ -1,8 +1,4 @@
 {
- "160 Bathurst North: Detour north": {
-  "desc": "160 Bathurst North: Detour northbound via Promenade Cir, E Promenade, Centre Ave and New Westminster Dr due to construction.",
-  "header": "160 Bathurst North: Detour north"
- },
  "23 Dawes: Detour via Main St, Do": {
   "desc": "23 Dawes: Detour via Main St, Doncaster Ave, Barrington Ave and Secord Ave due to construction.",
   "header": "23 Dawes: Detour via Main St, Do"
