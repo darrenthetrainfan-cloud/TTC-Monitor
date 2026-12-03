@@ -47,17 +47,9 @@
   "desc": "Leaside: Elevator out of service between Eglinton Avenue south side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 3, 2026.",
   "header": "Leaside: Elevator ELV03-C out of"
  },
- "Line 1 Yonge-University: There i": {
-  "desc": "There is no subway service on Line 1 Yonge-University between Bloor-Yonge and Osgoode stations due to planned track work. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 3.",
-  "header": "Line 1 Yonge-University: There i"
- },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
- },
- "Line 4 Sheppard: No service betw": {
-  "desc": "Line 4 Sheppard: No service between Don Mills and Sheppard-Yonge stations due to an injury at track level. Thank you for your patience.",
-  "header": "Line 4 Sheppard: No service betw"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
