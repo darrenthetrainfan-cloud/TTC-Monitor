@@ -1,8 +1,4 @@
 {
- "112 West Mall: Detour via Welles": {
-  "desc": "112 West Mall: Detour via Wellesworth Dr, Eringate Dr and Renforth Dr due to construction.",
-  "header": "112 West Mall: Detour via Welles"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
