@@ -19,6 +19,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "41 Keele: Delays between Keele S": {
+  "desc": "41 Keele: Delays between Keele Station at Bus Bay 4 and Keele St at St Clair Ave West due to construction.",
+  "header": "41 Keele: Delays between Keele S"
+ },
  "41 Keele: Detour via Lawrence Av": {
   "desc": "41 Keele: Detour via Lawrence Ave W, Culford Rd and Rustic Rd due to a collision.",
   "header": "41 Keele: Detour via Lawrence Av"
@@ -38,6 +42,10 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
+ },
+ "941 Keele Express: Delays betwee": {
+  "desc": "941 Keele Express: Delays between Keele Station at Bus Bay 4 and Keele St at St Clair Ave West due to construction.",
+  "header": "941 Keele Express: Delays betwee"
  },
  "97 Yonge: Delays between Yonge S": {
   "desc": "97 Yonge: Delays between Yonge St at St Clair Ave West - St Clair Station and Yonge St at Belmont St due to traffic congestion.",
