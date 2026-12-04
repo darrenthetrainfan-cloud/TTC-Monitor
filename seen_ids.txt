@@ -7,10 +7,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "31 Routing": {
-  "desc": "Effective 6 a.m., December 2, 31 Greenwood buses will resume regular routing via Greenwood, Queen, Leslie, Eastern in both directions.",
-  "header": "31 Routing"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -18,14 +14,6 @@
  "501 Queen: No service between Hu": {
   "desc": "501 Queen: No service between Humber Loop at the Queensway and The Queensway at Glendale Ave East Side - St Joseph's Health while we respond to a medical emergency.",
   "header": "501 Queen: No service between Hu"
- },
- "501B/301B Routing": {
-  "desc": "Effective 6 a.m., December 2, 501B Queen buses will resume service on Queen Street East between Coxwell Avenue to Leslie Street",
-  "header": "501B/301B Routing"
- },
- "503 Routing": {
-  "desc": "Effective 6 a.m., December 2, 503 Kingston Road buses will resume service on Queen Street East between Coxwell Avenue to Leslie Street",
-  "header": "503 Routing"
  },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
@@ -54,6 +42,10 @@
  "Leaside: Elevator ELV03-C out of": {
   "desc": "Leaside: Elevator out of service between Eglinton Avenue south side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 4, 2026.",
   "header": "Leaside: Elevator ELV03-C out of"
+ },
+ "Line 1 Yonge-University: There i": {
+  "desc": "There is no subway service on Line 1 Yonge-University between Bloor-Yonge and Osgoode stations due to planned track work. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 4.",
+  "header": "Line 1 Yonge-University: There i"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
