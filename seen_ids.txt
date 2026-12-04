@@ -1,12 +1,4 @@
 {
- "106 Sentinel: Detour eastbound v": {
-  "desc": "106 Sentinel: Detour eastbound via Dovehouse Ave and Keele St due to a collision.",
-  "header": "106 Sentinel: Detour eastbound v"
- },
- "108A Driftwood: Detour via Shepp": {
-  "desc": "108A Driftwood: Detour via Sheppard Ave W, Keele St, Dovehouse Ave and Sentinel Rd due to a collision.",
-  "header": "108A Driftwood: Detour via Shepp"
- },
  "29 Dufferin: Detour southbound v": {
   "desc": "29 Dufferin: Detour southbound via Princes' Boulevard and Princes' Gate due to construction.",
   "header": "29 Dufferin: Detour southbound v"
