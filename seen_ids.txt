@@ -1,19 +1,7 @@
 {
- "113 Danforth: Detour via Dawes R": {
-  "desc": "113 Danforth: Detour via Dawes Rd, Secord Ave, Barrington Ave and Doncaster Ave due to a road closure.",
-  "header": "113 Danforth: Detour via Dawes R"
- },
  "123 Sherway: Detour northbound v": {
   "desc": "123 Sherway: Detour northbound via Valermo Dr, Beta St, Evans Ave and Browns Line due to a collision.",
   "header": "123 Sherway: Detour northbound v"
- },
- "20 Cliffside: Detour via Dawes R": {
-  "desc": "20 Cliffside: Detour via Dawes Rd, Secord Ave, Barrington Ave and Doncaster Ave due to a road closure.",
-  "header": "20 Cliffside: Detour via Dawes R"
- },
- "23 Dawes: Detour via Secord Ave,": {
-  "desc": "23 Dawes: Detour via Secord Ave, Barrington Ave, Don Caster and Main St due to a collision.",
-  "header": "23 Dawes: Detour via Secord Ave,"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
