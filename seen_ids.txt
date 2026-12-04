@@ -19,6 +19,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "41 Keele: Detour northbound via": {
+  "desc": "41 Keele: Detour northbound via Lawrence Ave W, Culford Rd and Rustic Rd due to a collision.",
+  "header": "41 Keele: Detour northbound via"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
