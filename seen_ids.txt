@@ -1,8 +1,4 @@
 {
- "13 Avenue Rd: Detour southbound": {
-  "desc": "13 Avenue Rd: Detour southbound via St Clair Ave W, Bathurst St and Dupont St due to a collision.",
-  "header": "13 Avenue Rd: Detour southbound"
- },
  "29 Dufferin: Detour southbound v": {
   "desc": "29 Dufferin: Detour southbound via Princes' Boulevard and Princes' Gate due to construction.",
   "header": "29 Dufferin: Detour southbound v"
