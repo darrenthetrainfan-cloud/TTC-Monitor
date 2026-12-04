@@ -1,4 +1,12 @@
 {
+ "24 Victoria Park: Detour northbo": {
+  "desc": "24 Victoria Park: Detour northbound via Yorkdale Rd and Yorkdale Blvd due to a blocked road.",
+  "header": "24 Victoria Park: Detour northbo"
+ },
+ "24 Victoria Park: Detour southbo": {
+  "desc": "24 Victoria Park: Detour southbound via Yorkdale Rd and Yorkdale Blvd due to a blocked road.",
+  "header": "24 Victoria Park: Detour southbo"
+ },
  "29 Dufferin: Detour southbound v": {
   "desc": "29 Dufferin: Detour southbound via Princes' Boulevard and Princes' Gate due to construction.",
   "header": "29 Dufferin: Detour southbound v"
