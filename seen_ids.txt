@@ -1,8 +1,4 @@
 {
- "132 Milner: Detour via Milner Av": {
-  "desc": "132 Milner: Detour via Milner Ave, Morningside Ave and Sheppard Ave E due to police activity.",
-  "header": "132 Milner: Detour via Milner Av"
- },
  "301 Queen: No service between Qu": {
   "desc": "301 Queen: No service between Queen St East at Neville Park Blvd and Queen St East at Kingston Rd due to a blocked track.",
   "header": "301 Queen: No service between Qu"
