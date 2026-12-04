@@ -1,4 +1,8 @@
 {
+ "158 Trethewey: Detour eastbound": {
+  "desc": "158 Trethewey: Detour eastbound via Vimy Ave, Mcdonald Ave and Jane St due to a collision.",
+  "header": "158 Trethewey: Detour eastbound"
+ },
  "29 Dufferin: Detour southbound v": {
   "desc": "29 Dufferin: Detour southbound via Princes' Boulevard and Princes' Gate due to construction.",
   "header": "29 Dufferin: Detour southbound v"
