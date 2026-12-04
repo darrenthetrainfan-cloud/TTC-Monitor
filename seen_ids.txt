@@ -1,4 +1,8 @@
 {
+ "132 Milner: Detour via Milner Av": {
+  "desc": "132 Milner: Detour via Milner Ave, Morningside Ave and Sheppard Ave E due to police activity.",
+  "header": "132 Milner: Detour via Milner Av"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
