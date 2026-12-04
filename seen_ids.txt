@@ -3,6 +3,14 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "116 Morningside: Detour via Mcle": {
+  "desc": "116 Morningside: Detour via Mclevin Ave and Sewells Rd due to a collision.",
+  "header": "116 Morningside: Detour via Mcle"
+ },
+ "131 Nugget: Detour westbound via": {
+  "desc": "131 Nugget: Detour westbound via Mclevin Ave, Fawcett Trl, John Stoner Dr and Morningview Trl due to a collision.",
+  "header": "131 Nugget: Detour westbound via"
+ },
  "29 Dufferin: Detour southbound v": {
   "desc": "29 Dufferin: Detour southbound via Princes' Boulevard and Princes' Gate due to construction.",
   "header": "29 Dufferin: Detour southbound v"
@@ -30,10 +38,6 @@
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
- },
- "507 Long Branch: No service betw": {
-  "desc": "507 Long Branch: No service between Lake Shore Blvd West at Kipling Ave and Long Branch Loop due to a collision.",
-  "header": "507 Long Branch: No service betw"
  },
  "52 Lawrence West: Delays between": {
   "desc": "52 Lawrence West: Delays between Pearson Airport Terminal 1 (Ground Level Column R4) and Lawrence Station at Bus Bay 1 due to traffic congestion.",
@@ -78,5 +82,9 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
+ },
+ "Spadina: Elevator 2B1L out of se": {
+  "desc": "Spadina: Elevator out of service between Spadina Rd east side entrance and concourse while we perform maintenance.",
+  "header": "Spadina: Elevator 2B1L out of se"
  }
 }
