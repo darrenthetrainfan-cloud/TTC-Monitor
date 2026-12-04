@@ -67,6 +67,10 @@
   "desc": "97 Yonge: Delays between Yonge St at St Clair Ave West - St Clair Station and Yonge St at Belmont St due to traffic congestion.",
   "header": "97 Yonge: Delays between Yonge S"
  },
+ "Bathurst: Elevator 3B1L out of s": {
+  "desc": "Bathurst: Elevator out of service between Bathurst St east side entrance, concourse and Line 2 westbound platform while we perform maintenance.",
+  "header": "Bathurst: Elevator 3B1L out of s"
+ },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
@@ -78,10 +82,6 @@
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
- },
- "Line 2 Bloor-Danforth: No servic": {
-  "desc": "Line 2 Bloor-Danforth: No service between St George and Chester stations due to a security incident. Thank you for your patience.",
-  "header": "Line 2 Bloor-Danforth: No servic"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
