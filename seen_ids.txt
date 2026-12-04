@@ -15,13 +15,13 @@
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
+ "501 Queen: Detour eastbound via #2": {
+  "desc": "501 Queen: Detour eastbound via Shaw St, King St W and Spadina Ave due to a collision.",
+  "header": "501 Queen: Detour eastbound via"
+ },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
- },
- "507 Long Branch: No service betw": {
-  "desc": "507 Long Branch: No service between Lake Shore Blvd West at Kipling Ave and Lake Shore Blvd West at Long Branch Ave while we respond to a medical emergency.",
-  "header": "507 Long Branch: No service betw"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
