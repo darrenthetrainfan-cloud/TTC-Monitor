@@ -59,10 +59,6 @@
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
- "Line 6 Finch West: No service we": {
-  "desc": "Line 6 Finch West: No service westbound from Norfinch Oakdale to Jane and Finch stations due to Disable Train. Shuttle buses are on the way to operate from Norfinch Oakdale to Jane and Finch. Thank you for your patience.",
-  "header": "Line 6 Finch West: No service we"
- },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
