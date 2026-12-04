@@ -1,7 +1,7 @@
 {
- "13 Avenue Rd: Detour via St Clai": {
-  "desc": "13 Avenue Rd: Detour via St Clair Ave W, Bathurst St and Dupont St due to a collision.",
-  "header": "13 Avenue Rd: Detour via St Clai"
+ "13 Avenue Rd: Detour southbound": {
+  "desc": "13 Avenue Rd: Detour southbound via St Clair Ave W, Bathurst St and Dupont St due to a collision.",
+  "header": "13 Avenue Rd: Detour southbound"
  },
  "29 Dufferin: Detour southbound v": {
   "desc": "29 Dufferin: Detour southbound via Princes' Boulevard and Princes' Gate due to construction.",
@@ -46,10 +46,6 @@
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
- },
- "Kipling: Elevator 16B3L out of s": {
-  "desc": "Kipling: Elevator out of service between concourse and west passenger pick-up and drop-off entrance while we perform maintenance.",
-  "header": "Kipling: Elevator 16B3L out of s"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
