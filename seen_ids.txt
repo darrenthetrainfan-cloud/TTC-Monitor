@@ -11,12 +11,8 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "306 Carlton: Detour via Spadina": {
-  "desc": "306 Carlton: Detour via Spadina Ave, Dundas St W and Bay St due to a collision.",
-  "header": "306 Carlton: Detour via Spadina"
- },
  "306 Carlton: Detour westbound vi": {
-  "desc": "306 Carlton: Detour westbound via Bay St, Dundas St W and Ossington Ave while we respond to a medical emergency.",
+  "desc": "306 Carlton: Detour westbound via Bathurst St, Dundas St W and Ossington Ave while we respond to a medical emergency.",
   "header": "306 Carlton: Detour westbound vi"
  },
  "335 Jane: Detour via Sheppard Av": {
