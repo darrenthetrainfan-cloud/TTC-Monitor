@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "29 Dufferin: Detour southbound v": {
-  "desc": "29 Dufferin: Detour southbound via Princes' Boulevard and Princes' Gate due to construction.",
-  "header": "29 Dufferin: Detour southbound v"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -47,10 +43,6 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
- "80 Queensway: Detour eastbound v": {
-  "desc": "80 Queensway: Detour eastbound via Park Lawn Rd, Berry Rd, Stephen Dr and The Queensway due to a collision.",
-  "header": "80 Queensway: Detour eastbound v"
- },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
@@ -78,9 +70,5 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
- },
- "St Andrew: Elevator 6Y2L out of": {
-  "desc": "St Andrew: Elevator out of service between concourse and Line 1 centre platform while we perform maintenance.",
-  "header": "St Andrew: Elevator 6Y2L out of"
  }
 }
