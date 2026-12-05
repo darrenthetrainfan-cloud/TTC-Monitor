@@ -35,17 +35,9 @@
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
  },
- "506 Carlton: Detour westbound vi": {
-  "desc": "506 Carlton: Detour westbound via Broadview Ave, Dundas St E and Parliament St while we deal with an operational problem.",
-  "header": "506 Carlton: Detour westbound vi"
- },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
- },
- "66 Prince Edward: Detour northbo": {
-  "desc": "66 Prince Edward: Detour northbound via The Queensway, Grand Ave, Manitoba St and Park Lawn Rd due to a collision.",
-  "header": "66 Prince Edward: Detour northbo"
  },
  "73 Royal York: Detour northbound": {
   "desc": "73 Royal York: Detour northbound via Highway 27, Carrier Dr and Westmore Dr due to a collision.",
