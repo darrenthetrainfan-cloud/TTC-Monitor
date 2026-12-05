@@ -47,14 +47,6 @@
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
  },
- "Chaplin: Elevator ELV01-A out of": {
-  "desc": "Chaplin: Elevator out of service between concourse and Line 5 centre platform due to a technical problem.",
-  "header": "Chaplin: Elevator ELV01-A out of"
- },
- "Chaplin: Elevator ELV02-B out of": {
-  "desc": "Chaplin: Elevator out of service between Eglinton Avenue north side entrance and concourse due to a technical problem.",
-  "header": "Chaplin: Elevator ELV02-B out of"
- },
  "Dufferin: Elevator 6B3L out of s": {
   "desc": "Dufferin: Elevator out of service between concourse and Line 2 westbound platform while we perform maintenance.",
   "header": "Dufferin: Elevator 6B3L out of s"
