@@ -1,8 +1,4 @@
 {
- "100 Flemingdon Park: Detour sout": {
-  "desc": "100 Flemingdon Park: Detour southbound via St Dennis Dr, Don Mills Rd and Gateway Blvd due to a collision.",
-  "header": "100 Flemingdon Park: Detour sout"
- },
  "107 Alness-Chesswood: Detour sou": {
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
