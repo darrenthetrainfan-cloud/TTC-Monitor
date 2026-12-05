@@ -15,10 +15,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "41 Keele: Delays between Keele S": {
-  "desc": "41 Keele: Delays between Keele Station at Bus Bay 4 and Keele St at St Clair Ave West due to construction.",
-  "header": "41 Keele: Delays between Keele S"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -39,17 +35,9 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
- "61 Avenue Rd North: Detour south": {
-  "desc": "61 Avenue Rd North: Detour southbound via Dunblaine Ave, Kelso Ave and Brooke Ave due to a blocked road.",
-  "header": "61 Avenue Rd North: Detour south"
- },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "941 Keele Express: Delays betwee": {
-  "desc": "941 Keele Express: Delays between Keele Station at Bus Bay 4 and Keele St at St Clair Ave West due to construction.",
-  "header": "941 Keele Express: Delays betwee"
  },
  "952 Lawrence West Express: Delay": {
   "desc": "952 Lawrence West Express: Delays between Pearson Airport Terminal 1 (Ground Level Column R4) and Lawrence Station at Bus Bay 1 due to traffic congestion.",
