@@ -15,6 +15,14 @@
   "desc": "335 Jane: Detour via Clair Rd, Laura Rd and Sheppard St due to police activity.",
   "header": "335 Jane: Detour via Clair Rd, L"
  },
+ "35 Jane: Detour northbound via S": {
+  "desc": "35 Jane: Detour northbound via Sheppard Ave W, Yatescastle Dr and Spenvalley Dr due to police activity.",
+  "header": "35 Jane: Detour northbound via S"
+ },
+ "35 Jane: Detour southbound via C": {
+  "desc": "35 Jane: Detour southbound via Clair Rd, Laura Rd and Sheppard Ave W due to police activity.",
+  "header": "35 Jane: Detour southbound via C"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
