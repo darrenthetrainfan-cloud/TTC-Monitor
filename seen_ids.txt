@@ -19,10 +19,6 @@
   "desc": "41 Keele: Delays between Keele Station at Bus Bay 4 and Keele St at St Clair Ave West due to construction.",
   "header": "41 Keele: Delays between Keele S"
  },
- "41 Keele: Detour via Lawrence Av": {
-  "desc": "41 Keele: Detour via Lawrence Ave W, Culford Rd and Rustic Rd due to a collision.",
-  "header": "41 Keele: Detour via Lawrence Av"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
