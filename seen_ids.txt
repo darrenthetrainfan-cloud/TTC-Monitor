@@ -15,9 +15,9 @@
   "desc": "306 Carlton: Detour westbound via Bathurst St, Dundas St W and Ossington Ave while we respond to a medical emergency.",
   "header": "306 Carlton: Detour westbound vi"
  },
- "335 Jane: Detour via Sheppard Av": {
-  "desc": "335 Jane: Detour via Sheppard Ave W, Oakwood Ave and Eddystone Ave due to police activity.",
-  "header": "335 Jane: Detour via Sheppard Av"
+ "335 Jane: Detour via Clair Rd, L": {
+  "desc": "335 Jane: Detour via Clair Rd, Laura Rd and Sheppard St due to police activity.",
+  "header": "335 Jane: Detour via Clair Rd, L"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
