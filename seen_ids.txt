@@ -55,6 +55,10 @@
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
  },
+ "Laird: Elevator ELV01-A out of s": {
+  "desc": "Laird: Elevator out of service between concourse and Line 5 centre platform while we perform maintenance.",
+  "header": "Laird: Elevator ELV01-A out of s"
+ },
  "Line 1 Yonge-University: There i": {
   "desc": "There is no subway service on Line 1 Yonge-University between College and Osgoode stations due to planned track work. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 7.",
   "header": "Line 1 Yonge-University: There i"
