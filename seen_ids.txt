@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "111 East Mall: Detour northbound": {
-  "desc": "111 East Mall: Detour northbound via The East Mall, Bloor St W, Shaver Ave N and Burnhamthorpe Rd due to a Toronto fire investigation.",
-  "header": "111 East Mall: Detour northbound"
- },
  "23 Dawes: Detour northbound via": {
   "desc": "23 Dawes: Detour northbound via Main St, Doncaster Ave, Barrington Ave and Secord Ave due to construction.",
   "header": "23 Dawes: Detour northbound via"
