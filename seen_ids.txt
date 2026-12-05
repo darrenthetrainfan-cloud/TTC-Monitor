@@ -11,10 +11,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "306 Carlton: Detour westbound vi": {
-  "desc": "306 Carlton: Detour westbound via Bathurst St, Dundas St W and Ossington Ave while we respond to a medical emergency.",
-  "header": "306 Carlton: Detour westbound vi"
- },
  "335 Jane: Detour via Clair Rd, L": {
   "desc": "335 Jane: Detour via Clair Rd, Laura Rd and Sheppard St due to police activity.",
   "header": "335 Jane: Detour via Clair Rd, L"
