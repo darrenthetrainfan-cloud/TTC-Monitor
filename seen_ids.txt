@@ -35,6 +35,14 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
+ "7 Bathurst: Detour northbound vi": {
+  "desc": "7 Bathurst: Detour northbound via Old Orchard Grv, Falkirk St and Dunblaine Ave due to a Toronto fire investigation.",
+  "header": "7 Bathurst: Detour northbound vi"
+ },
+ "7 Bathurst: Detour southbound vi": {
+  "desc": "7 Bathurst: Detour southbound via Old Orchard Grv, Falkirk St and Dunblaine Ave due to a Toronto fire investigation.",
+  "header": "7 Bathurst: Detour southbound vi"
+ },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
@@ -58,6 +66,10 @@
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
+ },
+ "Line 5 Eglinton: No service betw": {
+  "desc": "Line 5 Eglinton: No service between Mount Dennis and Kennedy stations due to an operational problem. Shuttle buses are running between Mount Dennis and Kennedy. Thank you for your patience.",
+  "header": "Line 5 Eglinton: No service betw"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
