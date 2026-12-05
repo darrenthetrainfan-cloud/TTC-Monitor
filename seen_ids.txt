@@ -43,10 +43,6 @@
   "desc": "952 Lawrence West Express: Delays between Pearson Airport Terminal 1 (Ground Level Column R4) and Lawrence Station at Bus Bay 1 due to traffic congestion.",
   "header": "952 Lawrence West Express: Delay"
  },
- "97 Yonge: Delays between Yonge S": {
-  "desc": "97 Yonge: Delays between Yonge St at St Clair Ave West - St Clair Station and Yonge St at Belmont St due to traffic congestion.",
-  "header": "97 Yonge: Delays between Yonge S"
- },
  "Bathurst: Elevator 3B1L out of s": {
   "desc": "Bathurst: Elevator out of service between Bathurst St east side entrance, concourse and Line 2 westbound platform while we perform maintenance.",
   "header": "Bathurst: Elevator 3B1L out of s"
