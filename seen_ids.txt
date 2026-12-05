@@ -35,10 +35,6 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
- "73 Royal York: Detour northbound": {
-  "desc": "73 Royal York: Detour northbound via Highway 27, Carrier Dr and Westmore Dr due to a collision.",
-  "header": "73 Royal York: Detour northbound"
- },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
@@ -46,10 +42,6 @@
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
- },
- "College: Elevator 11Y1L out of s": {
-  "desc": "College: Elevator out of service between concourse and Line 1 Finch (Northbound) platform while we perform maintenance.",
-  "header": "College: Elevator 11Y1L out of s"
  },
  "Dufferin: Elevator 6B3L out of s": {
   "desc": "Dufferin: Elevator out of service between concourse and Line 2 westbound platform while we perform maintenance.",
