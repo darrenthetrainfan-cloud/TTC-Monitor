@@ -27,9 +27,9 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
- "66 Prince Edward: Detour via The": {
-  "desc": "66 Prince Edward: Detour via The Queensway, Grand Ave, Manitoba St and Park Lawn Rd due to a collision.",
-  "header": "66 Prince Edward: Detour via The"
+ "66 Prince Edward: Detour northbo": {
+  "desc": "66 Prince Edward: Detour northbound via The Queensway, Grand Ave, Manitoba St and Park Lawn Rd due to a collision.",
+  "header": "66 Prince Edward: Detour northbo"
  },
  "73 Royal York: Detour northbound": {
   "desc": "73 Royal York: Detour northbound via Highway 27, Carrier Dr and Westmore Dr due to a collision.",
@@ -39,9 +39,9 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
- "80 Queensway: Detour via Park La": {
-  "desc": "80 Queensway: Detour via Park Lawn Rd, Berry Rd, Stephen Dr and The Queensway due to a collision.",
-  "header": "80 Queensway: Detour via Park La"
+ "80 Queensway: Detour eastbound v": {
+  "desc": "80 Queensway: Detour eastbound via Park Lawn Rd, Berry Rd, Stephen Dr and The Queensway due to a collision.",
+  "header": "80 Queensway: Detour eastbound v"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
