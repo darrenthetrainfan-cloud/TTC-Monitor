@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "109 Ranee: Detour via Neptune Dr": {
-  "desc": "109 Ranee: Detour via Neptune Dr, Wasdale Cres and Rajah St due to a Toronto fire investigation.",
-  "header": "109 Ranee: Detour via Neptune Dr"
- },
  "23 Dawes: Detour northbound via": {
   "desc": "23 Dawes: Detour northbound via Main St, Doncaster Ave, Barrington Ave and Secord Ave due to construction.",
   "header": "23 Dawes: Detour northbound via"
