@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "25 Don Mills: Detour southbound": {
+  "desc": "25 Don Mills: Detour southbound via Lawrence Ave E and The Donway W due to a collision.",
+  "header": "25 Don Mills: Detour southbound"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -26,6 +30,10 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
+ },
+ "85 Sheppard East: Detour eastbou": {
+  "desc": "85 Sheppard East: Detour eastbound via Neilson Rd, Wickson Trl and Brenyon Way due to a collision.",
+  "header": "85 Sheppard East: Detour eastbou"
  },
  "Bloor-Yonge: Elevator 3D1L out o": {
   "desc": "Bloor-Yonge: Elevator out of service between Line 1 northbound platform and Line 2 centre platform while we perform maintenance.",
