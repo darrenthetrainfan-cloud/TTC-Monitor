@@ -31,10 +31,6 @@
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
  },
- "53 Steeles East: Detour eastboun": {
-  "desc": "53 Steeles East: Detour eastbound via Brimley Rd, Mcnicoll Ave and Middlefield Rd due to a collision.",
-  "header": "53 Steeles East: Detour eastboun"
- },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
@@ -58,6 +54,10 @@
  "Laird: Elevator ELV01-A out of s": {
   "desc": "Laird: Elevator out of service between concourse and Line 5 centre platform while we perform maintenance.",
   "header": "Laird: Elevator ELV01-A out of s"
+ },
+ "Line 1 Yonge-University: No serv": {
+  "desc": "Line 1 Yonge-University: No service between Lawrence West and St George stations due to a trespasser at track level. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: No serv"
  },
  "Line 1 Yonge-University: There i": {
   "desc": "There is no subway service on Line 1 Yonge-University between College and Osgoode stations due to planned track work. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 7.",
