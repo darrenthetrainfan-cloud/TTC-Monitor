@@ -12,7 +12,7 @@
   "header": "24 Victoria Park: Detour southbo"
  },
  "25 Don Mills: Detour southbound": {
-  "desc": "25 Don Mills: Detour southbound via Lawrence Ave E and The Donway W due to a collision.",
+  "desc": "25 Don Mills: Detour southbound via The Donway W and Don Mills Rd W due to a collision.",
   "header": "25 Don Mills: Detour southbound"
  },
  "301 Queen: No service near Lake": {
