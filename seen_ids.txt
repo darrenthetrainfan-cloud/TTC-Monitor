@@ -20,7 +20,7 @@
   "header": "504 King: Detour westbound via C"
  },
  "505 Dundas: Detour via Bay St, C": {
-  "desc": "505 Dundas: Detour via Bay St, College St and Spadina Ave due to a collision.",
+  "desc": "505 Dundas: Detour via Bay St, College St and Bathurst St due to a collision.",
   "header": "505 Dundas: Detour via Bay St, C"
  },
  "53 Steeles East: Detour via Maxo": {
