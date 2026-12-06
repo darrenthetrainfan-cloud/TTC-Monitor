@@ -3,9 +3,9 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "191 Underhill: Detour southbound": {
-  "desc": "191 Underhill: Detour southbound via The Donway E due to a collision.",
-  "header": "191 Underhill: Detour southbound"
+ "191 Underhill: Detour via The Do": {
+  "desc": "191 Underhill: Detour via The Donway E due to a collision.",
+  "header": "191 Underhill: Detour via The Do"
  },
  "25 Don Mills: Detour northbound": {
   "desc": "25 Don Mills: Detour northbound via The Donway W due to a collision.",
