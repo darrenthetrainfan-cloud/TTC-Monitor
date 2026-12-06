@@ -12,7 +12,7 @@
   "header": "24 Victoria Park: Detour southbo"
  },
  "25 Don Mills: Detour southbound": {
-  "desc": "25 Don Mills: Detour southbound via The Donway W and Don Mills Rd W due to a collision.",
+  "desc": "25 Don Mills: Detour southbound via The Donway W due to a collision.",
   "header": "25 Don Mills: Detour southbound"
  },
  "301 Queen: No service near Lake": {
@@ -51,9 +51,13 @@
   "desc": "85 Sheppard East: Detour eastbound via Neilson Rd, Wickson Trl and Brenyon Way due to a collision.",
   "header": "85 Sheppard East: Detour eastbou"
  },
- "925 Don Mills Express: Detour vi": {
-  "desc": "925 Don Mills Express: Detour via The Donway W and Don Mills Rd W due to a collision.",
-  "header": "925 Don Mills Express: Detour vi"
+ "925 Don Mills Express: Detour no": {
+  "desc": "925 Don Mills Express: Detour northbound via The Donway E due to a collision.",
+  "header": "925 Don Mills Express: Detour no"
+ },
+ "925 Don Mills Express: Detour so": {
+  "desc": "925 Don Mills Express: Detour southbound via The Donway W due to a collision.",
+  "header": "925 Don Mills Express: Detour so"
  },
  "Bloor-Yonge: Elevator 3D1L out o": {
   "desc": "Bloor-Yonge: Elevator out of service between Line 1 northbound platform and Line 2 centre platform while we perform maintenance.",
