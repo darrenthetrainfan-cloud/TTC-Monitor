@@ -47,6 +47,10 @@
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
  },
+ "Kennedy: Elevator 16D2L out of s": {
+  "desc": "Kennedy: Elevator out of service between concourse and Line 2 centre platform due to a technical problem.",
+  "header": "Kennedy: Elevator 16D2L out of s"
+ },
  "Laird: Elevator ELV01-A out of s": {
   "desc": "Laird: Elevator out of service between concourse and Line 5 centre platform while we perform maintenance.",
   "header": "Laird: Elevator ELV01-A out of s"
