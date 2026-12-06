@@ -47,6 +47,10 @@
   "desc": "85 Sheppard East: Detour eastbound via Neilson Rd, Wickson Trl and Brenyon Way due to a collision.",
   "header": "85 Sheppard East: Detour eastbou"
  },
+ "925 Don Mills Express: Detour vi": {
+  "desc": "925 Don Mills Express: Detour via The Donway W and Don Mills Rd W due to a collision.",
+  "header": "925 Don Mills Express: Detour vi"
+ },
  "Bloor-Yonge: Elevator 3D1L out o": {
   "desc": "Bloor-Yonge: Elevator out of service between Line 1 northbound platform and Line 2 centre platform while we perform maintenance.",
   "header": "Bloor-Yonge: Elevator 3D1L out o"
