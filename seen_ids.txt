@@ -3,18 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "191 Underhill: Detour via The Do": {
-  "desc": "191 Underhill: Detour via The Donway E due to a collision.",
-  "header": "191 Underhill: Detour via The Do"
- },
- "25 Don Mills: Detour northbound": {
-  "desc": "25 Don Mills: Detour northbound via Lawrence Ave W and The Donway E due to a collision.",
-  "header": "25 Don Mills: Detour northbound"
- },
- "25 Don Mills: Detour southbound": {
-  "desc": "25 Don Mills: Detour southbound via The Donway W due to a collision.",
-  "header": "25 Don Mills: Detour southbound"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -31,10 +19,6 @@
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
  },
- "507 Long Branch: No service betw": {
-  "desc": "507 Long Branch: No service between Long Branch Loop and Lake Shore Blvd West at Kipling Ave due to a collision.",
-  "header": "507 Long Branch: No service betw"
- },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
@@ -46,14 +30,6 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "925 Don Mills Express: Detour no": {
-  "desc": "925 Don Mills Express: Detour northbound via The Donway E due to a collision.",
-  "header": "925 Don Mills Express: Detour no"
- },
- "925 Don Mills Express: Detour so": {
-  "desc": "925 Don Mills Express: Detour southbound via The Donway W due to a collision.",
-  "header": "925 Don Mills Express: Detour so"
  },
  "Bloor-Yonge: Elevator 3D1L out o": {
   "desc": "Bloor-Yonge: Elevator out of service between Line 1 northbound platform and Line 2 centre platform while we perform maintenance.",
