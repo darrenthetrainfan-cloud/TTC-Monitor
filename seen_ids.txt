@@ -1,8 +1,4 @@
 {
- "102 Markham Rd: Detour via Mason": {
-  "desc": "102 Markham Rd: Detour via Mason Rd and Eglinton Ave E due to a collision.",
-  "header": "102 Markham Rd: Detour via Mason"
- },
  "107 Alness-Chesswood: Detour sou": {
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
@@ -58,10 +54,6 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "902 Markham Rd Express: Detour n": {
-  "desc": "902 Markham Rd Express: Detour northbound via Mason Rd and Eglinton Ave E due to a collision.",
-  "header": "902 Markham Rd Express: Detour n"
  },
  "924 Victoria Park Express: Buses": {
   "desc": "924 Victoria Park Express: Bypass between Victoria Park Station at Bus Bay 4 and Victoria Park Station at Bus Bay 6 while we respond to a security incident.",
