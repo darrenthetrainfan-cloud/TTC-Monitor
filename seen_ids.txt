@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "132 Milner: Detour via Milner Av": {
-  "desc": "132 Milner: Detour via Milner Ave, Morningside Ave and Mclevin Ave due to a collision.",
-  "header": "132 Milner: Detour via Milner Av"
- },
  "23 Dawes: Detour northbound via": {
   "desc": "23 Dawes: Detour northbound via Main St, Doncaster Ave, Barrington Ave and Secord Ave due to construction.",
   "header": "23 Dawes: Detour northbound via"
