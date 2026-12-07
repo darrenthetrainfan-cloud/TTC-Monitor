@@ -35,9 +35,9 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
- "85 Sheppard East: Detour eastbou": {
-  "desc": "85 Sheppard East: Detour eastbound via Breckon Gt, Murison Blvd and Milner Ave due to a collision.",
-  "header": "85 Sheppard East: Detour eastbou"
+ "85 Sheppard East: Detour via Mur": {
+  "desc": "85 Sheppard East: Detour via Murison Blvd, Milner Ave, Morningside Ave and Sheppard Ave E due to a collision.",
+  "header": "85 Sheppard East: Detour via Mur"
  },
  "Bloor-Yonge: Elevator 3D1L out o": {
   "desc": "Bloor-Yonge: Elevator out of service between Line 1 northbound platform and Line 2 centre platform while we perform maintenance.",
