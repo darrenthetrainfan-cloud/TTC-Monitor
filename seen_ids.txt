@@ -39,6 +39,10 @@
   "desc": "Dufferin: Elevator out of service between concourse and Line 2 westbound platform while we perform maintenance.",
   "header": "Dufferin: Elevator 6B3L out of s"
  },
+ "Fairbank: Elevator ELV01-A out o": {
+  "desc": "Fairbank: Elevator out of service between concourse and Line 5 centre platform due to a technical problem.",
+  "header": "Fairbank: Elevator ELV01-A out o"
+ },
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
