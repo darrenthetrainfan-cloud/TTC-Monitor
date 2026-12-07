@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "121 Esplanade-River: Detour east": {
+  "desc": "121 Esplanade-River: Detour eastbound via Lower Jarvis St and The Esplanade due to a collision.",
+  "header": "121 Esplanade-River: Detour east"
+ },
  "23 Dawes: Detour northbound via": {
   "desc": "23 Dawes: Detour northbound via Main St, Doncaster Ave, Barrington Ave and Secord Ave due to construction.",
   "header": "23 Dawes: Detour northbound via"
