@@ -7,9 +7,29 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "113 Danforth: Buses are not stop": {
+  "desc": "113 Danforth: Bypass between Victoria Park Station at Bus Bay 4 and Victoria Park Station at Bus Bay 6 while we respond to a security incident.",
+  "header": "113 Danforth: Buses are not stop"
+ },
+ "117 Birchmount South: Buses are": {
+  "desc": "117 Birchmount South: Bypass between Victoria Park Station at Bus Bay 4 and Victoria Park Station at Bus Bay 6 while we respond to a security incident.",
+  "header": "117 Birchmount South: Buses are"
+ },
+ "12 Kingston Rd: Buses are not st": {
+  "desc": "12 Kingston Rd: Bypass between Victoria Park Station at Bus Bay 4 and Victoria Park Station at Bus Bay 6 while we respond to a security incident.",
+  "header": "12 Kingston Rd: Buses are not st"
+ },
+ "20 Cliffside: Buses are not stop": {
+  "desc": "20 Cliffside: Bypass between Victoria Park Station at Bus Bay 4 and Victoria Park Station at Bus Bay 6 while we respond to a security incident.",
+  "header": "20 Cliffside: Buses are not stop"
+ },
  "23 Dawes: Detour northbound via": {
   "desc": "23 Dawes: Detour northbound via Main St, Doncaster Ave, Barrington Ave and Secord Ave due to construction.",
   "header": "23 Dawes: Detour northbound via"
+ },
+ "24 Victoria Park: Buses are not": {
+  "desc": "24 Victoria Park: Bypass between Victoria Park Station at Bus Bay 4 and Victoria Park Station at Bus Bay 6 while we respond to a security incident.",
+  "header": "24 Victoria Park: Buses are not"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
@@ -31,6 +51,10 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
+ "67 Pharmacy: Buses are not stopp": {
+  "desc": "67 Pharmacy: Bypass between Victoria Park Station at Bus Bay 4 and Victoria Park Station at Bus Bay 6 while we respond to a security incident.",
+  "header": "67 Pharmacy: Buses are not stopp"
+ },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
@@ -38,6 +62,10 @@
  "902 Markham Rd Express: Detour n": {
   "desc": "902 Markham Rd Express: Detour northbound via Mason Rd and Eglinton Ave E due to a collision.",
   "header": "902 Markham Rd Express: Detour n"
+ },
+ "924 Victoria Park Express: Buses": {
+  "desc": "924 Victoria Park Express: Bypass between Victoria Park Station at Bus Bay 4 and Victoria Park Station at Bus Bay 6 while we respond to a security incident.",
+  "header": "924 Victoria Park Express: Buses"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
@@ -50,6 +78,10 @@
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
+ },
+ "Line 2 Bloor-Danforth: No servic": {
+  "desc": "Line 2 Bloor-Danforth: No service between Woodbine and Warden stations due to a security incident. Thank you for your patience.",
+  "header": "Line 2 Bloor-Danforth: No servic"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
