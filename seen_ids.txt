@@ -43,6 +43,10 @@
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
  },
+ "Line 1 Yonge-University: No serv": {
+  "desc": "Line 1 Yonge-University: No service between Bloor-Yonge and Osgoode stations due to a medical emergency. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: No serv"
+ },
  "Line 1 Yonge-University: There i": {
   "desc": "There is no subway service on Line 1 Yonge-University between College and Osgoode stations due to planned track work. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 7.",
   "header": "Line 1 Yonge-University: There i"
@@ -54,6 +58,10 @@
  "Pape: Elevator 8D1L out of servi": {
   "desc": "Pape: Elevator out of service between Pape Ave entrance, concourse and Line 2 westbound platform while we perform maintenance.",
   "header": "Pape: Elevator 8D1L out of servi"
+ },
+ "Pape: Elevator 8D2L out of servi": {
+  "desc": "Pape: Elevator out of service between concourse and Line 2 eastbound platform while we perform maintenance.",
+  "header": "Pape: Elevator 8D2L out of servi"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
