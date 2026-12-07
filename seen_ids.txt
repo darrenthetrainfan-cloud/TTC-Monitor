@@ -59,10 +59,6 @@
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
- "Line 6 Finch West: No service be": {
-  "desc": "Line 6 Finch West: No service between Albion and Duncanwoods stations due to collision. Shuttle buses are on the way. Thank you for your patience.",
-  "header": "Line 6 Finch West: No service be"
- },
  "Mount Dennis: Elevator ELV03-C o": {
   "desc": "Mount Dennis: Elevator out of service between Line 5 concourse and grade (PPUDO entrance) while we perform maintenance. Elevator is expected to be back in service December 8, 2026.",
   "header": "Mount Dennis: Elevator ELV03-C o"
