@@ -15,6 +15,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "42 Cummer: Detour eastbound via": {
+  "desc": "42 Cummer: Detour eastbound via Don Mills Rd, Finch Ave E and Victoria Park Ave due to a collision.",
+  "header": "42 Cummer: Detour eastbound via"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -38,6 +42,10 @@
  "Dufferin: Elevator 6B3L out of s": {
   "desc": "Dufferin: Elevator out of service between concourse and Line 2 westbound platform while we perform maintenance.",
   "header": "Dufferin: Elevator 6B3L out of s"
+ },
+ "Eglinton: Elevator 18Y1L out of": {
+  "desc": "Eglinton: Elevator out of service between Yonge St west side entrance and Line 1 centre platform while we perform maintenance.",
+  "header": "Eglinton: Elevator 18Y1L out of"
  },
  "Fairbank: Elevator ELV01-A out o": {
   "desc": "Fairbank: Elevator out of service between concourse and Line 5 centre platform due to a technical problem.",
