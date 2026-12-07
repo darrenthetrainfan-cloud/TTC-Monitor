@@ -15,9 +15,9 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "42 Cummer: Detour eastbound via": {
-  "desc": "42 Cummer: Detour eastbound via Don Mills Rd, Finch Ave E and Victoria Park Ave due to a collision.",
-  "header": "42 Cummer: Detour eastbound via"
+ "39 Finch East: Detour eastbound": {
+  "desc": "39 Finch East: Detour eastbound via Baldoon Rd, Crow Trl and Neilson Ave due to construction.",
+  "header": "39 Finch East: Detour eastbound"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
