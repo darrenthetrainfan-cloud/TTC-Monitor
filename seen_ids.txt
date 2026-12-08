@@ -3,9 +3,9 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "129 Mccowan North: No service ne": {
-  "desc": "129 Mccowan North: No service near Ellesmere due to a collision.",
-  "header": "129 Mccowan North: No service ne"
+ "129 Mccowan North: Detour via El": {
+  "desc": "129 Mccowan North: Detour via Ellesmere Rd, Midland Ave and Lawrence Ave E due to a collision.",
+  "header": "129 Mccowan North: Detour via El"
  },
  "131 Nugget: No service near Elle": {
   "desc": "131 Nugget: No service near Ellesmere due to a collision.",
