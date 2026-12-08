@@ -35,10 +35,6 @@
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
  },
- "Chester: Elevator 7D1L out of se": {
-  "desc": "Chester: Elevator out of service between Chester Ave west side entrance and Line 2 westbound platform while we perform maintenance.",
-  "header": "Chester: Elevator 7D1L out of se"
- },
  "Dufferin: Elevator 6B3L out of s": {
   "desc": "Dufferin: Elevator out of service between concourse and Line 2 westbound platform while we perform maintenance.",
   "header": "Dufferin: Elevator 6B3L out of s"
