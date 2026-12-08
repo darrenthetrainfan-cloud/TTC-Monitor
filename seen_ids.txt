@@ -3,25 +3,9 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "129 Mccowan North: Detour via El": {
-  "desc": "129 Mccowan North: Detour via Ellesmere Rd, Midland Ave and Lawrence Ave E due to a collision.",
-  "header": "129 Mccowan North: Detour via El"
- },
- "131 Nugget: Detour via Ellesmere": {
-  "desc": "131 Nugget: Detour via Ellesmere Rd, Midland Ave and Lawrence Ave E due to a collision.",
-  "header": "131 Nugget: Detour via Ellesmere"
- },
- "133 Neilson: Detour via Ellesmer": {
-  "desc": "133 Neilson: Detour via Ellesmere Rd, Midland Ave and Lawrence Ave E due to a collision.",
-  "header": "133 Neilson: Detour via Ellesmer"
- },
  "154 Curran Hall: Detour via Kenn": {
   "desc": "154 Curran Hall: Detour via Kennedy Ave and Midland Ave due to a collision.",
   "header": "154 Curran Hall: Detour via Kenn"
- },
- "23 Dawes: Detour northbound via": {
-  "desc": "23 Dawes: Detour northbound via Main St, Doncaster Ave, Barrington Ave and Secord Ave due to construction.",
-  "header": "23 Dawes: Detour northbound via"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
@@ -30,10 +14,6 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
- },
- "38 Highland Creek: Detour via El": {
-  "desc": "38 Highland Creek: Detour via Ellesmere Rd, Midland Ave and Lawrence Ave E due to a collision.",
-  "header": "38 Highland Creek: Detour via El"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
