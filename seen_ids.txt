@@ -11,10 +11,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "41 Keele: Detour southbound via": {
-  "desc": "41 Keele: Detour southbound via Maple Leaf Dr, Culford Rd, Lawrence Ave W and Keele St due to a collision.",
-  "header": "41 Keele: Detour southbound via"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -34,6 +30,10 @@
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
+ },
+ "Chester: Elevator 7D1L out of se": {
+  "desc": "Chester: Elevator out of service between Chester Ave west side entrance and Line 2 westbound platform while we perform maintenance.",
+  "header": "Chester: Elevator 7D1L out of se"
  },
  "Dufferin: Elevator 6B3L out of s": {
   "desc": "Dufferin: Elevator out of service between concourse and Line 2 westbound platform while we perform maintenance.",
