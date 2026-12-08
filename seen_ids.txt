@@ -27,9 +27,9 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "38 Highland Creek: No service ne": {
-  "desc": "38 Highland Creek: No service near Ellesmere due to a collision.",
-  "header": "38 Highland Creek: No service ne"
+ "38 Highland Creek: Detour via El": {
+  "desc": "38 Highland Creek: Detour via Ellesmere Rd, Midland Ave and Lawrence Ave E due to a collision.",
+  "header": "38 Highland Creek: Detour via El"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
