@@ -3,6 +3,18 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "129 Mccowan North: No service ne": {
+  "desc": "129 Mccowan North: No service near Ellesmere due to a collision.",
+  "header": "129 Mccowan North: No service ne"
+ },
+ "131 Nugget: No service near Elle": {
+  "desc": "131 Nugget: No service near Ellesmere due to a collision.",
+  "header": "131 Nugget: No service near Elle"
+ },
+ "133 Neilson: No service near Ell": {
+  "desc": "133 Neilson: No service near Ellesmere due to a collision.",
+  "header": "133 Neilson: No service near Ell"
+ },
  "23 Dawes: Detour northbound via": {
   "desc": "23 Dawes: Detour northbound via Main St, Doncaster Ave, Barrington Ave and Secord Ave due to construction.",
   "header": "23 Dawes: Detour northbound via"
@@ -14,6 +26,10 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
+ },
+ "38 Highland Creek: No service ne": {
+  "desc": "38 Highland Creek: No service near Ellesmere due to a collision.",
+  "header": "38 Highland Creek: No service ne"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -30,6 +46,18 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
+ },
+ "903 Kennedy-Progress Express: No": {
+  "desc": "903 Kennedy-Progress Express: No service near Ellesmere due to a collision.",
+  "header": "903 Kennedy-Progress Express: No"
+ },
+ "938 Highland Creek Express: No s": {
+  "desc": "938 Highland Creek Express: No service near Ellesmere due to a collision.",
+  "header": "938 Highland Creek Express: No s"
+ },
+ "943 Kennedy Express: No service": {
+  "desc": "943 Kennedy Express: No service near Ellesmere due to a collision.",
+  "header": "943 Kennedy Express: No service"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
