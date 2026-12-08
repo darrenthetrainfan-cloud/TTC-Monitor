@@ -7,13 +7,13 @@
   "desc": "129 Mccowan North: Detour via Ellesmere Rd, Midland Ave and Lawrence Ave E due to a collision.",
   "header": "129 Mccowan North: Detour via El"
  },
- "131 Nugget: No service near Elle": {
-  "desc": "131 Nugget: No service near Ellesmere due to a collision.",
-  "header": "131 Nugget: No service near Elle"
+ "131 Nugget: Detour via Ellesmere": {
+  "desc": "131 Nugget: Detour via Ellesmere Rd, Midland Ave and Lawrence Ave E due to a collision.",
+  "header": "131 Nugget: Detour via Ellesmere"
  },
- "133 Neilson: No service near Ell": {
-  "desc": "133 Neilson: No service near Ellesmere due to a collision.",
-  "header": "133 Neilson: No service near Ell"
+ "133 Neilson: Detour via Ellesmer": {
+  "desc": "133 Neilson: Detour via Ellesmere Rd, Midland Ave and Lawrence Ave E due to a collision.",
+  "header": "133 Neilson: Detour via Ellesmer"
  },
  "23 Dawes: Detour northbound via": {
   "desc": "23 Dawes: Detour northbound via Main St, Doncaster Ave, Barrington Ave and Secord Ave due to construction.",
@@ -46,18 +46,6 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "903 Kennedy-Progress Express: No": {
-  "desc": "903 Kennedy-Progress Express: No service near Ellesmere due to a collision.",
-  "header": "903 Kennedy-Progress Express: No"
- },
- "938 Highland Creek Express: No s": {
-  "desc": "938 Highland Creek Express: No service near Ellesmere due to a collision.",
-  "header": "938 Highland Creek Express: No s"
- },
- "943 Kennedy Express: No service": {
-  "desc": "943 Kennedy Express: No service near Ellesmere due to a collision.",
-  "header": "943 Kennedy Express: No service"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
