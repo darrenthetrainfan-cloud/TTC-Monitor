@@ -15,6 +15,10 @@
   "desc": "133 Neilson: Detour via Ellesmere Rd, Midland Ave and Lawrence Ave E due to a collision.",
   "header": "133 Neilson: Detour via Ellesmer"
  },
+ "154 Curran Hall: Detour via Kenn": {
+  "desc": "154 Curran Hall: Detour via Kennedy Ave and Midland Ave due to a collision.",
+  "header": "154 Curran Hall: Detour via Kenn"
+ },
  "23 Dawes: Detour northbound via": {
   "desc": "23 Dawes: Detour northbound via Main St, Doncaster Ave, Barrington Ave and Secord Ave due to construction.",
   "header": "23 Dawes: Detour northbound via"
@@ -38,6 +42,10 @@
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
+ },
+ "511 Bathurst: Detour northbound": {
+  "desc": "511 Bathurst: Detour northbound via King St W, Spadina Ave and College St while we fix a mechanical problem.",
+  "header": "511 Bathurst: Detour northbound"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
