@@ -46,5 +46,9 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
+ },
+ "Union: Elevator 7Y1L out of serv": {
+  "desc": "Union: Elevator out of service between concourse and Line 1 Vaughan platform while we perform maintenance.",
+  "header": "Union: Elevator 7Y1L out of serv"
  }
 }
