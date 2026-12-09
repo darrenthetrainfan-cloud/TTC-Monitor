@@ -19,6 +19,10 @@
   "desc": "42 Cummer: Detour eastbound via Willowdale Ave and Bishop Ave due to construction.",
   "header": "42 Cummer: Detour eastbound via"
  },
+ "501 Queen: Delays near Queen St": {
+  "desc": "501 Queen: Delays near Queen St West at Lansdowne Ave due to traffic congestion.",
+  "header": "501 Queen: Delays near Queen St"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
