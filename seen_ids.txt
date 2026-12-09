@@ -162,5 +162,9 @@
  "Victoria Park: Elevator 14D2L ou": {
   "desc": "Victoria Park: Elevator out of service between concourse and Line 2 westbound platform due to a technical problem.",
   "header": "Victoria Park: Elevator 14D2L ou"
+ },
+ "Victoria Park: Elevator 14D3L ou": {
+  "desc": "Victoria Park: Elevator out of service between concourse and Line 2 eastbound platform due to a technical problem.",
+  "header": "Victoria Park: Elevator 14D3L ou"
  }
 }
