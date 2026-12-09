@@ -19,18 +19,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "334 Eglinton: No service near Ke": {
-  "desc": "334 Eglinton: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "334 Eglinton: No service near Ke"
- },
- "343 Kennedy: No service near Ken": {
-  "desc": "343 Kennedy: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "343 Kennedy: No service near Ken"
- },
- "386 Scarborough: No service near": {
-  "desc": "386 Scarborough: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "386 Scarborough: No service near"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -50,26 +38,6 @@
  "85 Sheppard East: Detour eastbou": {
   "desc": "85 Sheppard East: Detour eastbound via Malvern St, Mammoth Hall Trl, Washburn Way and Sheppard Ave E due to a collision.",
   "header": "85 Sheppard East: Detour eastbou"
- },
- "903 Kennedy-Progress Express: No": {
-  "desc": "903 Kennedy-Progress Express: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "903 Kennedy-Progress Express: No"
- },
- "905 Eglinton East Express: No se": {
-  "desc": "905 Eglinton East Express: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "905 Eglinton East Express: No se"
- },
- "938 Highland Creek Express: No s": {
-  "desc": "938 Highland Creek Express: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "938 Highland Creek Express: No s"
- },
- "943 Kennedy Express: No service": {
-  "desc": "943 Kennedy Express: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "943 Kennedy Express: No service"
- },
- "986 Scarborough Express: No serv": {
-  "desc": "986 Scarborough Express: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "986 Scarborough Express: No serv"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
