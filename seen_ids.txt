@@ -35,10 +35,6 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
- "85 Sheppard East: Detour eastbou": {
-  "desc": "85 Sheppard East: Detour eastbound via Malvern St, Mammoth Hall Trl, Washburn Way and Sheppard Ave E due to a collision.",
-  "header": "85 Sheppard East: Detour eastbou"
- },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
