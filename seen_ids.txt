@@ -15,10 +15,6 @@
   "desc": "31 Greenwood: Detour via Coxwell Station due to construction.",
   "header": "31 Greenwood: Detour via Coxwell"
  },
- "42 Cummer: Detour westbound via": {
-  "desc": "42 Cummer: Detour westbound via Willowdale Ave and Bishop Ave due to police activity.",
-  "header": "42 Cummer: Detour westbound via"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
