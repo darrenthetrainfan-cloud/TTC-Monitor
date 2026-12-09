@@ -27,9 +27,9 @@
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
  },
- "509 Harbourfront: Delays westbou": {
-  "desc": "509 Harbourfront: Delays westbound near Queens Quay West at Lower Spadina Ave West Side due to a blocked track.",
-  "header": "509 Harbourfront: Delays westbou"
+ "509 Harbourfront: Detour westbou": {
+  "desc": "509 Harbourfront: Detour westbound via Rees St, Bremner Blvd, Spadina Ave and Lakeshore Blvd E due to a blocked track.",
+  "header": "509 Harbourfront: Detour westbou"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
