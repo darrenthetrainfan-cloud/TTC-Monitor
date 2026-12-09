@@ -15,10 +15,6 @@
   "desc": "31 Greenwood: Detour via Coxwell Station due to construction.",
   "header": "31 Greenwood: Detour via Coxwell"
  },
- "42 Cummer: Detour eastbound via": {
-  "desc": "42 Cummer: Detour eastbound via Willowdale Ave and Bishop Ave due to construction.",
-  "header": "42 Cummer: Detour eastbound via"
- },
  "501 Queen: Delays near Queen St": {
   "desc": "501 Queen: Delays near Queen St West at Lansdowne Ave due to traffic congestion.",
   "header": "501 Queen: Delays near Queen St"
