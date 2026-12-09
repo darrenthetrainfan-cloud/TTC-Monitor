@@ -55,14 +55,6 @@
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
  },
- "Queen's Park: Elevator 3Y1L out": {
-  "desc": "Queen's Park: Elevator out of service between College St northeast entrance and concourse while we perform maintenance.",
-  "header": "Queen's Park: Elevator 3Y1L out"
- },
- "Queen's Park: Elevator 3Y1L out #2": {
-  "desc": "Queen's Park: Elevator out of service between College St northeast entrance and concourse while we perform maintenance.",
-  "header": "Queen's Park: Elevator 3Y1L out"
- },
  "Victoria Park: Elevator 14D2L ou": {
   "desc": "Victoria Park: Elevator out of service between concourse and Line 2 westbound platform due to a technical problem.",
   "header": "Victoria Park: Elevator 14D2L ou"
