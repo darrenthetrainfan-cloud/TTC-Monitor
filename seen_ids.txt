@@ -3,53 +3,13 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "113 Danforth: No service near Ke": {
-  "desc": "113 Danforth: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "113 Danforth: No service near Ke"
- },
- "116 Morningside: No service near": {
-  "desc": "116 Morningside: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "116 Morningside: No service near"
- },
- "12 Kingston Rd: No service near": {
-  "desc": "12 Kingston Rd: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "12 Kingston Rd: No service near"
- },
- "129 Mccowan North: No service ne": {
-  "desc": "129 Mccowan North: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "129 Mccowan North: No service ne"
- },
- "131 Nugget: No service near Kenn": {
-  "desc": "131 Nugget: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "131 Nugget: No service near Kenn"
- },
- "133 Neilson: No service near Ken": {
-  "desc": "133 Neilson: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "133 Neilson: No service near Ken"
- },
  "134 Progress: Detour northbound": {
   "desc": "134 Progress: Detour northbound via Malvern St, Mammoth Hall Trl and Washburn Way due to a collision.",
   "header": "134 Progress: Detour northbound"
  },
- "154 Curran Hall: No service near": {
-  "desc": "154 Curran Hall: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "154 Curran Hall: No service near"
- },
- "20 Cliffside: No service near Ke": {
-  "desc": "20 Cliffside: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "20 Cliffside: No service near Ke"
- },
- "21 Brimley: No service near Kenn": {
-  "desc": "21 Brimley: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "21 Brimley: No service near Kenn"
- },
  "29 Dufferin: Detour via Princes'": {
   "desc": "29 Dufferin: Detour via Princes' Boulevard due to an event.",
   "header": "29 Dufferin: Detour via Princes'"
- },
- "300 Bloor-Danforth: No service n": {
-  "desc": "300 Bloor-Danforth: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "300 Bloor-Danforth: No service n"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
@@ -63,25 +23,13 @@
   "desc": "334 Eglinton: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
   "header": "334 Eglinton: No service near Ke"
  },
- "34 Eglinton: No service near Ken": {
-  "desc": "34 Eglinton: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "34 Eglinton: No service near Ken"
- },
  "343 Kennedy: No service near Ken": {
   "desc": "343 Kennedy: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
   "header": "343 Kennedy: No service near Ken"
  },
- "38 Highland Creek: No service ne": {
-  "desc": "38 Highland Creek: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "38 Highland Creek: No service ne"
- },
  "386 Scarborough: No service near": {
   "desc": "386 Scarborough: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
   "header": "386 Scarborough: No service near"
- },
- "43 Kennedy: No service near Kenn": {
-  "desc": "43 Kennedy: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "43 Kennedy: No service near Kenn"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -95,10 +43,6 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
- "57 Midland: No service near Kenn": {
-  "desc": "57 Midland: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "57 Midland: No service near Kenn"
- },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
@@ -106,10 +50,6 @@
  "85 Sheppard East: Detour eastbou": {
   "desc": "85 Sheppard East: Detour eastbound via Malvern St, Mammoth Hall Trl, Washburn Way and Sheppard Ave E due to a collision.",
   "header": "85 Sheppard East: Detour eastbou"
- },
- "86 Scarborough: No service near": {
-  "desc": "86 Scarborough: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "86 Scarborough: No service near"
  },
  "903 Kennedy-Progress Express: No": {
   "desc": "903 Kennedy-Progress Express: No service near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
