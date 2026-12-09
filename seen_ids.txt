@@ -39,6 +39,10 @@
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
  },
+ "Greenwood: Elevator 10D2L out of": {
+  "desc": "Greenwood: Elevator out of service Concourse to Line 2 Kipling Platform while we perform maintenance.",
+  "header": "Greenwood: Elevator 10D2L out of"
+ },
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
