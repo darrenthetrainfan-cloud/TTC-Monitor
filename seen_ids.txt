@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "134 Progress: Detour northbound": {
-  "desc": "134 Progress: Detour northbound via Malvern St, Mammoth Hall Trl and Washburn Way due to a collision.",
-  "header": "134 Progress: Detour northbound"
- },
  "29 Dufferin: Detour via Princes'": {
   "desc": "29 Dufferin: Detour via Princes' Boulevard due to an event.",
   "header": "29 Dufferin: Detour via Princes'"
