@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "134 Progress: Detour northbound": {
+  "desc": "134 Progress: Detour northbound via Malvern St, Mammoth Hall Trl and Washburn Way due to a collision.",
+  "header": "134 Progress: Detour northbound"
+ },
  "29 Dufferin: Detour via Princes'": {
   "desc": "29 Dufferin: Detour via Princes' Boulevard due to an event.",
   "header": "29 Dufferin: Detour via Princes'"
@@ -30,6 +34,10 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
+ },
+ "85 Sheppard East: Detour eastbou": {
+  "desc": "85 Sheppard East: Detour eastbound via Malvern St, Mammoth Hall Trl, Washburn Way and Sheppard Ave E due to a collision.",
+  "header": "85 Sheppard East: Detour eastbou"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
