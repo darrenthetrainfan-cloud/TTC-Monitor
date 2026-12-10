@@ -63,10 +63,6 @@
   "desc": "Lawrence West: Elevator out of service between Lawrence Ave W south side entrance and Line 1 centre platform while we perform maintenance.",
   "header": "Lawrence West: Elevator 6S1L out"
  },
- "Line 2 Bloor-Danforth: Delays ea": {
-  "desc": "Line 2 Bloor-Danforth: Delays eastbound at Old Mill station due to a security incident. Thank you for your patience.",
-  "header": "Line 2 Bloor-Danforth: Delays ea"
- },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
