@@ -1,7 +1,19 @@
 {
+ "100 Flemingdon Park: Delays nort": {
+  "desc": "100 Flemingdon Park: Delays northbound from Gateway Blvd South Side at Don Mills Rd East Side to Gateway Blvd South Side at Grenoble Dr South Side due to traffic congestion.",
+  "header": "100 Flemingdon Park: Delays nort"
+ },
  "107 Alness-Chesswood: Detour sou": {
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
+ },
+ "121 Esplanade-River: Delays east": {
+  "desc": "121 Esplanade-River: Delays eastbound from The Esplanade at Lower Jarvis St East Side to The Esplanade at Lower Sherbourne St due to traffic congestion.",
+  "header": "121 Esplanade-River: Delays east"
+ },
+ "25 Don Mills: Delays northbound": {
+  "desc": "25 Don Mills: Delays northbound from Don Mills Rd at Eglinton Ave East to Don Mills Rd at Lawrence Ave East due to traffic congestion.",
+  "header": "25 Don Mills: Delays northbound"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
@@ -54,9 +66,5 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
- },
- "Victoria Park: Elevator 14D2L ou": {
-  "desc": "Victoria Park: Elevator out of service between concourse and Line 2 westbound platform due to a technical problem.",
-  "header": "Victoria Park: Elevator 14D2L ou"
  }
 }
