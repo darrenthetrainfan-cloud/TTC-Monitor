@@ -56,7 +56,7 @@
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
  "Line 6 Finch West: No service be": {
-  "desc": "Line 6 Finch West: No service between Finch West and Norfinch Oakdale stations due to a medical emergency. Shuttle buses are on the way. Thank you for your patience.",
+  "desc": "Line 6 Finch West: No service between Driftwood and Norfinch Oakdale stations due to a medical emergency. Shuttle buses are on the way to operate between Driftwood and Norfinch Oakdale. Thank you for your patience.",
   "header": "Line 6 Finch West: No service be"
  },
  "Please look both ways": {
