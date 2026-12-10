@@ -11,10 +11,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "31 Greenwood: Detour via Coxwell": {
-  "desc": "31 Greenwood: Detour via Coxwell Station due to construction.",
-  "header": "31 Greenwood: Detour via Coxwell"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -22,10 +18,6 @@
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
- },
- "512 St Clair: Streetcars are not": {
-  "desc": "512 St Clair: Streetcars are not stopping eastbound near St Clair Ave West at Deer Park Cres East Side due to construction.",
-  "header": "512 St Clair: Streetcars are not"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
