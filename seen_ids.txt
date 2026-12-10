@@ -15,10 +15,6 @@
   "desc": "31 Greenwood: Detour via Coxwell Station due to construction.",
   "header": "31 Greenwood: Detour via Coxwell"
  },
- "501 Queen: Delays near Queen St": {
-  "desc": "501 Queen: Delays near Queen St West at Lansdowne Ave due to traffic congestion.",
-  "header": "501 Queen: Delays near Queen St"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
