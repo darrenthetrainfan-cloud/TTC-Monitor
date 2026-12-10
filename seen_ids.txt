@@ -47,10 +47,6 @@
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
  },
- "Dundas West: Elevator 8B2L out o": {
-  "desc": "Dundas West: Elevator out of service between concourse and Line 2 westbound platform due to a technical problem.",
-  "header": "Dundas West: Elevator 8B2L out o"
- },
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
@@ -60,7 +56,7 @@
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
  "Line 6 Finch West: No service be": {
-  "desc": "Line 6 Finch West: No service between Finch West and Norfinch Oakdale stations due to an injury at track level. Shuttle buses are on the way to operate between Finch West and Norfinch Oakdale. Thank you for your patience.",
+  "desc": "Line 6 Finch West: No service between Finch West and Norfinch Oakdale stations due to a medical emergency. Shuttle buses are on the way. Thank you for your patience.",
   "header": "Line 6 Finch West: No service be"
  },
  "Please look both ways": {
