@@ -11,6 +11,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "31 Greenwood: No service northbo": {
+  "desc": "31 Greenwood: No service northbound near Greenwood Station at Bus Bay 2 due to construction.",
+  "header": "31 Greenwood: No service northbo"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -18,6 +22,10 @@
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
+ },
+ "506 Carlton: No service between": {
+  "desc": "506 Carlton: No service between High Park Loop and College St at Lansdowne Ave while we respond to a medical emergency.",
+  "header": "506 Carlton: No service between"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
