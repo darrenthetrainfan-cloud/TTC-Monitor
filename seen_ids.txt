@@ -35,6 +35,10 @@
   "desc": "69 Warden South: Detour via Warden Ave and Hollis Ave due to construction.",
   "header": "69 Warden South: Detour via Ward"
  },
+ "75 Sherbourne: Delays near Lower": {
+  "desc": "75 Sherbourne: Delays near Lower Jarvis St at Queens Quay East North Side due to traffic congestion.",
+  "header": "75 Sherbourne: Delays near Lower"
+ },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
