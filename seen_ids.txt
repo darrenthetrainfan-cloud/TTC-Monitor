@@ -1,15 +1,7 @@
 {
- "100 Flemingdon Park: Delays nort": {
-  "desc": "100 Flemingdon Park: Delays northbound from Gateway Blvd South Side at Don Mills Rd East Side to Gateway Blvd South Side at Grenoble Dr South Side due to traffic congestion.",
-  "header": "100 Flemingdon Park: Delays nort"
- },
  "107 Alness-Chesswood: Detour sou": {
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
- },
- "25 Don Mills: Delays northbound": {
-  "desc": "25 Don Mills: Delays northbound from Don Mills Rd at Eglinton Ave East to Don Mills Rd at Lawrence Ave East due to traffic congestion.",
-  "header": "25 Don Mills: Delays northbound"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
