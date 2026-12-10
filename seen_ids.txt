@@ -39,10 +39,6 @@
   "desc": "55 Warren Park: Detour via Varsity Rd and Bralorne Cres due to construction.",
   "header": "55 Warren Park: Detour via Varsi"
  },
- "69 Warden South: Detour via Ward": {
-  "desc": "69 Warden South: Detour via Warden Ave and Hollis Ave due to construction.",
-  "header": "69 Warden South: Detour via Ward"
- },
  "75 Sherbourne: Delays near Lower": {
   "desc": "75 Sherbourne: Delays near Lower Jarvis St at Queens Quay East North Side due to traffic congestion.",
   "header": "75 Sherbourne: Delays near Lower"
