@@ -39,10 +39,6 @@
   "desc": "55 Warren Park: Detour via Varsity Rd and Bralorne Cres due to construction.",
   "header": "55 Warren Park: Detour via Varsi"
  },
- "75 Sherbourne: Delays near Lower": {
-  "desc": "75 Sherbourne: Delays near Lower Jarvis St at Queens Quay East North Side due to traffic congestion.",
-  "header": "75 Sherbourne: Delays near Lower"
- },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
