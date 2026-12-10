@@ -66,9 +66,5 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
- },
- "Queen: Elevator 9Y2L out of serv": {
-  "desc": "Queen: Elevator out of service between underpass and Line 1 northbound platform while we perform maintenance.",
-  "header": "Queen: Elevator 9Y2L out of serv"
  }
 }
