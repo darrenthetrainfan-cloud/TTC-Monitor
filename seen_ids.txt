@@ -31,10 +31,6 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
- "63 Ossington: Detour southbound": {
-  "desc": "63 Ossington: Detour southbound via Shaw St and Douro St due to construction.",
-  "header": "63 Ossington: Detour southbound"
- },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
