@@ -7,10 +7,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "121 Esplanade-River: Delays east": {
-  "desc": "121 Esplanade-River: Delays eastbound from The Esplanade at Lower Jarvis St East Side to The Esplanade at Lower Sherbourne St due to traffic congestion.",
-  "header": "121 Esplanade-River: Delays east"
- },
  "25 Don Mills: Delays northbound": {
   "desc": "25 Don Mills: Delays northbound from Don Mills Rd at Eglinton Ave East to Don Mills Rd at Lawrence Ave East due to traffic congestion.",
   "header": "25 Don Mills: Delays northbound"
@@ -39,6 +35,10 @@
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
  },
+ "512 St Clair: Streetcars are not": {
+  "desc": "512 St Clair: Streetcars are not stopping eastbound near St Clair Ave West at Deer Park Cres East Side due to construction.",
+  "header": "512 St Clair: Streetcars are not"
+ },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
@@ -66,6 +66,10 @@
  "Lawrence West: Elevator 6S1L out": {
   "desc": "Lawrence West: Elevator out of service between Lawrence Ave W south side entrance and Line 1 centre platform while we perform maintenance.",
   "header": "Lawrence West: Elevator 6S1L out"
+ },
+ "Leaside: Elevator ELV02-B out of": {
+  "desc": "Leaside: Elevator out of service between Eglinton Avenue north side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 10, 2026.",
+  "header": "Leaside: Elevator ELV02-B out of"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
