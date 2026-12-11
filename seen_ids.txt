@@ -35,6 +35,10 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "94 Wellesley: Detour eastbound v": {
+  "desc": "94 Wellesley: Detour eastbound via Yonge St, Carlton St and Jarvis St due to a blocked road.",
+  "header": "94 Wellesley: Detour eastbound v"
+ },
  "941 Keele Express: Detour northb": {
   "desc": "941 Keele Express: Detour northbound via Weston Rd, Rogers Rd and Keele St due to a collision.",
   "header": "941 Keele Express: Detour northb"
