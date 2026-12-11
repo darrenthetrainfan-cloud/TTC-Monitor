@@ -43,6 +43,10 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "939 Finch Express: Detour via Ba": {
+  "desc": "939 Finch Express: Detour via Bayview Ave, Cummer Ave and Leslie St due to a collision.",
+  "header": "939 Finch Express: Detour via Ba"
+ },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
   "header": "Bay: Elevator out of service bet"
@@ -50,10 +54,6 @@
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
- },
- "Finch: Elevator 22Y1L out of ser": {
-  "desc": "Finch: Elevator out of service between fares concourse and Line 1 centre platform due to a technical problem.",
-  "header": "Finch: Elevator 22Y1L out of ser"
  },
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
