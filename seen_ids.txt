@@ -23,6 +23,10 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
+ "55 Warren Park: Detour via Bralo": {
+  "desc": "55 Warren Park: Detour via Bralorne Cres due to construction.",
+  "header": "55 Warren Park: Detour via Bralo"
+ },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
@@ -46,5 +50,9 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
+ },
+ "St Clair West: Elevator 3S4L out": {
+  "desc": "St Clair West: Elevator out of service between St Clair Ave W north side entrance and bus and streetcar platform while we perform maintenance.",
+  "header": "St Clair West: Elevator 3S4L out"
  }
 }
