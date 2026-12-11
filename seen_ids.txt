@@ -54,9 +54,5 @@
  "Spadina: Elevator 2B3L out of se": {
   "desc": "Spadina: Elevator out of service between south concourse and Line 2 eastbound platform while we perform maintenance.",
   "header": "Spadina: Elevator 2B3L out of se"
- },
- "St Patrick: Elevator 4Y1L out of": {
-  "desc": "St Patrick: Elevator out of service between concourse and Line 1 centre platform while we perform maintenance.",
-  "header": "St Patrick: Elevator 4Y1L out of"
  }
 }
