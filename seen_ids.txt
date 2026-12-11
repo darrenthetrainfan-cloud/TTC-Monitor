@@ -7,6 +7,10 @@
   "desc": "123 Sherway: Detour northbound via The Queensway, Atomic Ave, Avenue Rd and North Queen St due to a collision.",
   "header": "123 Sherway: Detour northbound v"
  },
+ "19 Bay: Detour via Davenport Rd,": {
+  "desc": "19 Bay: Detour via Davenport Rd, Yonge St and Yorkville Ave due to police activity.",
+  "header": "19 Bay: Detour via Davenport Rd,"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
