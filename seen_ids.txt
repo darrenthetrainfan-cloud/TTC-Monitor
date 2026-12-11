@@ -43,6 +43,10 @@
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
  },
+ "Line 1 Yonge-University: Delays": {
+  "desc": "Line 1 Yonge-University: Delays southbound at TMU station due to a medical emergency. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Delays"
+ },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
@@ -50,6 +54,10 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
+ },
+ "Spadina: Elevator 2B2L out of se": {
+  "desc": "Spadina: Elevator out of service between south concourse and Line 2 westbound platform while we perform maintenance.",
+  "header": "Spadina: Elevator 2B2L out of se"
  },
  "St Clair West: Elevator 3S4L out": {
   "desc": "St Clair West: Elevator out of service between St Clair Ave W north side entrance and bus and streetcar platform while we perform maintenance.",
