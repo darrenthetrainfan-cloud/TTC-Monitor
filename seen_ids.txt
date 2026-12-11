@@ -3,42 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "113 Danforth: Buses are not stop": {
-  "desc": "113 Danforth: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "113 Danforth: Buses are not stop"
- },
- "116 Morningside: Buses are not s": {
-  "desc": "116 Morningside: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "116 Morningside: Buses are not s"
- },
- "12 Kingston Rd: Buses are not st": {
-  "desc": "12 Kingston Rd: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "12 Kingston Rd: Buses are not st"
- },
- "129 Mccowan North: Buses are not": {
-  "desc": "129 Mccowan North: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "129 Mccowan North: Buses are not"
- },
- "131 Nugget: Buses are not stoppi": {
-  "desc": "131 Nugget: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "131 Nugget: Buses are not stoppi"
- },
- "133 Neilson: Buses are not stopp": {
-  "desc": "133 Neilson: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "133 Neilson: Buses are not stopp"
- },
- "154 Curran Hall: Buses are not s": {
-  "desc": "154 Curran Hall: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "154 Curran Hall: Buses are not s"
- },
- "20 Cliffside: Buses are not stop": {
-  "desc": "20 Cliffside: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "20 Cliffside: Buses are not stop"
- },
- "21 Brimley: Buses are not stoppi": {
-  "desc": "21 Brimley: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "21 Brimley: Buses are not stoppi"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -46,18 +10,6 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
- },
- "34 Eglinton: Buses are not stopp": {
-  "desc": "34 Eglinton: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "34 Eglinton: Buses are not stopp"
- },
- "38 Highland Creek: Buses are not": {
-  "desc": "38 Highland Creek: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "38 Highland Creek: Buses are not"
- },
- "43 Kennedy: Buses are not stoppi": {
-  "desc": "43 Kennedy: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "43 Kennedy: Buses are not stoppi"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -75,37 +27,9 @@
   "desc": "55 Warren Park: Detour via Bralorne Cres due to construction.",
   "header": "55 Warren Park: Detour via Bralo"
  },
- "57 Midland: Buses are not stoppi": {
-  "desc": "57 Midland: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "57 Midland: Buses are not stoppi"
- },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "86 Scarborough: Buses are not st": {
-  "desc": "86 Scarborough: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "86 Scarborough: Buses are not st"
- },
- "903 Kennedy-Progress Express: Bu": {
-  "desc": "903 Kennedy-Progress Express: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "903 Kennedy-Progress Express: Bu"
- },
- "905 Eglinton East Express: Buses": {
-  "desc": "905 Eglinton East Express: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "905 Eglinton East Express: Buses"
- },
- "938 Highland Creek Express: Buse": {
-  "desc": "938 Highland Creek Express: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "938 Highland Creek Express: Buse"
- },
- "943 Kennedy Express: Buses are n": {
-  "desc": "943 Kennedy Express: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "943 Kennedy Express: Buses are n"
- },
- "986 Scarborough Express: Buses a": {
-  "desc": "986 Scarborough Express: Bypass near Kennedy Station at Bus Bay 3 while we respond to a security incident.",
-  "header": "986 Scarborough Express: Buses a"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
@@ -128,7 +52,11 @@
   "header": "Have proof of payment ready for"
  },
  "Line 2 Bloor-Danforth: No servic": {
-  "desc": "Line 2 Bloor-Danforth: No service between Kennedy and Warden stations due to a security incident. Thank you for your patience.",
+  "desc": "Line 2 Bloor-Danforth: No service between Kennedy and Warden stations due to a security incident. Shuttle buses are on the way to operate between Woodbine and Kennedy. Thank you for your patience.",
+  "header": "Line 2 Bloor-Danforth: No servic"
+ },
+ "Line 2 Bloor-Danforth: No servic #2": {
+  "desc": "Line 2 Bloor-Danforth: No service between Woodbine and Kennedy stations due to a trespasser at track level. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: No servic"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
