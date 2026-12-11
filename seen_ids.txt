@@ -43,6 +43,10 @@
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
  },
+ "Finch: Elevator 22Y4L out of ser": {
+  "desc": "Finch: Elevator out of service between Passenger Pick-up and Drop-off entrance and fares concourse while we perform maintenance.",
+  "header": "Finch: Elevator 22Y4L out of ser"
+ },
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
@@ -58,9 +62,5 @@
  "Spadina: Elevator 2B2L out of se": {
   "desc": "Spadina: Elevator out of service between south concourse and Line 2 westbound platform while we perform maintenance.",
   "header": "Spadina: Elevator 2B2L out of se"
- },
- "St Clair West: Elevator 3S4L out": {
-  "desc": "St Clair West: Elevator out of service between St Clair Ave W north side entrance and bus and streetcar platform while we perform maintenance.",
-  "header": "St Clair West: Elevator 3S4L out"
  }
 }
