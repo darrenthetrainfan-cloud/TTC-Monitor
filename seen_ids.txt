@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "123 Sherway: Detour northbound v": {
-  "desc": "123 Sherway: Detour northbound via The Queensway, Atomic Ave, Avenue Rd and North Queen St due to a collision.",
-  "header": "123 Sherway: Detour northbound v"
- },
  "19 Bay: Detour via Davenport Rd,": {
   "desc": "19 Bay: Detour via Davenport Rd, Church St and Bloor St W due to police activity.",
   "header": "19 Bay: Detour via Davenport Rd,"
@@ -22,10 +18,6 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
- },
- "34 Eglinton: Detour eastbound vi": {
-  "desc": "34 Eglinton: Detour eastbound via Oriole Pkwy, Anderson Ave and Duplex Ave due to a collision.",
-  "header": "34 Eglinton: Detour eastbound vi"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
