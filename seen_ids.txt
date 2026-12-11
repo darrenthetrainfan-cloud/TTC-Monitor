@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "126 Christie: Buses are not stop": {
-  "desc": "126 Christie: Bypass near St Clair Station at Lower Platform Bus Bay 4 while we respond to a security incident.",
-  "header": "126 Christie: Buses are not stop"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -15,21 +11,9 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "307 Bathurst: Buses are not stop": {
-  "desc": "307 Bathurst: Bypass near St Clair Station at Lower Platform Bus Bay 4 while we respond to a security incident.",
-  "header": "307 Bathurst: Buses are not stop"
- },
  "31 Greenwood: No service northbo": {
   "desc": "31 Greenwood: No service northbound near Greenwood Station at Bus Bay 2 due to construction.",
   "header": "31 Greenwood: No service northbo"
- },
- "320 Yonge: Buses are not stoppin": {
-  "desc": "320 Yonge: Bypass near St Clair Station at Lower Platform Bus Bay 4 while we respond to a security incident.",
-  "header": "320 Yonge: Buses are not stoppin"
- },
- "33 Forest Hill: Buses are not st": {
-  "desc": "33 Forest Hill: Bypass near St Clair Station at Lower Platform Bus Bay 4 while we respond to a security incident.",
-  "header": "33 Forest Hill: Buses are not st"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -43,29 +27,9 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
- "7 Bathurst: Buses are not stoppi": {
-  "desc": "7 Bathurst: Bypass near St Clair Station at Lower Platform Bus Bay 4 while we respond to a security incident.",
-  "header": "7 Bathurst: Buses are not stoppi"
- },
- "74 Mount Pleasant: Buses are not": {
-  "desc": "74 Mount Pleasant: Bypass near St Clair Station at Lower Platform Bus Bay 4 while we respond to a security incident.",
-  "header": "74 Mount Pleasant: Buses are not"
- },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "88 South Leaside: Buses are not": {
-  "desc": "88 South Leaside: Bypass near St Clair Station at Lower Platform Bus Bay 4 while we respond to a security incident.",
-  "header": "88 South Leaside: Buses are not"
- },
- "90 Vaughan: Buses are not stoppi": {
-  "desc": "90 Vaughan: Bypass near St Clair Station at Lower Platform Bus Bay 4 while we respond to a security incident.",
-  "header": "90 Vaughan: Buses are not stoppi"
- },
- "97 Yonge: Buses are not stopping": {
-  "desc": "97 Yonge: Bypass near St Clair Station at Lower Platform Bus Bay 4 while we respond to a security incident.",
-  "header": "97 Yonge: Buses are not stopping"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
@@ -82,10 +46,6 @@
  "Line 1 Yonge-University: Delays": {
   "desc": "Line 1 Yonge-University: Delays northbound at Summerhill station due to a medical emergency. Thank you for your patience.",
   "header": "Line 1 Yonge-University: Delays"
- },
- "Line 1 Yonge-University: Trains": {
-  "desc": "Line 1 Yonge-University: Bypass at St Clair station due to a security incident. Thank you for your patience.",
-  "header": "Line 1 Yonge-University: Trains"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
