@@ -67,6 +67,10 @@
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
  },
+ "Queen's Park: Elevator 3Y1L out": {
+  "desc": "Queen's Park: Elevator out of service between College St northeast entrance and concourse while we perform maintenance.",
+  "header": "Queen's Park: Elevator 3Y1L out"
+ },
  "Sheppard West: Elevator 9S2L out": {
   "desc": "Sheppard West: Elevator out of service between bus platform, concourse and Line 1 platform while we perform maintenance.",
   "header": "Sheppard West: Elevator 9S2L out"
