@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "189 Stockyards: Detour via Bloor": {
+  "desc": "189 Stockyards: Detour via Bloor St W, High Park Ave and Glenlake Ave due to a Toronto fire investigation.",
+  "header": "189 Stockyards: Detour via Bloor"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -31,9 +35,17 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
- "89 Weston: Detour via Annette St": {
-  "desc": "89 Weston: Detour via Annette St, High Park Ave and Bloor St W due to a Toronto fire investigation.",
-  "header": "89 Weston: Detour via Annette St"
+ "89 Weston: Detour northbound via": {
+  "desc": "89 Weston: Detour northbound via Annette St, High Park Ave and Bloor St W due to a Toronto fire investigation.",
+  "header": "89 Weston: Detour northbound via"
+ },
+ "941 Keele Express: Detour via Bl": {
+  "desc": "941 Keele Express: Detour via Bloor St W, High Park Ave and Annette St due to a Toronto fire investigation.",
+  "header": "941 Keele Express: Detour via Bl"
+ },
+ "989 Weston Express: Detour north": {
+  "desc": "989 Weston Express: Detour northbound via Annette St, High Park Ave and Bloor St W due to a Toronto fire investigation.",
+  "header": "989 Weston Express: Detour north"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
