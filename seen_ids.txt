@@ -62,5 +62,9 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
+ },
+ "Sheppard West: Elevator 9S2L out": {
+  "desc": "Sheppard West: Elevator out of service between bus platform, concourse and Line 1 platform while we perform maintenance.",
+  "header": "Sheppard West: Elevator 9S2L out"
  }
 }
