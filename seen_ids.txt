@@ -19,10 +19,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "36 Finch West: Detour via Greenv": {
-  "desc": "36 Finch West: Detour via Greenview Ave and Hendon Ave due to a collision.",
-  "header": "36 Finch West: Detour via Greenv"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
