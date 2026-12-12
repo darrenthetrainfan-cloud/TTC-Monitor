@@ -7,6 +7,10 @@
   "desc": "19 Bay: Detour southbound via Adelaide St E and Yonge St due to a collision.",
   "header": "19 Bay: Detour southbound via Ad"
  },
+ "19 Bay: Detour southbound via Ad #2": {
+  "desc": "19 Bay: Detour southbound via Adelaide St E and Yonge St due to a collision.",
+  "header": "19 Bay: Detour southbound via Ad"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
