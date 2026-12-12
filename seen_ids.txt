@@ -11,6 +11,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "329 Dufferin: Detour southbound": {
+  "desc": "329 Dufferin: Detour southbound via Kennard Ave, Wilson Heights Blvd and Sheppard Ave W due to a collision.",
+  "header": "329 Dufferin: Detour southbound"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
