@@ -19,6 +19,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "34 Eglinton: Detour westbound vi": {
+  "desc": "34 Eglinton: Detour westbound via Don Mills Rd, Overlea Blvd and Laird Dr due to a collision.",
+  "header": "34 Eglinton: Detour westbound vi"
+ },
  "36 Finch West: Detour via Greenv": {
   "desc": "36 Finch West: Detour via Greenview Ave and Hendon Ave due to a collision.",
   "header": "36 Finch West: Detour via Greenv"
