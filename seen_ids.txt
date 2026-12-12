@@ -3,14 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "19 Bay: Detour southbound via Ad": {
-  "desc": "19 Bay: Detour southbound via Adelaide St E and Yonge St due to a collision.",
-  "header": "19 Bay: Detour southbound via Ad"
- },
- "19 Bay: Detour southbound via Ad #2": {
-  "desc": "19 Bay: Detour southbound via Adelaide St E and Yonge St due to a collision.",
-  "header": "19 Bay: Detour southbound via Ad"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -23,13 +15,9 @@
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
- "503 Kingston Rd: Detour eastboun": {
-  "desc": "503 Kingston Rd: Detour eastbound via Bay St, Adelaide St E and Church Ave due to a collision.",
-  "header": "503 Kingston Rd: Detour eastboun"
- },
- "504 King: Detour eastbound via S": {
-  "desc": "504 King: Detour eastbound via Spadina Ave, Queen St E, York St, Adelaide St E and Church St due to a collision.",
-  "header": "504 King: Detour eastbound via S"
+ "501 Queen: Detour westbound via": {
+  "desc": "501 Queen: Detour westbound via Spadina Ave, King St W and Shaw St due to police activity.",
+  "header": "501 Queen: Detour westbound via"
  },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
