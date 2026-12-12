@@ -51,6 +51,14 @@
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
  },
+ "Line 1 Yonge-University: Delays": {
+  "desc": "Line 1 Yonge-University: Delays southbound at St George station due to an emergency alarm on board a train. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Delays"
+ },
+ "Line 2 Bloor-Danforth: Delays we": {
+  "desc": "Line 2 Bloor-Danforth: Delays westbound at Bloor-Yonge station due to debris at track level. Thank you for your patience.",
+  "header": "Line 2 Bloor-Danforth: Delays we"
+ },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
