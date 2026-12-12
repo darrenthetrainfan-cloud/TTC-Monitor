@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "16 Mccowan: Detour northbound vi": {
+  "desc": "16 Mccowan: Detour northbound via St Clair Ave E and Midland Ave due to a collision.",
+  "header": "16 Mccowan: Detour northbound vi"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
