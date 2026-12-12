@@ -23,9 +23,9 @@
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
  },
- "505 Dundas: No service between D": {
-  "desc": "505 Dundas: No service between Dundas West Station at Bay 5 and Dundas St West at Lansdowne Ave due to a blocked track.",
-  "header": "505 Dundas: No service between D"
+ "505 Dundas: Detour via Dundas St": {
+  "desc": "505 Dundas: Detour via Dundas St E, Broadview Ave and Parliament St due to a collision.",
+  "header": "505 Dundas: Detour via Dundas St"
  },
  "506 Carlton: No service between": {
   "desc": "506 Carlton: No service between High Park Loop and College St at Lansdowne Ave due to a blocked track.",
