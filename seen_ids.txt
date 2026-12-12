@@ -24,7 +24,7 @@
   "header": "503 Kingston Rd: Detour eastboun"
  },
  "504 King: Detour eastbound via S": {
-  "desc": "504 King: Detour eastbound via Spadina Ave, Queen St E and Church St due to a collision.",
+  "desc": "504 King: Detour eastbound via Spadina Ave, Queen St E, York St, Adelaide St E and Church St due to a collision.",
   "header": "504 King: Detour eastbound via S"
  },
  "504 King: Detour westbound via C": {
