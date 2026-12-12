@@ -27,10 +27,6 @@
   "desc": "505 Dundas: Detour via Dundas St E, Broadview Ave and Parliament St due to a collision.",
   "header": "505 Dundas: Detour via Dundas St"
  },
- "506 Carlton: No service between": {
-  "desc": "506 Carlton: No service between High Park Loop and College St at Lansdowne Ave due to a blocked track.",
-  "header": "506 Carlton: No service between"
- },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
