@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "300 Bloor-Danforth: Detour eastb": {
+  "desc": "300 Bloor-Danforth: Detour eastbound via Islington Ave and Aberfoyle Cres due to a collision.",
+  "header": "300 Bloor-Danforth: Detour eastb"
+ },
  "301 Queen: Detour eastbound via": {
   "desc": "301 Queen: Detour eastbound via Shaw St, King St W, Bathurst St and Queen St W due to a collision.",
   "header": "301 Queen: Detour eastbound via"
