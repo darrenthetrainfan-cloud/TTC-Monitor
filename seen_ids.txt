@@ -3,9 +3,9 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "116 Morningside: Detour via Miln": {
-  "desc": "116 Morningside: Detour via Milner Ave, Grand Marshall Dr and Sheppard Ave W due to a collision.",
-  "header": "116 Morningside: Detour via Miln"
+ "116 Morningside: Detour eastboun": {
+  "desc": "116 Morningside: Detour eastbound via Milner Ave, Grand Marshall Dr and Sheppard Ave W due to a collision.",
+  "header": "116 Morningside: Detour eastboun"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
