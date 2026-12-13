@@ -15,6 +15,10 @@
   "desc": "133 Neilson: Detour via Eglinton Ave E, Midland Ave and Lawrence Ave E while we respond to a security incident.",
   "header": "133 Neilson: Detour via Eglinton"
  },
+ "154 Curran Hall: No service near": {
+  "desc": "154 Curran Hall: No service near Tara Mooregate while we respond to a security incident.",
+  "header": "154 Curran Hall: No service near"
+ },
  "301 Queen: Detour via Shaw St, K": {
   "desc": "301 Queen: Detour via Shaw St, King St W and Spadina Ave due to a collision.",
   "header": "301 Queen: Detour via Shaw St, K"
