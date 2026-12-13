@@ -3,6 +3,18 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "129 Mccowan North: Detour via Eg": {
+  "desc": "129 Mccowan North: Detour via Eglinton Ave E, Midland Ave and Lawrence Ave E while we respond to a security incident.",
+  "header": "129 Mccowan North: Detour via Eg"
+ },
+ "131 Nugget: Detour via Eglinton": {
+  "desc": "131 Nugget: Detour via Eglinton Ave E, Midland Ave and Lawrence Ave E while we respond to a security incident.",
+  "header": "131 Nugget: Detour via Eglinton"
+ },
+ "133 Neilson: Detour via Eglinton": {
+  "desc": "133 Neilson: Detour via Eglinton Ave E, Midland Ave and Lawrence Ave E while we respond to a security incident.",
+  "header": "133 Neilson: Detour via Eglinton"
+ },
  "301 Queen: Detour via Shaw St, K": {
   "desc": "301 Queen: Detour via Shaw St, King St W and Spadina Ave due to a collision.",
   "header": "301 Queen: Detour via Shaw St, K"
@@ -14,6 +26,10 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
+ },
+ "38 Highland Creek: Detour via Eg": {
+  "desc": "38 Highland Creek: Detour via Eglinton Ave E, Midland Ave and Lawrence Ave E while we respond to a security incident.",
+  "header": "38 Highland Creek: Detour via Eg"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -30,6 +46,18 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
+ },
+ "903 Kennedy-Progress Express: De": {
+  "desc": "903 Kennedy-Progress Express: Detour via Eglinton Ave E, Midland Ave and Lawrence Ave E while we respond to a security incident.",
+  "header": "903 Kennedy-Progress Express: De"
+ },
+ "938 Highland Creek Express: Deto": {
+  "desc": "938 Highland Creek Express: Detour via Eglinton Ave E, Midland Ave and Lawrence Ave E while we respond to a security incident.",
+  "header": "938 Highland Creek Express: Deto"
+ },
+ "943 Kennedy Express: Detour via": {
+  "desc": "943 Kennedy Express: Detour via Eglinton Ave E, Midland Ave and Lawrence Ave E while we respond to a security incident.",
+  "header": "943 Kennedy Express: Detour via"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
