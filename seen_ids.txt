@@ -7,13 +7,9 @@
   "desc": "300 Bloor-Danforth: Detour eastbound via Islington Ave and Aberfoyle Cres due to a collision.",
   "header": "300 Bloor-Danforth: Detour eastb"
  },
- "301 Queen: Detour eastbound via": {
-  "desc": "301 Queen: Detour eastbound via Shaw St, King St W, Bathurst St and Queen St W due to a collision.",
-  "header": "301 Queen: Detour eastbound via"
- },
- "301 Queen: Detour westbound via": {
-  "desc": "301 Queen: Detour westbound via Bathurst St, Dundas St W, Howard Park Ave, Roncesvalles Ave and Queen St W due to a collision.",
-  "header": "301 Queen: Detour westbound via"
+ "301 Queen: Detour via Shaw St, K": {
+  "desc": "301 Queen: Detour via Shaw St, King St W and Spadina Ave due to a collision.",
+  "header": "301 Queen: Detour via Shaw St, K"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
