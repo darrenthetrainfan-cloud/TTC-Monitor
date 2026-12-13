@@ -19,10 +19,6 @@
   "desc": "31 Greenwood: Bypass near Greenwood Station at Bus Bay 2 due to construction.",
   "header": "31 Greenwood: Buses are not stop"
  },
- "38 Highland Creek: Detour eastbo": {
-  "desc": "38 Highland Creek: Detour eastbound via Port Union Rd, Island Rd, East Street and E Ave - Rouge Hill Go Station due to a collision.",
-  "header": "38 Highland Creek: Detour eastbo"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
