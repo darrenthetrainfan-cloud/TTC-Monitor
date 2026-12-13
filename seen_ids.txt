@@ -12,11 +12,11 @@
   "header": "305 Dundas: Detour eastbound via"
  },
  "45 Kipling: Detour via Beaverbro": {
-  "desc": "45 Kipling: Detour via Beaverbrook Ave and Lloyd Manor Rd due to a blocked road.",
+  "desc": "45 Kipling: Detour via Beaverbrook Ave and Lloyd Manor Rd due to police activity.",
   "header": "45 Kipling: Detour via Beaverbro"
  },
  "48 Rathburn: Detour via Shadowbr": {
-  "desc": "48 Rathburn: Detour via Shadowbrook Dr, Beaverbrook Ave and Kipling Ave due to a blocked road.",
+  "desc": "48 Rathburn: Detour via Shadowbrook Dr, Beaverbrook Ave and Kipling Ave due to police activity.",
   "header": "48 Rathburn: Detour via Shadowbr"
  },
  "501 Queen: Detour eastbound via": {
