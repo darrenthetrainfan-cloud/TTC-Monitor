@@ -3,9 +3,9 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "17 Birchmount: Detour northbound": {
-  "desc": "17 Birchmount: Detour northbound via Eglinton Ave E, Rosemount Dr and Ranstone Gdns due to a collision.",
-  "header": "17 Birchmount: Detour northbound"
+ "116 Morningside: Detour via Miln": {
+  "desc": "116 Morningside: Detour via Milner Ave, Grand Marshall Dr and Sheppard Ave W due to a collision.",
+  "header": "116 Morningside: Detour via Miln"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
@@ -66,10 +66,6 @@
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
- },
- "Line 5 Eglinton: Delays westboun": {
-  "desc": "Line 5 Eglinton: Delays westbound at O'Connor station due to an emergency alarm on board a train. Thank you for your patience.",
-  "header": "Line 5 Eglinton: Delays westboun"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
