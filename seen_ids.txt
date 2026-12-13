@@ -31,6 +31,10 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "96 Wilson: Detour via Albion Rd": {
+  "desc": "96 Wilson: Detour via Albion Rd and Humberline Dr due to a blocked road.",
+  "header": "96 Wilson: Detour via Albion Rd"
+ },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
   "header": "Bay: Elevator out of service bet"
