@@ -3,18 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "11 Bayview: Buses are not stoppi": {
-  "desc": "11 Bayview: Bypass near Davisville Station at Bus Bay 5 while we respond to a security incident.",
-  "header": "11 Bayview: Buses are not stoppi"
- },
- "14 Glencairn: Buses are not stop": {
-  "desc": "14 Glencairn: Bypass near Davisville Station at Bus Bay 5 while we respond to a security incident.",
-  "header": "14 Glencairn: Buses are not stop"
- },
- "28 Bayview South: Buses are not": {
-  "desc": "28 Bayview South: Bypass near Davisville Station at Bus Bay 5 while we respond to a security incident.",
-  "header": "28 Bayview South: Buses are not"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -39,10 +27,6 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
- "97 Yonge: Buses are not stopping": {
-  "desc": "97 Yonge: Bypass near Davisville Station at Bus Bay 5 while we respond to a security incident.",
-  "header": "97 Yonge: Buses are not stopping"
- },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
   "header": "Bay: Elevator out of service bet"
@@ -54,10 +38,6 @@
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
- },
- "Line 1 Yonge-University: Trains": {
-  "desc": "Line 1 Yonge-University: Bypass at Davisville station due to a security incident. Thank you for your patience.",
-  "header": "Line 1 Yonge-University: Trains"
  },
  "Line 2 Bloor-Danforth: There is": {
   "desc": "There is no subway service on Line 2 Bloor-Danforth between Warden and Kennedy stations due to planned track work. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 13.",
