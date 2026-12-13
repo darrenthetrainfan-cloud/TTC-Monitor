@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "300 Bloor-Danforth: Detour eastb": {
-  "desc": "300 Bloor-Danforth: Detour eastbound via Islington Ave and Aberfoyle Cres due to a collision.",
-  "header": "300 Bloor-Danforth: Detour eastb"
- },
  "301 Queen: Detour via Shaw St, K": {
   "desc": "301 Queen: Detour via Shaw St, King St W and Spadina Ave due to a collision.",
   "header": "301 Queen: Detour via Shaw St, K"
@@ -16,7 +12,7 @@
   "header": "301 Queen: No service near Lake"
  },
  "304 King: Delays between King St": {
-  "desc": "304 King: Delays between King St West at Spadina Ave West Side and King St West at Bathurst St due to congestion.",
+  "desc": "304 King: Delays between King St West at Spadina Ave West Side and King St West at Bathurst St due to pedestrian and vehicular traffic in area.",
   "header": "304 King: Delays between King St"
  },
  "305 Dundas: Detour eastbound via": {
