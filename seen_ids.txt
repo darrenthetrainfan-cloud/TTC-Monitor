@@ -7,9 +7,9 @@
   "desc": "133 Neilson: Detour northbound via Markham Rd, Brimorton Dr and Scarborough Golf Club Rd due to a collision.",
   "header": "133 Neilson: Detour northbound v"
  },
- "185 Sheppard Central: Detour wes": {
-  "desc": "185 Sheppard Central: Detour westbound via Wilfred Ave, Maplehurst Ave and Willowdale Ave due to a Toronto fire investigation.",
-  "header": "185 Sheppard Central: Detour wes"
+ "185 Sheppard Central: Detour via": {
+  "desc": "185 Sheppard Central: Detour via Willowdale Ave, Spring Garden Ave and Bayview Ave due to a Toronto fire investigation.",
+  "header": "185 Sheppard Central: Detour via"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
