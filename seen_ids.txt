@@ -11,6 +11,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "41 Keele: Detour northbound via": {
+  "desc": "41 Keele: Detour northbound via Junction Rd and Old Weston Rd due to a collision.",
+  "header": "41 Keele: Detour northbound via"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -26,10 +30,6 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "89 Weston: Detour northbound via": {
-  "desc": "89 Weston: Detour northbound via Junction Rd, Old Weston Rd and Rogers Rd due to a blocked road.",
-  "header": "89 Weston: Detour northbound via"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
