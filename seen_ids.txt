@@ -31,6 +31,10 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "89 Weston: Detour northbound via": {
+  "desc": "89 Weston: Detour northbound via Junction Rd, Old Weston Rd and Rogers Rd due to a blocked road.",
+  "header": "89 Weston: Detour northbound via"
+ },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
   "header": "Bay: Elevator out of service bet"
