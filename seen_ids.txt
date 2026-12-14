@@ -15,10 +15,6 @@
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
- "503 Kingston Rd: Detour via Jarv": {
-  "desc": "503 Kingston Rd: Detour via Jarvis St, Front St E and Sherbourne St due to a collision.",
-  "header": "503 Kingston Rd: Detour via Jarv"
- },
  "504 King: Delays between King St": {
   "desc": "504 King: Delays between King St West at Jarvis St East Side and King St East at Sherbourne St due to a collision.",
   "header": "504 King: Delays between King St"
