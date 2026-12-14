@@ -7,9 +7,9 @@
   "desc": "133 Neilson: Detour northbound via Markham Rd, Brimorton Dr and Scarborough Golf Club Rd due to a collision.",
   "header": "133 Neilson: Detour northbound v"
  },
- "16 Mccowan: Detour southbound vi": {
-  "desc": "16 Mccowan: Detour southbound via Barrymore Rd due to a collision.",
-  "header": "16 Mccowan: Detour southbound vi"
+ "185 Sheppard Central: Detour wes": {
+  "desc": "185 Sheppard Central: Detour westbound via Wilfred Ave, Maplehurst Ave and Willowdale Ave due to a Toronto fire investigation.",
+  "header": "185 Sheppard Central: Detour wes"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
@@ -35,10 +35,6 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
- "63 Ossington: Detour southbound": {
-  "desc": "63 Ossington: Detour southbound via Bloor St W, Dovercourt Rd and Hepbourne St due to police activity.",
-  "header": "63 Ossington: Detour southbound"
- },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
@@ -60,10 +56,6 @@
   "header": "Have proof of payment ready for"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
-  "desc": "Line 2 Bloor-Danforth: Bypass westbound at Broadview station due to a security incident. Thank you for your patience.",
-  "header": "Line 2 Bloor-Danforth: Trains ar"
- },
- "Line 2 Bloor-Danforth: Trains ar #2": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
