@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "133 Neilson: Detour northbound v": {
+  "desc": "133 Neilson: Detour northbound via Markham Rd, Brimorton Dr and Scarborough Golf Club Rd due to a collision.",
+  "header": "133 Neilson: Detour northbound v"
+ },
  "16 Mccowan: Detour southbound vi": {
   "desc": "16 Mccowan: Detour southbound via Barrymore Rd due to a collision.",
   "header": "16 Mccowan: Detour southbound vi"
@@ -14,6 +18,10 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
+ },
+ "38 Highland Creek: Detour eastbo": {
+  "desc": "38 Highland Creek: Detour eastbound via Markham Rd, Brimorton Dr and Scarborough Golf Club Rd due to a collision.",
+  "header": "38 Highland Creek: Detour eastbo"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -30,6 +38,10 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
+ },
+ "95 York Mills: Detour eastbound": {
+  "desc": "95 York Mills: Detour eastbound via Markham Rd, Brimorton Dr and Scarborough Golf Club Rd due to a collision.",
+  "header": "95 York Mills: Detour eastbound"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
