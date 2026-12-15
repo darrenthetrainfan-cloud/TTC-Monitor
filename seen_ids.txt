@@ -31,6 +31,10 @@
   "desc": "510 Spadina: Detour via College St, Bathurst St and Bathurst Station while we fix a mechanical problem.",
   "header": "510 Spadina: Detour via College"
  },
+ "511 Bathurst: Detour northbound": {
+  "desc": "511 Bathurst: Detour northbound via King St W, Spadina Ave and College St while we deal with an operational problem.",
+  "header": "511 Bathurst: Detour northbound"
+ },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
