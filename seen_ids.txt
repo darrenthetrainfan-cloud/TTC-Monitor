@@ -32,7 +32,7 @@
   "header": "79 Scarlett Rd: Detour northboun"
  },
  "97 Yonge: Detour via Wellington": {
-  "desc": "97 Yonge: Detour via Wellington St W, Bay St and King St W due to construction.",
+  "desc": "97 Yonge: Detour via Wellington St W, Bay St and Front St W due to construction.",
   "header": "97 Yonge: Detour via Wellington"
  },
  "Bay: Elevator out of service bet": {
