@@ -16,7 +16,7 @@
   "header": "501 Queen: Detour eastbound via"
  },
  "501 Queen: Detour westbound via": {
-  "desc": "501 Queen: Detour westbound via Bathurst St, Dundas St W, Howard Park Ave and Dundas St W due to a blocked track.",
+  "desc": "501 Queen: Detour westbound via Spadina Ave, Dundas St W and Roncesvalles Ave due to a blocked track.",
   "header": "501 Queen: Detour westbound via"
  },
  "504 King: Detour westbound via B": {
