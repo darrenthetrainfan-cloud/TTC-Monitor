@@ -11,6 +11,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "501 Queen: Delays between Queen": {
+  "desc": "501 Queen: Delays between Queen St East at Woodbine Ave and Queen St East at Kingston Rd due to Funeral procession.",
+  "header": "501 Queen: Delays between Queen"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -52,7 +56,7 @@
   "header": "Have proof of payment ready for"
  },
  "Line 1 Yonge-University: No serv": {
-  "desc": "Line 1 Yonge-University: No service between Sheppard West and Lawrence West stations due to a mechanical issue. Shuttle buses are on the way. Thank you for your patience.",
+  "desc": "Line 1 Yonge-University: No service between Sheppard West and Lawrence West stations due to a mechanical issue. Shuttle buses are running between Sheppard West and Lawrence West. Thank you for your patience.",
   "header": "Line 1 Yonge-University: No serv"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
