@@ -31,10 +31,6 @@
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
   "header": "Bay: Elevator out of service bet"
  },
- "Bayview: Elevator 55P1L out of s": {
-  "desc": "Bayview: Elevator out of service between Bayview Ave east side entrance and west concourse while we perform maintenance.",
-  "header": "Bayview: Elevator 55P1L out of s"
- },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
