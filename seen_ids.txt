@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "19 Bay: Detour southbound via Ki": {
-  "desc": "19 Bay: Detour southbound via King St W, Church St, The Esplanade and Yonge St due to construction.",
-  "header": "19 Bay: Detour southbound via Ki"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -30,10 +26,6 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "97 Yonge: Detour via Wellington": {
-  "desc": "97 Yonge: Detour via Wellington St W, Bay St and Front St W due to construction.",
-  "header": "97 Yonge: Detour via Wellington"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
