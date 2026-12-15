@@ -27,6 +27,10 @@
   "desc": "510 Spadina: Detour via College St, Bathurst St and Bathurst Station while we fix a mechanical problem.",
   "header": "510 Spadina: Detour via College"
  },
+ "52 Lawrence West: Detour westbou": {
+  "desc": "52 Lawrence West: Detour westbound via Ledbury St, Douglas Ave and Bathurst St due to a collision.",
+  "header": "52 Lawrence West: Detour westbou"
+ },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
