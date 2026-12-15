@@ -47,6 +47,10 @@
   "desc": "Lansdowne: Elevator out of service between concourse and Line 2 (Kennedy) eastbound platform while we perform maintenance.",
   "header": "Lansdowne: Elevator 7B3L out of"
  },
+ "Leaside: Elevator ELV02-B out of": {
+  "desc": "Leaside: Elevator out of service between Eglinton Avenue north side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 15, 2026.",
+  "header": "Leaside: Elevator ELV02-B out of"
+ },
  "Line 1 Yonge-University: No serv": {
   "desc": "Line 1 Yonge-University: No service between Lawrence and Sheppard-Yonge stations due to a mechanical issue. Shuttle buses are running between Lawrence and Sheppard-Yonge. Thank you for your patience.",
   "header": "Line 1 Yonge-University: No serv"
