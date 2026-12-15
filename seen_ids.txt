@@ -20,7 +20,7 @@
   "header": "504 King: Detour westbound via C"
  },
  "510 Spadina: Detour via College": {
-  "desc": "510 Spadina: Detour via College St, Bathurst St and Bathurst Station due to a power failure.",
+  "desc": "510 Spadina: Detour via College St, Bathurst St and Bathurst Station while we fix a mechanical problem.",
   "header": "510 Spadina: Detour via College"
  },
  "53 Steeles East: Detour via Maxo": {
