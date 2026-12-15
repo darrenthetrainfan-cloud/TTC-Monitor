@@ -39,6 +39,10 @@
   "desc": "Christie: Elevator out of service between Christie Street entrance, concourse and Line 2 Kipling (westbound) platform while we perform maintenance.",
   "header": "Christie: Elevator 4B1L out of s"
  },
+ "Don Mills: Elevator 61P6L out of": {
+  "desc": "Don Mills: Elevator out of service between Fairview Mall entrance and bus platform while we perform maintenance.",
+  "header": "Don Mills: Elevator 61P6L out of"
+ },
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
