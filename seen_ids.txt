@@ -39,6 +39,10 @@
   "desc": "79 Scarlett Rd: Detour northbound via Little Ave, Weston Rd and Lawrence Ave W due to a Toronto fire investigation.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "79 Scarlett Rd: Detour southboun": {
+  "desc": "79 Scarlett Rd: Detour southbound via Weston Rd, Bellevue Ave, Hickory Tree Rd and Lawrence Ave W due to a Toronto fire investigation.",
+  "header": "79 Scarlett Rd: Detour southboun"
+ },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
   "header": "Bay: Elevator out of service bet"
