@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "129 Mccowan North: Detour northb": {
+  "desc": "129 Mccowan North: Detour northbound via S Unionville Ave, Piera Gardens , River Bend Road , West Oak Cres, Highway 7 and Bullock Dr due to a collision.",
+  "header": "129 Mccowan North: Detour northb"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
