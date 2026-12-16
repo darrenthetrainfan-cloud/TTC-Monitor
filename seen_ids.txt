@@ -31,6 +31,10 @@
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
   "header": "Bay: Elevator out of service bet"
  },
+ "Bayview: Elevator 55P3L out of s": {
+  "desc": "Bayview: Elevator out of service between east concourse and Line 4 centre platform while we perform maintenance.",
+  "header": "Bayview: Elevator 55P3L out of s"
+ },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
@@ -38,10 +42,6 @@
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
- },
- "Line 1 Yonge-University: No serv": {
-  "desc": "Line 1 Yonge-University: No service between St Clair and Union stations due to a trespasser at track level. Thank you for your patience.",
-  "header": "Line 1 Yonge-University: No serv"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
