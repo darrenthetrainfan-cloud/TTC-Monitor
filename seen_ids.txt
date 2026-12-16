@@ -55,9 +55,9 @@
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
  },
- "Line 1 Yonge-University: Delays": {
-  "desc": "Line 1 Yonge-University: Delays southbound at Queen's Park station due to an operational issue. Thank you for your patience.",
-  "header": "Line 1 Yonge-University: Delays"
+ "Line 1 Yonge-University: Trains": {
+  "desc": "Line 1 Yonge-University: Bypass at College station due to a security incident. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Trains"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
