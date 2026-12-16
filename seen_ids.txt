@@ -1,4 +1,8 @@
 {
+ "102 Markham Rd: Detour southboun": {
+  "desc": "102 Markham Rd: Detour southbound via Passmore Ave, Dynamic Dr and Turbina Ave due to a collision.",
+  "header": "102 Markham Rd: Detour southboun"
+ },
  "107 Alness-Chesswood: Detour sou": {
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
@@ -18,10 +22,6 @@
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
- },
- "505 Dundas: Detour eastbound via": {
-  "desc": "505 Dundas: Detour eastbound via College St and Spadina Ave due to a collision.",
-  "header": "505 Dundas: Detour eastbound via"
  },
  "52 Lawrence West: Detour westbou": {
   "desc": "52 Lawrence West: Detour westbound via Weston Rd and Little Ave due to a Toronto fire investigation.",
