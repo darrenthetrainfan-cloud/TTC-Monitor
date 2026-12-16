@@ -24,16 +24,8 @@
   "header": "53 Steeles East: Detour via Maxo"
  },
  "79 Scarlett Rd: Detour northboun": {
-  "desc": "79 Scarlett Rd: Detour northbound via Little Ave, Weston Rd and Lawrence Ave W due to a collision.",
-  "header": "79 Scarlett Rd: Detour northboun"
- },
- "79 Scarlett Rd: Detour northboun #2": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "79 Scarlett Rd: Detour southboun": {
-  "desc": "79 Scarlett Rd: Detour southbound via Weston Rd, Bellevue Ave, Hickory Tree Rd and Lawrence Ave W due to a collision.",
-  "header": "79 Scarlett Rd: Detour southboun"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
