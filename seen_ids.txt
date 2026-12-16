@@ -31,10 +31,6 @@
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
   "header": "Bay: Elevator out of service bet"
  },
- "Bayview: Elevator 55P3L out of s": {
-  "desc": "Bayview: Elevator out of service between east concourse and Line 4 centre platform while we perform maintenance.",
-  "header": "Bayview: Elevator 55P3L out of s"
- },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
@@ -46,10 +42,6 @@
  "Leaside: Elevator ELV03-C out of": {
   "desc": "Leaside: Elevator out of service between Eglinton Avenue south side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 16, 2026.",
   "header": "Leaside: Elevator ELV03-C out of"
- },
- "Line 2 Bloor-Danforth: No servic": {
-  "desc": "Line 2 Bloor-Danforth: No service between Woodbine and Warden stations due to a medical emergency. Thank you for your patience.",
-  "header": "Line 2 Bloor-Danforth: No servic"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
