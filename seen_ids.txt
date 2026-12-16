@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "114 Queens Quay East: Detour eas": {
+  "desc": "114 Queens Quay East: Detour eastbound via Bouchette St, Lakeshore Blvd E and Carlaw Ave due to a collision.",
+  "header": "114 Queens Quay East: Detour eas"
+ },
  "129 Mccowan North: Detour northb": {
   "desc": "129 Mccowan North: Detour northbound via S Unionville Ave, Piera Gardens , River Bend Road , West Oak Cres, Highway 7 and Bullock Dr due to a collision.",
   "header": "129 Mccowan North: Detour northb"
