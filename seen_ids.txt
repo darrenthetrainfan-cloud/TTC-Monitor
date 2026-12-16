@@ -43,9 +43,17 @@
   "desc": "Lawrence: Elevator out of service between Young Street west side entrance and Concourse while we perform maintenance.",
   "header": "Lawrence: Elevator 19Y1L out of"
  },
+ "Line 2 Bloor-Danforth: No servic": {
+  "desc": "Line 2 Bloor-Danforth: No service between Warden and Kennedy stations due to a security incident. Thank you for your patience.",
+  "header": "Line 2 Bloor-Danforth: No servic"
+ },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
+ },
+ "Line 5 Eglinton: No service betw": {
+  "desc": "Line 5 Eglinton: No service between Ionview and Kennedy stations due to a security incident. Thank you for your patience.",
+  "header": "Line 5 Eglinton: No service betw"
  },
  "Ossington: Elevator 5B2L out of": {
   "desc": "Ossington: Elevator out of service between concourse and Line 2 westbound platform while we perform maintenance.",
