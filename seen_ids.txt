@@ -19,6 +19,10 @@
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
  },
+ "504 King: No service westbound f": {
+  "desc": "504 King: No service westbound from Broadview Station at Bay 7 to Broadview Ave at Dundas St East while we respond to a medical emergency.",
+  "header": "504 King: No service westbound f"
+ },
  "505 Dundas: Detour eastbound via": {
   "desc": "505 Dundas: Detour eastbound via Parliament St, Gerrard St E and Broadview Ave while we respond to a medical emergency.",
   "header": "505 Dundas: Detour eastbound via"
