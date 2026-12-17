@@ -12,24 +12,12 @@
   "header": "305 Dundas: Detour eastbound via"
  },
  "501 Queen: Detour eastbound via": {
-  "desc": "501 Queen: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
-  "header": "501 Queen: Detour eastbound via"
- },
- "501 Queen: Detour eastbound via #2": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
- },
- "504 King: No service westbound f": {
-  "desc": "504 King: No service westbound from Broadview Station at Bay 7 to Broadview Ave at Dundas St East while we respond to a medical emergency.",
-  "header": "504 King: No service westbound f"
- },
- "505 Dundas: Detour eastbound via": {
-  "desc": "505 Dundas: Detour eastbound via Parliament St, Gerrard St E and Broadview Ave while we respond to a medical emergency.",
-  "header": "505 Dundas: Detour eastbound via"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
