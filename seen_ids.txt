@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "114 Queens Quay East: Detour eas": {
-  "desc": "114 Queens Quay East: Detour eastbound via Bouchette St, Lakeshore Blvd E and Carlaw Ave due to a collision.",
-  "header": "114 Queens Quay East: Detour eas"
- },
  "156 Millwood: Detour southbound": {
   "desc": "156 Millwood: Detour southbound via Overlea Blvd, Gateway Blvd and Don Mills Rd due to a collision.",
   "header": "156 Millwood: Detour southbound"
