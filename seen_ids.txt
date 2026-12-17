@@ -51,6 +51,10 @@
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
  },
+ "Donlands: Elevator 9D2L out of s": {
+  "desc": "Donlands: Elevator out of service between concourse and Line 2 westbound platform while we perform maintenance.",
+  "header": "Donlands: Elevator 9D2L out of s"
+ },
  "Finch: Elevator 22Y3L out of ser": {
   "desc": "Finch: Elevator out of service between bus platform and bus concourse while we perform maintenance.",
   "header": "Finch: Elevator 22Y3L out of ser"
