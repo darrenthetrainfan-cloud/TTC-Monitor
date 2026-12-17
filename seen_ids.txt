@@ -7,10 +7,6 @@
   "desc": "113 Danforth: No service between Danforth Rd at Warden Ave and Danforth Ave at Victoria Park Ave due to a collision.",
   "header": "113 Danforth: No service between"
  },
- "20 Cliffside: Detour westbound v": {
-  "desc": "20 Cliffside: Detour westbound via Warden Ave, Clonmore Dr, Gerrard St E and Victoria Park Ave due to a collision.",
-  "header": "20 Cliffside: Detour westbound v"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
