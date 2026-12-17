@@ -31,10 +31,6 @@
   "desc": "72 Pape: Bypass near Thorncliffe Park Dr East at Overlea Blvd South Side due to a collision.",
   "header": "72 Pape: Buses are not stopping"
  },
- "72 Pape: Detour northbound via B": {
-  "desc": "72 Pape: Detour northbound via Bouchette St, Lake Shore Blvd E and Carlaw Ave due to a collision.",
-  "header": "72 Pape: Detour northbound via B"
- },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
