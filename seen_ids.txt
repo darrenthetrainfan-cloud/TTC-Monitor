@@ -31,6 +31,10 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "905 Eglinton East Express: Detou": {
+  "desc": "905 Eglinton East Express: Detour eastbound via University Of Toronto Scarborough, Military Trl, Old Kingston Rd and Kingston Rd due to a collision.",
+  "header": "905 Eglinton East Express: Detou"
+ },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
   "header": "Bay: Elevator out of service bet"
