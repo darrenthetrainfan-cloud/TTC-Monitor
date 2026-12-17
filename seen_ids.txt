@@ -3,9 +3,9 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "113 Danforth: No service between": {
-  "desc": "113 Danforth: No service between Danforth Rd at Warden Ave and Danforth Ave at Victoria Park Ave due to a collision.",
-  "header": "113 Danforth: No service between"
+ "300 Bloor-Danforth: No service b": {
+  "desc": "300 Bloor-Danforth: No service between Danforth Ave at Victoria Park Ave and Danforth Rd at Warden Ave due to a blocked road.",
+  "header": "300 Bloor-Danforth: No service b"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
