@@ -35,10 +35,6 @@
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
   "header": "Bay: Elevator out of service bet"
  },
- "Caledonia: Elevator ELV02-B out": {
-  "desc": "Caledonia: Elevator out of service between Eglinton Avenue north side entrance and concourse while we perform maintenance.",
-  "header": "Caledonia: Elevator ELV02-B out"
- },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
