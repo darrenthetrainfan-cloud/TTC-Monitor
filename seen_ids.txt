@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "154 Curran Hall: Detour westboun": {
+  "desc": "154 Curran Hall: Detour westbound via Orton Park Rd and Lawrence Ave E due to a collision.",
+  "header": "154 Curran Hall: Detour westboun"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -18,10 +22,6 @@
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
- },
- "506 Carlton: Detour westbound vi": {
-  "desc": "506 Carlton: Detour westbound via Bathurst St and Dundas St W due to a blocked track.",
-  "header": "506 Carlton: Detour westbound vi"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
