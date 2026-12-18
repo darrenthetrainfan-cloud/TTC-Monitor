@@ -31,10 +31,6 @@
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
  },
- "51 Leslie: Buses are not stoppin": {
-  "desc": "51 Leslie: Bypass near Donlands Station at Bus Bay 1 while we respond to a security incident.",
-  "header": "51 Leslie: Buses are not stoppin"
- },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
@@ -42,10 +38,6 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "83 Jones: Buses are not stopping": {
-  "desc": "83 Jones: Bypass near Donlands Station at Bus Bay 1 while we respond to a security incident.",
-  "header": "83 Jones: Buses are not stopping"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
@@ -65,10 +57,6 @@
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
-  "header": "Line 2 Bloor-Danforth: Trains ar"
- },
- "Line 2 Bloor-Danforth: Trains ar #2": {
-  "desc": "Line 2 Bloor-Danforth: Bypass at Donlands station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
  "Please look both ways": {
