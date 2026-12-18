@@ -15,6 +15,10 @@
   "desc": "167 Pharmacy North: Detour via Consumers Rd and Victoria Park Ave due to a blocked road.",
   "header": "167 Pharmacy North: Detour via C"
  },
+ "25 Don Mills: Detour southbound": {
+  "desc": "25 Don Mills: Detour southbound via Overlea Blvd, Thorncliffe Ave and Overlea Blvd due to a blocked road.",
+  "header": "25 Don Mills: Detour southbound"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
