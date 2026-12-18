@@ -51,10 +51,6 @@
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
  },
- "TMU: Elevator out of service bet": {
-  "desc": "TMU: Elevator out of service between Toronto Eaton Centre entrance, Line 1 Vaughan via Union platform, and underpass while we perform maintenance.",
-  "header": "TMU: Elevator out of service bet"
- },
  "Warden: Elevator 15D1L out of se": {
   "desc": "Warden: Elevator out of service between concourse and Line 2 platform while we perform maintenance.",
   "header": "Warden: Elevator 15D1L out of se"
