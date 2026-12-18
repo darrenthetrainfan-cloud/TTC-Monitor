@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "112 West Mall: Detour southbound": {
+  "desc": "112 West Mall: Detour southbound via Bloor St W and Neilson Dr due to a collision.",
+  "header": "112 West Mall: Detour southbound"
+ },
  "134B Progress: Detour northbound": {
   "desc": "134B Progress: Detour northbound via Tapscott Rd, Passmore Ave and Markham Rd due to police activity.",
   "header": "134B Progress: Detour northbound"
