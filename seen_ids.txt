@@ -3,49 +3,13 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "129 Mccowan North: Buses are not": {
-  "desc": "129 Mccowan North: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "129 Mccowan North: Buses are not"
- },
- "130 Middlefield: Buses are not s": {
-  "desc": "130 Middlefield: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "130 Middlefield: Buses are not s"
- },
- "131 Nugget: Buses are not stoppi": {
-  "desc": "131 Nugget: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "131 Nugget: Buses are not stoppi"
- },
- "132 Milner: Buses are not stoppi": {
-  "desc": "132 Milner: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "132 Milner: Buses are not stoppi"
- },
- "133 Neilson: Buses are not stopp": {
-  "desc": "133 Neilson: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "133 Neilson: Buses are not stopp"
- },
- "134 Progress: Buses are not stop": {
-  "desc": "134 Progress: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "134 Progress: Buses are not stop"
- },
  "134B Progress: Detour northbound": {
   "desc": "134B Progress: Detour northbound via Tapscott Rd, Passmore Ave and Markham Rd due to police activity.",
   "header": "134B Progress: Detour northbound"
  },
- "16 Mccowan: Buses are not stoppi": {
-  "desc": "16 Mccowan: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "16 Mccowan: Buses are not stoppi"
- },
  "167 Pharmacy North: Detour via C": {
   "desc": "167 Pharmacy North: Detour via Consumers Rd and Victoria Park Ave due to a blocked road.",
   "header": "167 Pharmacy North: Detour via C"
- },
- "169 Huntingwood: Buses are not s": {
-  "desc": "169 Huntingwood: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "169 Huntingwood: Buses are not s"
- },
- "21 Brimley: Buses are not stoppi": {
-  "desc": "21 Brimley: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "21 Brimley: Buses are not stoppi"
  },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
@@ -54,14 +18,6 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
- },
- "38 Highland Creek: Buses are not": {
-  "desc": "38 Highland Creek: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "38 Highland Creek: Buses are not"
- },
- "43 Kennedy: Buses are not stoppi": {
-  "desc": "43 Kennedy: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "43 Kennedy: Buses are not stoppi"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -78,34 +34,6 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "9 Bellamy: Buses are not stoppin": {
-  "desc": "9 Bellamy: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "9 Bellamy: Buses are not stoppin"
- },
- "903 Kennedy-Progress Express: Bu": {
-  "desc": "903 Kennedy-Progress Express: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "903 Kennedy-Progress Express: Bu"
- },
- "904 Don Mills-Scarborough Expres": {
-  "desc": "904 Don Mills-Scarborough Express: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "904 Don Mills-Scarborough Expres"
- },
- "938 Highland Creek Express: Buse": {
-  "desc": "938 Highland Creek Express: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "938 Highland Creek Express: Buse"
- },
- "939 Finch Express: Buses are not": {
-  "desc": "939 Finch Express: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "939 Finch Express: Buses are not"
- },
- "95 York Mills: Buses are not sto": {
-  "desc": "95 York Mills: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "95 York Mills: Buses are not sto"
- },
- "996 Wilson Express: Buses are no": {
-  "desc": "996 Wilson Express: Bypass between Warden Station at Temporary Bus Bay 5 and Humberwood Blvd Loop at View Green Cres while we respond to a security incident.",
-  "header": "996 Wilson Express: Buses are no"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
