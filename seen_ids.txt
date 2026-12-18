@@ -1,8 +1,4 @@
 {
- "102 Markham Rd: Detour northboun": {
-  "desc": "102 Markham Rd: Detour northbound via Nashdene Rd, Dynamic Dr, Passmore Ave and Markham Rd due to a collision.",
-  "header": "102 Markham Rd: Detour northboun"
- },
  "107 Alness-Chesswood: Detour sou": {
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
@@ -14,10 +10,6 @@
  "167 Pharmacy North: Detour via C": {
   "desc": "167 Pharmacy North: Detour via Consumers Rd and Victoria Park Ave due to a blocked road.",
   "header": "167 Pharmacy North: Detour via C"
- },
- "24B Victoria Park: Detour via Yo": {
-  "desc": "24B Victoria Park: Detour via Yorkland Rd and Sheppard Ave E due to an event.",
-  "header": "24B Victoria Park: Detour via Yo"
  },
  "26 Dupont: Detour westbound via": {
   "desc": "26 Dupont: Detour westbound via Symington Ave, Bloor St W and Keele St due to a collision.",
