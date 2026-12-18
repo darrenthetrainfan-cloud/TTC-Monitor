@@ -1,4 +1,8 @@
 {
+ "100 Flemingdon Park: Detour sout": {
+  "desc": "100 Flemingdon Park: Detour southbound via Overlea Blvd and Thorncliffe Park Dr due to a blocked road.",
+  "header": "100 Flemingdon Park: Detour sout"
+ },
  "107 Alness-Chesswood: Detour sou": {
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
