@@ -27,6 +27,14 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "85 Sheppard East: Detour eastbou": {
+  "desc": "85 Sheppard East: Detour eastbound via Birchmount Rd, Bonis Ave and Kennedy Ave due to a collision.",
+  "header": "85 Sheppard East: Detour eastbou"
+ },
+ "904 Don Mills-Scarborough Expres": {
+  "desc": "904 Don Mills-Scarborough Express: Detour via Birchmount Rd, Bonis Ave and Kennedy Ave due to a collision.",
+  "header": "904 Don Mills-Scarborough Expres"
+ },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
   "header": "Bay: Elevator out of service bet"
