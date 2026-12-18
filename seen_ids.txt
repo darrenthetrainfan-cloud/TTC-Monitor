@@ -11,10 +11,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "306 Carlton: No service eastboun": {
-  "desc": "306 Carlton: No service eastbound from Broadview Ave at Gerrard St East to Main Street Station at Bay 7 due to Balloons in the overhead wires.",
-  "header": "306 Carlton: No service eastboun"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
