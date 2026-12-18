@@ -35,13 +35,13 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
- "72 Pape: Detour via Overlea Blvd": {
-  "desc": "72 Pape: Detour via Overlea Blvd, Thorncliffe Park Dr and Overlea Blvd due to police activity.",
-  "header": "72 Pape: Detour via Overlea Blvd"
- },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
+ },
+ "925 Don Mills Express: Detour so": {
+  "desc": "925 Don Mills Express: Detour southbound via Thorncliffe Park Dr and Overlea Blvd due to a blocked road.",
+  "header": "925 Don Mills Express: Detour so"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
