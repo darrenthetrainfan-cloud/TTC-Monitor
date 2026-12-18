@@ -19,6 +19,10 @@
   "desc": "24B Victoria Park: Detour via Yorkland Rd and Sheppard Ave E due to an event.",
   "header": "24B Victoria Park: Detour via Yo"
  },
+ "26 Dupont: Detour westbound via": {
+  "desc": "26 Dupont: Detour westbound via Symington Ave, Bloor St W and Keele St due to a collision.",
+  "header": "26 Dupont: Detour westbound via"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
