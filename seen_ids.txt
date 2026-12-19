@@ -66,5 +66,9 @@
  "TMU: Elevator out of service bet": {
   "desc": "TMU: Elevator out of service between Sankofa Square entrance, Line 1 Finch platform, and underpass while we perform maintenance.",
   "header": "TMU: Elevator out of service bet"
+ },
+ "Union: Elevator 7Y2L out of serv": {
+  "desc": "Union: Elevator out of service between concourse and Line 1 Finch platform while we perform maintenance.",
+  "header": "Union: Elevator 7Y2L out of serv"
  }
 }
