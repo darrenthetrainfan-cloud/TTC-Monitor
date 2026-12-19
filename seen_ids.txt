@@ -11,6 +11,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "39 Finch East: Detour westbound": {
+  "desc": "39 Finch East: Detour westbound via Leslie St, Cummer Ave and Bayview Ave due to a collision.",
+  "header": "39 Finch East: Detour westbound"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -26,6 +30,14 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
+ },
+ "939 Finch Express: Detour westbo": {
+  "desc": "939 Finch Express: Detour westbound via Leslie St, Cummer Ave and Bayview Ave due to a collision.",
+  "header": "939 Finch Express: Detour westbo"
+ },
+ "95 York Mills: Detour eastbound": {
+  "desc": "95 York Mills: Detour eastbound via Scarborough Golf Club Rd, Lawrence Ave E and Morningside Ave due to a collision.",
+  "header": "95 York Mills: Detour eastbound"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
