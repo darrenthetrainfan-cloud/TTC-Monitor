@@ -55,10 +55,6 @@
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
  },
- "Queen's Quay: Elevator 2HF1L out": {
-  "desc": "Queen's Quay: Elevator out of service between Bay Street west side entrance and westbound streetcars due to a technical problem.",
-  "header": "Queen's Quay: Elevator 2HF1L out"
- },
  "TMU: Elevator out of service bet": {
   "desc": "TMU: Elevator out of service between Sankofa Square entrance, Line 1 Finch platform, and underpass while we perform maintenance.",
   "header": "TMU: Elevator out of service bet"
