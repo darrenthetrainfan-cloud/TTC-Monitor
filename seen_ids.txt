@@ -43,6 +43,10 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "89 Weston: Detour northbound via": {
+  "desc": "89 Weston: Detour northbound via Dennison, Jane St and Lawrence Ave E due to a collision.",
+  "header": "89 Weston: Detour northbound via"
+ },
  "939 Finch Express: Detour westbo": {
   "desc": "939 Finch Express: Detour westbound via Leslie St, Cummer Ave and Bayview Ave due to a collision.",
   "header": "939 Finch Express: Detour westbo"
