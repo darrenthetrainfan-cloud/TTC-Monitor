@@ -7,6 +7,10 @@
   "desc": "133 Neilson: Detour southbound via Scarborough Golf Club Rd, Lawrence Ave E and Morningside Ave due to a collision.",
   "header": "133 Neilson: Detour southbound v"
  },
+ "154 Curran Hall: Detour westboun": {
+  "desc": "154 Curran Hall: Detour westbound via Ellesmere Rd and Scarborough Golf Club Rd due to a collision.",
+  "header": "154 Curran Hall: Detour westboun"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -26,10 +30,6 @@
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
- },
- "501 Queen: Detour westbound via": {
-  "desc": "501 Queen: Detour westbound via Church St, King St W and Spadina Ave while we respond to a medical emergency.",
-  "header": "501 Queen: Detour westbound via"
  },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
@@ -81,6 +81,10 @@
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
+  "header": "Line 2 Bloor-Danforth: Trains ar"
+ },
+ "Line 2 Bloor-Danforth: Trains ar #2": {
+  "desc": "Line 2 Bloor-Danforth: Bypass at Bloor-Yonge station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
  "Please look both ways": {
