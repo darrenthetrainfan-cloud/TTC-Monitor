@@ -23,10 +23,6 @@
   "desc": "38 Highland Creek: Detour via Scarborough Golf Club Rd, Lawrence Ave E and Morningside Ave due to a collision.",
   "header": "38 Highland Creek: Detour via Sc"
  },
- "39 Finch East: Detour westbound": {
-  "desc": "39 Finch East: Detour westbound via Leslie St, Cummer Ave and Bayview Ave due to a collision.",
-  "header": "39 Finch East: Detour westbound"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -51,10 +47,6 @@
   "desc": "89 Weston: Detour northbound via Dennison, Jane St and Lawrence Ave E due to a collision.",
   "header": "89 Weston: Detour northbound via"
  },
- "939 Finch Express: Detour westbo": {
-  "desc": "939 Finch Express: Detour westbound via Leslie St, Cummer Ave and Bayview Ave due to a collision.",
-  "header": "939 Finch Express: Detour westbo"
- },
  "95 York Mills: Detour eastbound": {
   "desc": "95 York Mills: Detour eastbound via Scarborough Golf Club Rd, Lawrence Ave E and Morningside Ave due to a collision.",
   "header": "95 York Mills: Detour eastbound"
@@ -66,10 +58,6 @@
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
   "header": "Bay: Elevator out of service bet"
- },
- "Bloor-Yonge: Elevator 3D1L out o": {
-  "desc": "Bloor-Yonge: Elevator out of service between Line 1 northbound platform and Line 2 centre platform while we perform maintenance.",
-  "header": "Bloor-Yonge: Elevator 3D1L out o"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
