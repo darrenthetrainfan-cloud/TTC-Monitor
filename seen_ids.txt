@@ -47,10 +47,6 @@
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
  },
- "Leslie: Elevator 59P1L out of se": {
-  "desc": "Leslie: Elevator out of service between bus platform, concourse and Line 4 centre platform while we perform maintenance.",
-  "header": "Leslie: Elevator 59P1L out of se"
- },
  "Line 2 Bloor-Danforth: There is": {
   "desc": "There is no subway service on Line 2 Bloor-Danforth between Victoria Park and Kennedy stations due to infrastructure upgrades. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 20.",
   "header": "Line 2 Bloor-Danforth: There is"
