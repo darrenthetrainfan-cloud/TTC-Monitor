@@ -51,14 +51,6 @@
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
  },
- "Line 1 Yonge-University: Delays": {
-  "desc": "Line 1 Yonge-University: Delays southbound at Pioneer Village station due to a mechanical issue. Thank you for your patience.",
-  "header": "Line 1 Yonge-University: Delays"
- },
- "Line 1 Yonge-University: Delays #2": {
-  "desc": "Line 1 Yonge-University: Delays between Wilson and Sheppard West stations due to longer than normal wait times. Thank you for your patience.",
-  "header": "Line 1 Yonge-University: Delays"
- },
  "Line 2 Bloor-Danforth: There is": {
   "desc": "There is no subway service on Line 2 Bloor-Danforth between Victoria Park and Kennedy stations due to infrastructure upgrades. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 20.",
   "header": "Line 2 Bloor-Danforth: There is"
@@ -74,9 +66,5 @@
  "TMU: Elevator out of service bet": {
   "desc": "TMU: Elevator out of service between Sankofa Square entrance, Line 1 Finch platform, and underpass while we perform maintenance.",
   "header": "TMU: Elevator out of service bet"
- },
- "Victoria Park: Elevator 14D2L ou": {
-  "desc": "Victoria Park: Elevator out of service between concourse and Line 2 westbound platform while we perform maintenance.",
-  "header": "Victoria Park: Elevator 14D2L ou"
  }
 }
