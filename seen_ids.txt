@@ -11,10 +11,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "325 Don Mills: Detour via Lawren": {
-  "desc": "325 Don Mills: Detour via Lawrence Ave E, Leslie St and Eglinton Ave E due to a collision.",
-  "header": "325 Don Mills: Detour via Lawren"
- },
  "354 Lawrence East: Detour westbo": {
   "desc": "354 Lawrence East: Detour westbound via Lawrence Ave E and Leslie St due to police activity.",
   "header": "354 Lawrence East: Detour westbo"
