@@ -11,10 +11,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "354 Lawrence East: Detour westbo": {
-  "desc": "354 Lawrence East: Detour westbound via Lawrence Ave E and Leslie St due to police activity.",
-  "header": "354 Lawrence East: Detour westbo"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
