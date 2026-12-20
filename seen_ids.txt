@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "133 Neilson: Detour southbound v": {
-  "desc": "133 Neilson: Detour southbound via Scarborough Golf Club Rd, Lawrence Ave E and Morningside Ave due to a collision.",
-  "header": "133 Neilson: Detour southbound v"
- },
  "154 Curran Hall: Detour westboun": {
   "desc": "154 Curran Hall: Detour westbound via Ellesmere Rd and Scarborough Golf Club Rd due to a collision.",
   "header": "154 Curran Hall: Detour westboun"
@@ -18,10 +14,6 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
- },
- "38 Highland Creek: Detour via Sc": {
-  "desc": "38 Highland Creek: Detour via Scarborough Golf Club Rd, Lawrence Ave E and Morningside Ave due to a collision.",
-  "header": "38 Highland Creek: Detour via Sc"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -47,10 +39,6 @@
   "desc": "89 Weston: Detour northbound via Dennison, Jane St and Lawrence Ave E due to a collision.",
   "header": "89 Weston: Detour northbound via"
  },
- "95 York Mills: Detour eastbound": {
-  "desc": "95 York Mills: Detour eastbound via Scarborough Golf Club Rd, Lawrence Ave E and Morningside Ave due to a collision.",
-  "header": "95 York Mills: Detour eastbound"
- },
  "995 York Mills Express: Detour v": {
   "desc": "995 York Mills Express: Detour via Scarborough Golf Club Rd, Lawrence Ave E and Morningside Ave due to a collision.",
   "header": "995 York Mills Express: Detour v"
@@ -70,6 +58,10 @@
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
+ },
+ "Line 1 Yonge-University: No serv": {
+  "desc": "Line 1 Yonge-University: No service between King and St Clair stations due to a trespasser at track level. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: No serv"
  },
  "Line 2 Bloor-Danforth: There is": {
   "desc": "There is no subway service on Line 2 Bloor-Danforth between Victoria Park and Kennedy stations due to infrastructure upgrades. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 20.",
