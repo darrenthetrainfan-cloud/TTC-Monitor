@@ -3,17 +3,21 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "25 Don Mills: Detour southbound": {
-  "desc": "25 Don Mills: Detour southbound via Lawrence Ave E, Leslie St and Eglinton Ave E due to a collision.",
-  "header": "25 Don Mills: Detour southbound"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
  },
+ "301, 301B Queen: No service betw": {
+  "desc": "301, 301B Queen: No service between Long Branch Loop and Humber Loop at the Queensway while we fix a mechanical problem.",
+  "header": "301, 301B Queen: No service betw"
+ },
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
+ },
+ "325 Don Mills: Detour via Lawren": {
+  "desc": "325 Don Mills: Detour via Lawrence Ave E, Leslie St and Eglinton Ave E due to a collision.",
+  "header": "325 Don Mills: Detour via Lawren"
  },
  "354 Lawrence East: Detour westbo": {
   "desc": "354 Lawrence East: Detour westbound via Lawrence Ave E and Leslie St due to police activity.",
