@@ -62,5 +62,9 @@
  "TMU: Elevator out of service bet": {
   "desc": "TMU: Elevator out of service between Sankofa Square entrance, Line 1 Finch platform, and underpass while we perform maintenance.",
   "header": "TMU: Elevator out of service bet"
+ },
+ "Victoria Park: Elevator 14D2L ou": {
+  "desc": "Victoria Park: Elevator out of service between concourse and Line 2 westbound platform while we perform maintenance.",
+  "header": "Victoria Park: Elevator 14D2L ou"
  }
 }
