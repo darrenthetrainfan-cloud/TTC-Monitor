@@ -47,6 +47,10 @@
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
  },
+ "Line 1 Yonge-University: Delays": {
+  "desc": "Line 1 Yonge-University: Delays between Wellesley and Finch stations due to service adjustments. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Delays"
+ },
  "Line 2 Bloor-Danforth: There is": {
   "desc": "There is no subway service on Line 2 Bloor-Danforth between Victoria Park and Kennedy stations due to infrastructure upgrades. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 20.",
   "header": "Line 2 Bloor-Danforth: There is"
@@ -54,10 +58,6 @@
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
- },
- "Line 5 Eglinton: Delays at Kenne": {
-  "desc": "Line 5 Eglinton: Delays at Kennedy station while the maintainer investigates a power issue. Thank you for your patience. Line 5 is owned by Metrolinx, maintained by Crosslinx Transit Solutions Maintenance and proudly operated by the TTC.",
-  "header": "Line 5 Eglinton: Delays at Kenne"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
