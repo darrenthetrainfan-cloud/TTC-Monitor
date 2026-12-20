@@ -11,6 +11,10 @@
   "desc": "301, 301B Queen: No service between Long Branch Loop and Humber Loop at the Queensway while we fix a mechanical problem.",
   "header": "301, 301B Queen: No service betw"
  },
+ "304 King: Detour westbound via S": {
+  "desc": "304 King: Detour westbound via Spadina Ave and Queen St W while we respond to a medical emergency.",
+  "header": "304 King: Detour westbound via S"
+ },
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
