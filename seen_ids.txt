@@ -70,5 +70,9 @@
  "Queen: Elevator 9Y2L out of serv": {
   "desc": "Queen: Elevator out of service between underpass and Line 1 northbound platform due to a technical problem.",
   "header": "Queen: Elevator 9Y2L out of serv"
+ },
+ "Runnymede: Elevator 11B2L out of": {
+  "desc": "Runnymede: Elevator out of service between concourse and Line 2 westbound platform while we perform maintenance.",
+  "header": "Runnymede: Elevator 11B2L out of"
  }
 }
