@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "154 Curran Hall: Detour westboun": {
-  "desc": "154 Curran Hall: Detour westbound via Ellesmere Rd and Scarborough Golf Club Rd due to a collision.",
-  "header": "154 Curran Hall: Detour westboun"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -38,10 +34,6 @@
  "89 Weston: Detour northbound via": {
   "desc": "89 Weston: Detour northbound via Dennison, Jane St and Lawrence Ave E due to a collision.",
   "header": "89 Weston: Detour northbound via"
- },
- "995 York Mills Express: Detour v": {
-  "desc": "995 York Mills Express: Detour via Scarborough Golf Club Rd, Lawrence Ave E and Morningside Ave due to a collision.",
-  "header": "995 York Mills Express: Detour v"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
