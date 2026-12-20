@@ -15,6 +15,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "354 Lawrence East: Detour westbo": {
+  "desc": "354 Lawrence East: Detour westbound via Lawrence Ave E and Leslie St due to police activity.",
+  "header": "354 Lawrence East: Detour westbo"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -34,10 +38,6 @@
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
   "header": "Bay: Elevator out of service bet"
- },
- "Bloor-Yonge: Elevator 3D1L out o": {
-  "desc": "Bloor-Yonge: Elevator out of service between Line 1 northbound platform and Line 2 centre platform due to a technical problem.",
-  "header": "Bloor-Yonge: Elevator 3D1L out o"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
