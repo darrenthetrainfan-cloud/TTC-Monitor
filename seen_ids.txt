@@ -3,18 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "129 Mccowan North: No service ne": {
-  "desc": "129 Mccowan North: No service near Lawrence East while we respond to a security incident.",
-  "header": "129 Mccowan North: No service ne"
- },
- "131 Nugget: No service near Lawr": {
-  "desc": "131 Nugget: No service near Lawrence East while we respond to a security incident.",
-  "header": "131 Nugget: No service near Lawr"
- },
- "133 Neilson: No service near Law": {
-  "desc": "133 Neilson: No service near Lawrence East while we respond to a security incident.",
-  "header": "133 Neilson: No service near Law"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -22,10 +10,6 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
- },
- "38 Highland Creek: No service ne": {
-  "desc": "38 Highland Creek: No service near Lawrence East while we respond to a security incident.",
-  "header": "38 Highland Creek: No service ne"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -62,10 +46,6 @@
  "89 Weston: Detour northbound via": {
   "desc": "89 Weston: Detour northbound via Dennison, Jane St and Lawrence Ave E due to a collision.",
   "header": "89 Weston: Detour northbound via"
- },
- "903 Kennedy-Progress Express: No": {
-  "desc": "903 Kennedy-Progress Express: No service near Lawrence East while we respond to a security incident.",
-  "header": "903 Kennedy-Progress Express: No"
  },
  "Bay: Elevator out of service bet": {
   "desc": "Bay: Elevator out of service between street and concourse while we perform maintenance.",
