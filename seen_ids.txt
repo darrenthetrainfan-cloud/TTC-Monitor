@@ -62,9 +62,5 @@
  "Scarborough Centre: Elevator 6RT": {
   "desc": "Scarborough Centre: Elevator out of service between concourse and Scarborough Town Centre entrance and bus platform due to a technical problem.",
   "header": "Scarborough Centre: Elevator 6RT"
- },
- "TMU: Elevator out of service bet": {
-  "desc": "TMU: Elevator out of service between Sankofa Square entrance, Line 1 Finch platform, and underpass while we perform maintenance.",
-  "header": "TMU: Elevator out of service bet"
  }
 }
