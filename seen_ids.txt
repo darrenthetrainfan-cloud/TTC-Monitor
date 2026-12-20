@@ -52,6 +52,10 @@
   "header": "Have proof of payment ready for"
  },
  "Line 1 Yonge-University: Delays": {
+  "desc": "Line 1 Yonge-University: Delays southbound at Pioneer Village station due to a mechanical issue. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Delays"
+ },
+ "Line 1 Yonge-University: Delays #2": {
   "desc": "Line 1 Yonge-University: Delays between Wilson and Sheppard West stations due to longer than normal wait times. Thank you for your patience.",
   "header": "Line 1 Yonge-University: Delays"
  },
