@@ -27,9 +27,9 @@
   "desc": "501B Queen: Detour via Parliament St, King St E and River St due to a collision.",
   "header": "501B Queen: Detour via Parliamen"
  },
- "503 Kingston Rd: No service west": {
-  "desc": "503 Kingston Rd: No service westbound from 1207 King St West - Dufferin St to Dufferin St at Springhurst Ave due to a collision.",
-  "header": "503 Kingston Rd: No service west"
+ "503 Kingston Rd: No service betw": {
+  "desc": "503 Kingston Rd: No service between 1207 King St West - Dufferin St and Dufferin St at Springhurst Ave due to a collision.",
+  "header": "503 Kingston Rd: No service betw"
  },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
@@ -74,6 +74,10 @@
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
+ },
+ "Line 5 Eglinton: Delays eastboun": {
+  "desc": "Line 5 Eglinton: Delays eastbound at Laird station while the maintainer fixes a mechanical issue. Thank you for your patience. Line 5 is owned by Metrolinx, maintained by Crosslinx Transit Solutions Maintenance and proudly operated by the TTC.",
+  "header": "Line 5 Eglinton: Delays eastboun"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
