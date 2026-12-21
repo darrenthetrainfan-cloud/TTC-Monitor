@@ -15,9 +15,9 @@
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
- "501 Queen: Detour via Parliament": {
-  "desc": "501 Queen: Detour via Parliament St, King St E and Broadview Ave due to a collision.",
-  "header": "501 Queen: Detour via Parliament"
+ "501 Queen: Detour eastbound via #2": {
+  "desc": "501 Queen: Detour eastbound via Parliament St, Dundas St E and Broadview Ave due to a collision.",
+  "header": "501 Queen: Detour eastbound via"
  },
  "501B Queen: Detour via Parliamen": {
   "desc": "501B Queen: Detour via Parliament St, King St E and River St due to a collision.",
