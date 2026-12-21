@@ -19,6 +19,10 @@
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
+ "503 Kingston Rd: No service west": {
+  "desc": "503 Kingston Rd: No service westbound from 1207 King St West - Dufferin St to Dufferin St at Springhurst Ave due to a collision.",
+  "header": "503 Kingston Rd: No service west"
+ },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
@@ -55,16 +59,16 @@
   "desc": "Keelesdale: Elevator out of service between concourse and Line 5 centre platform while we perform maintenance. Elevator is expected to be back in service December 21, 2026.",
   "header": "Keelesdale: Elevator ELV01-A out"
  },
- "Line 2 Bloor-Danforth: No servic": {
-  "desc": "Line 2 Bloor-Danforth: No service between Woodbine and Victoria Park stations due to a security incident. Thank you for your patience.",
-  "header": "Line 2 Bloor-Danforth: No servic"
- },
  "Line 2 Bloor-Danforth: There is": {
   "desc": "There is no subway service on Line 2 Bloor-Danforth between Warden and Kennedy stations due to planned signal maintenance. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 21.",
   "header": "Line 2 Bloor-Danforth: There is"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
+  "header": "Line 2 Bloor-Danforth: Trains ar"
+ },
+ "Line 2 Bloor-Danforth: Trains ar #2": {
+  "desc": "Line 2 Bloor-Danforth: Bypass at Victoria Park station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
  "Please look both ways": {
