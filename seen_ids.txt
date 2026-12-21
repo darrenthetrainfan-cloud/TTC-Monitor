@@ -47,6 +47,10 @@
   "desc": "Humber College: Elevator out of service between Humber College North Entrance and Line 6 Centre Platform while we perform maintenance. Elevator is expected to be back in service December 22, 2026.",
   "header": "Humber College: Elevator ELV01-A"
  },
+ "Line 1 Yonge-University: No serv": {
+  "desc": "Line 1 Yonge-University: No service between Lawrence and St Clair stations due to a TPS investigation. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: No serv"
+ },
  "Line 2 Bloor-Danforth: There is": {
   "desc": "There is no subway service on Line 2 Bloor-Danforth between Warden and Kennedy stations due to planned signal maintenance. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 21.",
   "header": "Line 2 Bloor-Danforth: There is"
