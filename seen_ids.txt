@@ -47,10 +47,6 @@
   "desc": "Humber College: Elevator out of service between Humber College North Entrance and Line 6 Centre Platform while we perform maintenance. Elevator is expected to be back in service December 22, 2026.",
   "header": "Humber College: Elevator ELV01-A"
  },
- "Keelesdale: Elevator ELV01-A out": {
-  "desc": "Keelesdale: Elevator out of service between concourse and Line 5 centre platform while we perform maintenance. Elevator is expected to be back in service December 21, 2026.",
-  "header": "Keelesdale: Elevator ELV01-A out"
- },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
