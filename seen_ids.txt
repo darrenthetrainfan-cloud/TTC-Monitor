@@ -55,10 +55,6 @@
   "desc": "Keelesdale: Elevator out of service between concourse and Line 5 centre platform while we perform maintenance. Elevator is expected to be back in service December 21, 2026.",
   "header": "Keelesdale: Elevator ELV01-A out"
  },
- "Line 2 Bloor-Danforth: No servic": {
-  "desc": "Line 2 Bloor-Danforth: No service between Kennedy and Woodbine stations due to a trespasser at track level. Shuttle buses are running between Kennedy and Woodbine. Thank you for your patience.",
-  "header": "Line 2 Bloor-Danforth: No servic"
- },
  "Line 2 Bloor-Danforth: There is": {
   "desc": "There is no subway service on Line 2 Bloor-Danforth between Warden and Kennedy stations due to planned signal maintenance. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 21.",
   "header": "Line 2 Bloor-Danforth: There is"
