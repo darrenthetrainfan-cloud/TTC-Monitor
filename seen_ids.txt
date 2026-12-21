@@ -74,9 +74,5 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
- },
- "Warden: Elevator 15D1L out of se": {
-  "desc": "Warden: Elevator out of service between concourse and Line 2 platform due to a technical problem.",
-  "header": "Warden: Elevator 15D1L out of se"
  }
 }
