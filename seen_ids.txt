@@ -27,10 +27,6 @@
   "desc": "504 King: Detour eastbound via Parliament St, Dundas St E and Broadview Ave due to construction.",
   "header": "504 King: Detour eastbound via P"
  },
- "504 King: Detour westbound via B": {
-  "desc": "504 King: Detour westbound via Bathurst St and Dundas St W while we deal with an operational problem.",
-  "header": "504 King: Detour westbound via B"
- },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
