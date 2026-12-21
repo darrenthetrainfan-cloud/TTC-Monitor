@@ -43,6 +43,10 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "98 Willowdale-Senlac: Detour via": {
+  "desc": "98 Willowdale-Senlac: Detour via Nipigon Ave, Dumont St and Steeles Ave E due to a collision.",
+  "header": "98 Willowdale-Senlac: Detour via"
+ },
  "Castle Frank: Elevator 5D1L out": {
   "desc": "Castle Frank: Elevator out of service between Castle Frank Rd entrance and Line 2 Kipling (westbound) platform while we perform maintenance.",
   "header": "Castle Frank: Elevator 5D1L out"
