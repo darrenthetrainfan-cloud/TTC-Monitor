@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "29 Dufferin: Detour southbound v": {
-  "desc": "29 Dufferin: Detour southbound via King St, Mowat Ave and Liberty St due to a collision.",
-  "header": "29 Dufferin: Detour southbound v"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -26,10 +22,6 @@
  "501B Queen: Detour via Parliamen": {
   "desc": "501B Queen: Detour via Parliament St, King St E and River St due to a collision.",
   "header": "501B Queen: Detour via Parliamen"
- },
- "503 Kingston Rd: No service betw": {
-  "desc": "503 Kingston Rd: No service between 1207 King St West - Dufferin St and Dufferin St at Springhurst Ave due to a collision.",
-  "header": "503 Kingston Rd: No service betw"
  },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
