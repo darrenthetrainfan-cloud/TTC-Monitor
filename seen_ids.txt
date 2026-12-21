@@ -39,6 +39,10 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "960 Steeles West Express: Detour": {
+  "desc": "960 Steeles West Express: Detour eastbound via Weston Rd, Finch Ave W and Norfinch Dr due to a collision.",
+  "header": "960 Steeles West Express: Detour"
+ },
  "Castle Frank: Elevator 5D1L out": {
   "desc": "Castle Frank: Elevator out of service between Castle Frank Rd entrance and Line 2 Kipling (westbound) platform while we perform maintenance.",
   "header": "Castle Frank: Elevator 5D1L out"
@@ -70,10 +74,6 @@
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
- },
- "Line 5 Eglinton: No service betw": {
-  "desc": "Line 5 Eglinton: No service between Aga Khan Park & Museum and Sloane stations due to a security incident. Shuttle buses are on the way. Thank you for your patience.",
-  "header": "Line 5 Eglinton: No service betw"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
