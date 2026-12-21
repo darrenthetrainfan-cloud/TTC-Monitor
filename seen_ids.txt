@@ -23,9 +23,9 @@
   "desc": "501B Queen: Detour eastbound via Sumach, Eastern Ave and Broadview Ave due to a collision.",
   "header": "501B Queen: Detour eastbound via"
  },
- "503 Kingston Rd: Detour via Suma": {
-  "desc": "503 Kingston Rd: Detour via Sumach, Eastern Ave and Broadview Ave due to a collision.",
-  "header": "503 Kingston Rd: Detour via Suma"
+ "503 Kingston Rd: Detour eastboun": {
+  "desc": "503 Kingston Rd: Detour eastbound via Sumach, Eastern Ave and Broadview Ave due to a collision.",
+  "header": "503 Kingston Rd: Detour eastboun"
  },
  "504 King: Detour via Parliament": {
   "desc": "504 King: Detour via Parliament St, Dundas St W and Queen St W due to a collision.",
