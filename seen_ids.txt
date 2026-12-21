@@ -32,7 +32,7 @@
   "header": "503 Kingston Rd: Detour eastboun"
  },
  "504 King: Detour via Parliament": {
-  "desc": "504 King: Detour via Parliament St, Dundas St W and Queen St W due to a collision.",
+  "desc": "504 King: Detour via Parliament St, Dundas St W and Broadview Ave due to a collision.",
   "header": "504 King: Detour via Parliament"
  },
  "504 King: Detour westbound via C": {
