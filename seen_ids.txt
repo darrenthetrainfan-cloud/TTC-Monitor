@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "29 Dufferin: Detour southbound v": {
+  "desc": "29 Dufferin: Detour southbound via King St, Mowat Ave and Liberty St due to a collision.",
+  "header": "29 Dufferin: Detour southbound v"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
