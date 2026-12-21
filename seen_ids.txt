@@ -1,4 +1,8 @@
 {
+ "107 Alness-Chesswood: Buses are": {
+  "desc": "107 Alness-Chesswood: Bypass near Sheppard Ave West at Kodiak Cres (South) due to construction.",
+  "header": "107 Alness-Chesswood: Buses are"
+ },
  "107 Alness-Chesswood: Detour sou": {
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
@@ -70,9 +74,5 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
- },
- "Union: Elevator 7Y2L out of serv": {
-  "desc": "Union: Elevator out of service between concourse and Line 1 Finch platform while we perform maintenance.",
-  "header": "Union: Elevator 7Y2L out of serv"
  }
 }
