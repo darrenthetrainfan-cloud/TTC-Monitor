@@ -48,7 +48,7 @@
   "header": "Humber College: Elevator ELV01-A"
  },
  "Line 2 Bloor-Danforth: No servic": {
-  "desc": "Line 2 Bloor-Danforth: No service between Broadview and Woodbine stations due to a medical emergency. Thank you for your patience.",
+  "desc": "Line 2 Bloor-Danforth: No service between Broadview and Woodbine stations due to a medical emergency. Shuttle buses are on the way to operate between Broadview and Woodbine. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: No servic"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
