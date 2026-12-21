@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "301 Queen: Detour eastbound via": {
+  "desc": "301 Queen: Detour eastbound via Shaw St, King St E and Spadina Ave while we respond to a medical emergency.",
+  "header": "301 Queen: Detour eastbound via"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -62,10 +66,6 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
- },
- "Queen: Elevator 9Y2L out of serv": {
-  "desc": "Queen: Elevator out of service between underpass and Line 1 northbound platform while we perform maintenance.",
-  "header": "Queen: Elevator 9Y2L out of serv"
  },
  "Union: Elevator 7Y2L out of serv": {
   "desc": "Union: Elevator out of service between concourse and Line 1 Finch platform while we perform maintenance.",
