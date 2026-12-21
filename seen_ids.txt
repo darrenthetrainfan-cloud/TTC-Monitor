@@ -23,6 +23,10 @@
   "desc": "501 Queen: Detour eastbound via Parliament St, Dundas St E and Broadview Ave due to a collision.",
   "header": "501 Queen: Detour eastbound via"
  },
+ "501 Queen: Detour via Parliament": {
+  "desc": "501 Queen: Detour via Parliament St, King St E and River St due to a collision.",
+  "header": "501 Queen: Detour via Parliament"
+ },
  "503 Kingston Rd: No service west": {
   "desc": "503 Kingston Rd: No service westbound from 1207 King St West - Dufferin St to Dufferin St at Springhurst Ave due to a collision.",
   "header": "503 Kingston Rd: No service west"
