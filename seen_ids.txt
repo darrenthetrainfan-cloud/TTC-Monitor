@@ -51,10 +51,6 @@
   "desc": "Keelesdale: Elevator out of service between concourse and Line 5 centre platform while we perform maintenance. Elevator is expected to be back in service December 21, 2026.",
   "header": "Keelesdale: Elevator ELV01-A out"
  },
- "Line 1 Yonge-University: No serv": {
-  "desc": "Line 1 Yonge-University: No service between College and Union stations due to a medical emergency. Thank you for your patience.",
-  "header": "Line 1 Yonge-University: No serv"
- },
  "Line 2 Bloor-Danforth: There is": {
   "desc": "There is no subway service on Line 2 Bloor-Danforth between Warden and Kennedy stations due to planned signal maintenance. Shuttle buses are running. Follow the station signs or speak to a TTC employee for help. Service will resume December 21.",
   "header": "Line 2 Bloor-Danforth: There is"
@@ -62,6 +58,10 @@
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
+ },
+ "Line 5 Eglinton: No service betw": {
+  "desc": "Line 5 Eglinton: No service between Cedarvale and Laird stations while the maintainer fixes a signal issue. Thank you for your patience. Line 5 is owned by Metrolinx, maintained by Crosslinx Transit Solutions Maintenance and proudly operated by the TTC.",
+  "header": "Line 5 Eglinton: No service betw"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
