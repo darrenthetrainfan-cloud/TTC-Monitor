@@ -39,10 +39,6 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
- "960 Steeles West Express: Detour": {
-  "desc": "960 Steeles West Express: Detour eastbound via Barmac Dr, Ormont Dr, Weston Rd, Finch Ave W and Jane St due to a collision.",
-  "header": "960 Steeles West Express: Detour"
- },
  "Castle Frank: Elevator 5D1L out": {
   "desc": "Castle Frank: Elevator out of service between Castle Frank Rd entrance and Line 2 Kipling (westbound) platform while we perform maintenance.",
   "header": "Castle Frank: Elevator 5D1L out"
