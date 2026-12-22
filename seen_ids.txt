@@ -79,6 +79,10 @@
   "desc": "Keelesdale: Elevator out of service between Keele Street north east side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 22, 2026.",
   "header": "Keelesdale: Elevator ELV02-B out"
  },
+ "Line 1 Yonge-University: Delays": {
+  "desc": "Line 1 Yonge-University: Delays at Yorkdale station due to a trespasser at track level. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Delays"
+ },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
