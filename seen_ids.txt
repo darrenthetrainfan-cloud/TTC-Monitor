@@ -15,6 +15,10 @@
   "desc": "34 Eglinton: Detour eastbound via Lebovic Ave, Comstock Rd, Warden Ave and Eglinton Ave E due to a collision.",
   "header": "34 Eglinton: Detour eastbound vi"
  },
+ "501 Queen: Delays eastbound near": {
+  "desc": "501 Queen: Delays eastbound near Queen St West at Bathurst St due to a collision.",
+  "header": "501 Queen: Delays eastbound near"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
