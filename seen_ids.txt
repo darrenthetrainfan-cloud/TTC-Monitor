@@ -72,7 +72,7 @@
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
  "Line 5 Eglinton: No service betw": {
-  "desc": "Line 5 Eglinton: No service between Hakimi Lebovic and Birchmount stations due to a TPS investigation. Thank you for your patience.",
+  "desc": "Line 5 Eglinton: No service between Hakimi Lebovic and Birchmount stations due to a TPS investigation. Shuttle buses are on the way to operate between Hakimi Lebovic and Birchmount. Thank you for your patience.",
   "header": "Line 5 Eglinton: No service betw"
  },
  "Please look both ways": {
