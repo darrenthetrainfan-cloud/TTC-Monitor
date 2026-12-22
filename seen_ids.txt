@@ -47,10 +47,6 @@
   "desc": "505 Dundas: Detour via Bathurst St, College St and Spadina Ave due to a road closure.",
   "header": "505 Dundas: Detour via Bathurst"
  },
- "505 Dundas: Detour westbound via": {
-  "desc": "505 Dundas: Detour westbound via Ossington Ave and College St due to a blocked track.",
-  "header": "505 Dundas: Detour westbound via"
- },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
