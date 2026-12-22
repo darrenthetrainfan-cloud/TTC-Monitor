@@ -23,9 +23,17 @@
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
  },
+ "509 Harbourfront: No service bet": {
+  "desc": "509 Harbourfront: No service between Queens Quay West at Lower Spadina Ave East Side and Union Station Streetcar Platform while we respond to a medical emergency.",
+  "header": "509 Harbourfront: No service bet"
+ },
  "510A Spadina: No service between": {
   "desc": "510A Spadina: No service between Queens Quay West at Lower Spadina Ave East Side and Union Station Streetcar Platform while we respond to a medical emergency.",
   "header": "510A Spadina: No service between"
+ },
+ "510B Spadina: No service between": {
+  "desc": "510B Spadina: No service between Spadina Ave at Queen St West South Side and Queens Quay West at Lower Spadina Ave East Side while we respond to a medical emergency.",
+  "header": "510B Spadina: No service between"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
