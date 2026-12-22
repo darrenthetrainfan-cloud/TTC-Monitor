@@ -47,10 +47,6 @@
   "desc": "505 Dundas: Detour via Bathurst St, College St and Spadina Ave due to a road closure.",
   "header": "505 Dundas: Detour via Bathurst"
  },
- "505 Dundas: Detour westbound via": {
-  "desc": "505 Dundas: Detour westbound via Ossington Ave and College St due to a blocked track.",
-  "header": "505 Dundas: Detour westbound via"
- },
  "511 Bathurst: No service southbo": {
   "desc": "511 Bathurst: No service southbound from Fleet St at Bastion St West Side to Exhibition Loop due to a Toronto fire investigation.",
   "header": "511 Bathurst: No service southbo"
