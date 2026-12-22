@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "168 Symington: Detour via Dupont": {
-  "desc": "168 Symington: Detour via Dupont St and Dundas St W due to a collision.",
-  "header": "168 Symington: Detour via Dupont"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -54,6 +50,10 @@
  "Humber College: Elevator ELV01-A": {
   "desc": "Humber College: Elevator out of service between Humber College North Entrance and Line 6 Centre Platform while we perform maintenance. Elevator is expected to be back in service December 22, 2026.",
   "header": "Humber College: Elevator ELV01-A"
+ },
+ "Line 1 Yonge-University: Delays": {
+  "desc": "Line 1 Yonge-University: Delays at King station due to a mechanical issue. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Delays"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
