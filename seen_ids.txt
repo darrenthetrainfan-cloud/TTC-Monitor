@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "109 Ranee: Detour southbound via": {
-  "desc": "109 Ranee: Detour southbound via Lawrence Ave W, Shermount Ave, Dell Park Ave and Marlee Ave due to a collision.",
-  "header": "109 Ranee: Detour southbound via"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
