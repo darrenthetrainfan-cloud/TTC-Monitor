@@ -31,10 +31,6 @@
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
  },
- "Don Mills: Elevator 61P6L out of": {
-  "desc": "Don Mills: Elevator out of service between Fairview Mall entrance and bus platform due to a technical problem.",
-  "header": "Don Mills: Elevator 61P6L out of"
- },
  "Finch: Elevator 22Y1L out of ser": {
   "desc": "Finch: Elevator out of service between fares concourse and Line 1 centre platform due to a technical problem.",
   "header": "Finch: Elevator 22Y1L out of ser"
