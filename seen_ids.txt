@@ -47,6 +47,10 @@
   "desc": "505 Dundas: Detour westbound via Ossington Ave and College St due to a blocked track.",
   "header": "505 Dundas: Detour westbound via"
  },
+ "511 Bathurst: No service southbo": {
+  "desc": "511 Bathurst: No service southbound from Fleet St at Bastion St West Side to Exhibition Loop due to a Toronto fire investigation.",
+  "header": "511 Bathurst: No service southbo"
+ },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
@@ -86,10 +90,6 @@
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
- },
- "Line 5 Eglinton: Delays westboun": {
-  "desc": "Line 5 Eglinton: Delays westbound at Forest Hill station while the maintainer fixes a mechanical issue. Thank you for your patience. Line 5 is owned by Metrolinx, maintained by Crosslinx Transit Solutions Maintenance and proudly operated by the TTC.",
-  "header": "Line 5 Eglinton: Delays westboun"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
