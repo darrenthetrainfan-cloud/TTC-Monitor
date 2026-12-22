@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "300 Bloor-Danforth: Detour via P": {
-  "desc": "300 Bloor-Danforth: Detour via Pape Ave, Mortimer Ave and Broadview Ave due to a collision.",
-  "header": "300 Bloor-Danforth: Detour via P"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -19,14 +15,6 @@
   "desc": "334 Eglinton: Detour via Bathurst St, Roselawn Ave and Chaplin Cres due to a collision.",
   "header": "334 Eglinton: Detour via Bathurs"
  },
- "34 Eglinton: Detour via Bathurst": {
-  "desc": "34 Eglinton: Detour via Bathurst St, Roselawn Ave and Chaplin Cres due to a collision.",
-  "header": "34 Eglinton: Detour via Bathurst"
- },
- "34 Eglinton: Detour westbound vi": {
-  "desc": "34 Eglinton: Detour westbound via Birchmount Rd, Comstock Rd and Warden Ave due to a collision.",
-  "header": "34 Eglinton: Detour westbound vi"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -34,14 +22,6 @@
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
- },
- "505 Dundas: Detour via Bathurst": {
-  "desc": "505 Dundas: Detour via Bathurst St, College St and Spadina Ave due to a road closure.",
-  "header": "505 Dundas: Detour via Bathurst"
- },
- "511 Bathurst: No service southbo": {
-  "desc": "511 Bathurst: No service southbound from Fleet St at Bastion St West Side to Exhibition Loop due to a Toronto fire investigation.",
-  "header": "511 Bathurst: No service southbo"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
