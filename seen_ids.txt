@@ -19,6 +19,10 @@
   "desc": "33 Forest Hill: Detour northbound via Old Forest Hill Rd, Eglinton Ave W and Bathurst St due to a collision.",
   "header": "33 Forest Hill: Detour northboun"
  },
+ "334 Eglinton: Detour via Bathurs": {
+  "desc": "334 Eglinton: Detour via Bathurst St, Roselawn Ave and Chaplin Cres due to a collision.",
+  "header": "334 Eglinton: Detour via Bathurs"
+ },
  "34 Eglinton: Detour via Bathurst": {
   "desc": "34 Eglinton: Detour via Bathurst St, Roselawn Ave and Chaplin Cres due to a collision.",
   "header": "34 Eglinton: Detour via Bathurst"
