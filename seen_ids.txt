@@ -1,12 +1,4 @@
 {
- "102 Markham Rd: Detour southboun": {
-  "desc": "102 Markham Rd: Detour southbound via Castlemore Ave, Anderson Ave and Bur Oak Ave due to a collision.",
-  "header": "102 Markham Rd: Detour southboun"
- },
- "107 Alness-Chesswood: Buses are": {
-  "desc": "107 Alness-Chesswood: Bypass near Sheppard Ave West at Kodiak Cres (South) due to construction.",
-  "header": "107 Alness-Chesswood: Buses are"
- },
  "107 Alness-Chesswood: Detour sou": {
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
@@ -48,10 +40,6 @@
   "header": "79 Scarlett Rd: Detour northboun"
  },
  "Castle Frank: Elevator 5D1L out": {
-  "desc": "Castle Frank: Elevator out of service between Castle Frank Rd entrance and Line 2 Kipling (westbound) platform while we perform maintenance.",
-  "header": "Castle Frank: Elevator 5D1L out"
- },
- "Castle Frank: Elevator 5D1L out #2": {
   "desc": "Castle Frank: Elevator out of service between Castle Frank Rd entrance and Line 2 Kipling (westbound) platform while we perform maintenance.",
   "header": "Castle Frank: Elevator 5D1L out"
  },
