@@ -40,7 +40,7 @@
   "header": "Have proof of payment ready for"
  },
  "Humber College: Elevator ELV01-A": {
-  "desc": "Humber College: Elevator out of service between Humber College North Entrance and Line 6 Centre Platform while we perform maintenance. Elevator is expected to be back in service December 22, 2026.",
+  "desc": "Humber College: Elevator out of service between Humber College North Entrance and Line 6 Centre Platform while we perform maintenance. Elevator is expected to be back in service December 24, 2026.",
   "header": "Humber College: Elevator ELV01-A"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
@@ -48,7 +48,7 @@
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
  "Line 5 Eglinton: No service betw": {
-  "desc": "Line 5 Eglinton: No service between Hakimi Lebovic and Birchmount stations due to a off property collision. Shuttle buses are on the way. Thank you for your patience.",
+  "desc": "Line 5 Eglinton: No service between Hakimi Lebovic and Birchmount stations due to a off property collision. Shuttle buses are running between Hakimi Lebovic and Kennedy. Thank you for your patience.",
   "header": "Line 5 Eglinton: No service betw"
  },
  "Please look both ways": {
