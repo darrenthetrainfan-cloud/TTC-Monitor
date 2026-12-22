@@ -11,10 +11,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "47 Lansdowne: Detour via Dundas": {
-  "desc": "47 Lansdowne: Detour via Dundas St W and College St due to a collision.",
-  "header": "47 Lansdowne: Detour via Dundas"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via Parliament St, Dundas St E and Broadview Ave due to construction.",
   "header": "501 Queen: Detour eastbound via"
@@ -22,10 +18,6 @@
  "501 Queen: Detour eastbound via #2": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
- },
- "501 Queen: Detour via Roncesvall": {
-  "desc": "501 Queen: Detour via Roncesvalles Ave, Howard Park Ave, Dundas St W and Bathurst St due to a blocked track.",
-  "header": "501 Queen: Detour via Roncesvall"
  },
  "501 Queen: No service between Qu": {
   "desc": "501 Queen: No service between Queen St West at Roncesvalles Ave and Long Branch Loop while we respond to a medical emergency.",
