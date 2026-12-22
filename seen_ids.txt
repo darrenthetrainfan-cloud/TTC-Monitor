@@ -19,10 +19,6 @@
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
- "501 Queen: No service between Qu": {
-  "desc": "501 Queen: No service between Queen St West at Roncesvalles Ave and Long Branch Loop while we respond to a medical emergency.",
-  "header": "501 Queen: No service between Qu"
- },
  "504 King: Detour eastbound via P": {
   "desc": "504 King: Detour eastbound via Parliament St, Dundas St E and Broadview Ave due to construction.",
   "header": "504 King: Detour eastbound via P"
@@ -74,10 +70,6 @@
  "Keelesdale: Elevator ELV02-B out": {
   "desc": "Keelesdale: Elevator out of service between Keele Street north east side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 22, 2026.",
   "header": "Keelesdale: Elevator ELV02-B out"
- },
- "Line 1 Yonge-University: No serv": {
-  "desc": "Line 1 Yonge-University: No service between Lawrence West and Sheppard West stations due to a trespasser at track level. Shuttle buses are on the way. Thank you for your patience.",
-  "header": "Line 1 Yonge-University: No serv"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
