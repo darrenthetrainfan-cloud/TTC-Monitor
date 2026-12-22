@@ -19,6 +19,10 @@
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
+ "501 Queen: Detour via Roncesvall": {
+  "desc": "501 Queen: Detour via Roncesvalles Ave, Howard Park Ave, Dundas St W and Bathurst St due to a blocked track.",
+  "header": "501 Queen: Detour via Roncesvall"
+ },
  "504 King: Detour eastbound via P": {
   "desc": "504 King: Detour eastbound via Parliament St, Dundas St E and Broadview Ave due to construction.",
   "header": "504 King: Detour eastbound via P"
