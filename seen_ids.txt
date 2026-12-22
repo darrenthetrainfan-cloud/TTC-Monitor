@@ -11,6 +11,10 @@
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
  },
+ "301, 301B Queen: Detour eastboun": {
+  "desc": "301, 301B Queen: Detour eastbound via Parliament St, Dundas St E and Broadview Ave due to construction.",
+  "header": "301, 301B Queen: Detour eastboun"
+ },
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
@@ -28,10 +32,6 @@
   "header": "34 Eglinton: Detour westbound vi"
  },
  "501 Queen: Detour eastbound via": {
-  "desc": "501 Queen: Detour eastbound via Parliament St, Dundas St E and Broadview Ave due to construction.",
-  "header": "501 Queen: Detour eastbound via"
- },
- "501 Queen: Detour eastbound via #2": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
