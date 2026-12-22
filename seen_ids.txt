@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "17 Birchmount: Detour via Ashton": {
+  "desc": "17 Birchmount: Detour via Ashtonbee Rd, Warden Ave and Comstock Rd due to a collision.",
+  "header": "17 Birchmount: Detour via Ashton"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -10,6 +14,10 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
+ },
+ "34 Eglinton: Detour westbound vi": {
+  "desc": "34 Eglinton: Detour westbound via Birchmount Rd, Comstock Rd and Warden Ave due to a collision.",
+  "header": "34 Eglinton: Detour westbound vi"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via Parliament St, Dundas St E and Broadview Ave due to construction.",
