@@ -35,6 +35,10 @@
   "desc": "Don Mills: Elevator out of service between Fairview Mall entrance and bus platform due to a technical problem.",
   "header": "Don Mills: Elevator 61P6L out of"
  },
+ "Finch: Elevator 22Y1L out of ser": {
+  "desc": "Finch: Elevator out of service between fares concourse and Line 1 centre platform due to a technical problem.",
+  "header": "Finch: Elevator 22Y1L out of ser"
+ },
  "Finch: Elevator 22Y3L out of ser": {
   "desc": "Finch: Elevator out of service between bus platform and bus concourse while we perform maintenance.",
   "header": "Finch: Elevator 22Y3L out of ser"
@@ -54,5 +58,9 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
+ },
+ "Warden: Elevator 15D2L out of se": {
+  "desc": "Warden: Elevator out of service between concourse and Warden Avenue entrance while we perform maintenance.",
+  "header": "Warden: Elevator 15D2L out of se"
  }
 }
