@@ -31,9 +31,9 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
- "929 Dufferin Express: Detour via": {
-  "desc": "929 Dufferin Express: Detour via Dupont St, Lansdowne Ave, Bloor St E and Dufferin St due to a collision.",
-  "header": "929 Dufferin Express: Detour via"
+ "929 Dufferin Express: Detour sou": {
+  "desc": "929 Dufferin Express: Detour southbound via Dupont St, Lansdowne Ave, Bloor St E and Dufferin St due to a collision.",
+  "header": "929 Dufferin Express: Detour sou"
  },
  "Bathurst: Elevator 3B2L out of s": {
   "desc": "Bathurst: Elevator out of service between concourse and Line 2 eastbound platform while we perform maintenance.",
