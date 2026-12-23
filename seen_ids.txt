@@ -7,10 +7,6 @@
   "desc": "22 Coxwell: Detour via Gerrard St E, Greenwood Ave and Dundas St E due to a collision.",
   "header": "22 Coxwell: Detour via Gerrard S"
  },
- "29 Dufferin: Detour southbound v": {
-  "desc": "29 Dufferin: Detour southbound via Rogers Rd, Caledonia Rd and St Clair Ave W due to a collision.",
-  "header": "29 Dufferin: Detour southbound v"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -34,10 +30,6 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "929 Dufferin Express: Detour via": {
-  "desc": "929 Dufferin Express: Detour via Rogers Rd, Caledonia Rd and St Clair Ave W due to a collision.",
-  "header": "929 Dufferin Express: Detour via"
  },
  "Bathurst: Elevator 3B2L out of s": {
   "desc": "Bathurst: Elevator out of service between concourse and Line 2 eastbound platform while we perform maintenance.",
