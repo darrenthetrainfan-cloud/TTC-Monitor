@@ -43,9 +43,9 @@
   "desc": "Humber College: Elevator out of service between Humber College North Entrance and Line 6 Centre Platform while we perform maintenance. Elevator is expected to be back in service December 24, 2026.",
   "header": "Humber College: Elevator ELV01-A"
  },
- "Line 2 Bloor-Danforth: Delays ea": {
-  "desc": "Line 2 Bloor-Danforth: Delays eastbound at Pape station due to a mechanical issue. Thank you for your patience.",
-  "header": "Line 2 Bloor-Danforth: Delays ea"
+ "Line 2 Bloor-Danforth: No servic": {
+  "desc": "Line 2 Bloor-Danforth: No service between Woodbine and Broadview stations due to a mechanical issue. Thank you for your patience.",
+  "header": "Line 2 Bloor-Danforth: No servic"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
