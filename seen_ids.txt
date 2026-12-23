@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "145 Belfield: Detour northbound": {
-  "desc": "145 Belfield: Detour northbound via Bethridge Rd and Martin Grove Rd due to a collision.",
-  "header": "145 Belfield: Detour northbound"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -20,7 +16,7 @@
   "header": "501 Queen: Detour eastbound via"
  },
  "501 Queen: No service between La": {
-  "desc": "501 Queen: No service between Lake Shore Blvd West at Kipling Ave and Long Branch Loop due to police activity.",
+  "desc": "501 Queen: No service between Lake Shore Blvd West at Kipling Ave and Humber Loop at the Queensway due to police activity.",
   "header": "501 Queen: No service between La"
  },
  "504 King: Detour westbound via C": {
