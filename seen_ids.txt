@@ -62,5 +62,9 @@
  "Sheppard-Yonge: Elevator 51P5L o": {
   "desc": "Sheppard-Yonge: Elevator out of service between Line 4 eastbound platform and Line 1 centre platform due to a technical problem.",
   "header": "Sheppard-Yonge: Elevator 51P5L o"
+ },
+ "St George: Elevator 1Y2L out of": {
+  "desc": "St George: Elevator out of service between Bedford Rd west side entrance and concourse while we perform maintenance.",
+  "header": "St George: Elevator 1Y2L out of"
  }
 }
