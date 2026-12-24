@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "16 Mccowan: Detour via Brimley R": {
-  "desc": "16 Mccowan: Detour via Brimley Rd, Wetherby Dr and Danforth Rd due to a collision.",
-  "header": "16 Mccowan: Detour via Brimley R"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
