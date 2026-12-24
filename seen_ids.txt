@@ -46,9 +46,5 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
- },
- "Sheppard-Yonge: Elevator 51P5L o": {
-  "desc": "Sheppard-Yonge: Elevator out of service between Line 4 eastbound platform and Line 1 centre platform due to a technical problem.",
-  "header": "Sheppard-Yonge: Elevator 51P5L o"
  }
 }
