@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "114 Queens Quay East: Detour via": {
-  "desc": "114 Queens Quay East: Detour via Yonge St, Wellington St W, Bay St and Front St W due to police activity.",
-  "header": "114 Queens Quay East: Detour via"
- },
  "20 Cliffside: Detour eastbound v": {
   "desc": "20 Cliffside: Detour eastbound via Warden Ave, Hollis Ave and Birchmount Rd due to a blocked road.",
   "header": "20 Cliffside: Detour eastbound v"
