@@ -23,6 +23,10 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
+ "65 Parliament: Detour southbound": {
+  "desc": "65 Parliament: Detour southbound via Front St E and Lower Sherbourne St due to a collision.",
+  "header": "65 Parliament: Detour southbound"
+ },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
@@ -55,8 +59,8 @@
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
  },
- "Sherbourne: Elevator 4D2L out of": {
-  "desc": "Sherbourne: Elevator out of service between concourse and Line 2 Kipling (westbound) while we perform maintenance.",
-  "header": "Sherbourne: Elevator 4D2L out of"
+ "Runnymede: Elevator 11B3L out of": {
+  "desc": "Runnymede: Elevator out of service between concourse and Line 2 eastbound platform while we perform maintenance.",
+  "header": "Runnymede: Elevator 11B3L out of"
  }
 }
