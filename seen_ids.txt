@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "16 Mccowan: Detour via Brimley R": {
+  "desc": "16 Mccowan: Detour via Brimley Rd, Wetherby Dr and Danforth Rd due to a collision.",
+  "header": "16 Mccowan: Detour via Brimley R"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -10,6 +14,10 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
+ },
+ "43 Kennedy: Detour northbound vi": {
+  "desc": "43 Kennedy: Detour northbound via Trojan Gt, Milliken Blvd and Mcnicoll Ave due to a collision.",
+  "header": "43 Kennedy: Detour northbound vi"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -22,10 +30,6 @@
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
- },
- "70 O'connor: Detour eastbound vi": {
-  "desc": "70 O'connor: Detour eastbound via Binswood Ave and Cosburn Ave due to a collision.",
-  "header": "70 O'connor: Detour eastbound vi"
  },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
