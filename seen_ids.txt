@@ -47,10 +47,6 @@
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
  },
- "North York Centre: Elevator 23Y1": {
-  "desc": "North York Centre: Elevator out of service between concourse and Line 1 northbound platform due to a technical problem.",
-  "header": "North York Centre: Elevator 23Y1"
- },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
