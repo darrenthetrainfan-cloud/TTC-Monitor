@@ -23,6 +23,10 @@
   "desc": "506 Carlton: Detour westbound via Parliament St, Dundas St E and Church St due to obstructed overhead wires.",
   "header": "506 Carlton: Detour westbound vi"
  },
+ "52 Lawrence West: Detour via Jed": {
+  "desc": "52 Lawrence West: Detour via Jedburgh Rd, Bedford Park Ave, Yonge St and Lawrence Ave E due to a collision.",
+  "header": "52 Lawrence West: Detour via Jed"
+ },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
