@@ -24,8 +24,12 @@
   "header": "506 Carlton: Detour westbound vi"
  },
  "506 Carlton: No service between": {
-  "desc": "506 Carlton: No service between High Park Loop and College St at Lansdowne Ave while we respond to a medical emergency.",
+  "desc": "506 Carlton: No service between High Park Loop and College St at Lansdowne Ave due to an investigation.",
   "header": "506 Carlton: No service between"
+ },
+ "510 Spadina: Detour via College": {
+  "desc": "510 Spadina: Detour via College St, Bathurst St and Bathurst Station while we respond to a medical emergency.",
+  "header": "510 Spadina: Detour via College"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
