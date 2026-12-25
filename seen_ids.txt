@@ -28,7 +28,7 @@
   "header": "506 Carlton: Detour westbound vi"
  },
  "510 Spadina: No service between": {
-  "desc": "510 Spadina: No service between Spadina Station Streetcar Platform and Spadina Ave at College St South Side while we fix a mechanical problem.",
+  "desc": "510 Spadina: No service between Spadina Station Streetcar Platform and Spadina Ave at College St South Side while we fix a mechanical problem. Shuttle buses are running between Spadina Station Streetcar Platform and Spadina Ave at King St West.",
   "header": "510 Spadina: No service between"
  },
  "53 Steeles East: Detour via Maxo": {
