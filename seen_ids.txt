@@ -23,10 +23,6 @@
   "desc": "506 Carlton: Detour westbound via Parliament St, Dundas St E and Church St due to obstructed overhead wires.",
   "header": "506 Carlton: Detour westbound vi"
  },
- "510 Spadina: No service between": {
-  "desc": "510 Spadina: No service between Spadina Station Streetcar Platform and Spadina Ave at College St South Side while we fix a mechanical problem. Shuttle buses are running between Spadina Station Streetcar Platform and Spadina Ave at King St West.",
-  "header": "510 Spadina: No service between"
- },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
