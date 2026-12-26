@@ -7,6 +7,18 @@
   "desc": "129 Mccowan North: Detour southbound via Huntingwood Dr, Brimley Rd and Sheppard Ave E due to a collision.",
   "header": "129 Mccowan North: Detour southb"
  },
+ "130 Middlefield: Detour via Shep": {
+  "desc": "130 Middlefield: Detour via Sheppard Ave E, Brownspring Rd, Pitfield Rd and Mccowan Rd due to a collision.",
+  "header": "130 Middlefield: Detour via Shep"
+ },
+ "131 Nugget: Detour westbound via": {
+  "desc": "131 Nugget: Detour westbound via Sheppard Ave E, Brownspring Rd, Pitfield Rd and Mccowan Rd due to a collision.",
+  "header": "131 Nugget: Detour westbound via"
+ },
+ "169 Huntingwood: Detour eastboun": {
+  "desc": "169 Huntingwood: Detour eastbound via Sheppard Ave E, Brownspring Rd, Pitfield Rd and Mccowan Rd due to a collision.",
+  "header": "169 Huntingwood: Detour eastboun"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
