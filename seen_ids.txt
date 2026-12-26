@@ -1,4 +1,8 @@
 {
+ "102 Markham Rd: Detour northboun": {
+  "desc": "102 Markham Rd: Detour northbound via Mason Rd and Eglinton Ave E due to a collision.",
+  "header": "102 Markham Rd: Detour northboun"
+ },
  "107 Alness-Chesswood: Detour sou": {
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
