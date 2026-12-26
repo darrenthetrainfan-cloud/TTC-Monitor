@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "129 Mccowan North: Detour southb": {
+  "desc": "129 Mccowan North: Detour southbound via Huntingwood Dr, Brimley Rd and Sheppard Ave E due to a collision.",
+  "header": "129 Mccowan North: Detour southb"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -35,6 +39,10 @@
   "desc": "85 Sheppard East: Detour westbound via Mccowan Rd, Pitfield Rd, Brownspring Rd and Sheppard Ave E due to a collision.",
   "header": "85 Sheppard East: Detour westbou"
  },
+ "939 Finch Express: Detour eastbo": {
+  "desc": "939 Finch Express: Detour eastbound via Huntingwood Dr, Brimley Rd and Sheppard Ave E due to a collision.",
+  "header": "939 Finch Express: Detour eastbo"
+ },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
@@ -42,6 +50,10 @@
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
+ },
+ "Line 1 Yonge-University: Trains": {
+  "desc": "Line 1 Yonge-University: Bypass at Pioneer Village station due to a TPS investigation. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Trains"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
