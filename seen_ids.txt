@@ -11,10 +11,6 @@
   "desc": "20 Cliffside: Detour via Victoria Pk Station due to a collision.",
   "header": "20 Cliffside: Detour via Victori"
  },
- "23 Dawes: Detour via Victoria Pk": {
-  "desc": "23 Dawes: Detour via Victoria Pk Station due to a collision.",
-  "header": "23 Dawes: Detour via Victoria Pk"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -47,10 +43,6 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
- "64 Main: Detour via Main St, Dan": {
-  "desc": "64 Main: Detour via Main St, Danforth Ave and Victoria Pk Station due to a blocked road.",
-  "header": "64 Main: Detour via Main St, Dan"
- },
  "67 Pharmacy: Detour southbound v": {
   "desc": "67 Pharmacy: Detour southbound via St Clair Ave E, Victoria Park Ave and Victoria Pk Station due to police activity.",
   "header": "67 Pharmacy: Detour southbound v"
@@ -75,9 +67,17 @@
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
  },
+ "Line 1 Yonge-University: Delays": {
+  "desc": "Line 1 Yonge-University: Delays southbound at Yorkdale station due to an emergency alarm on board a train. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Delays"
+ },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
+ },
+ "Line 6 Finch West: Delays eastbo": {
+  "desc": "Line 6 Finch West: Delays eastbound at Milvan Rumike station while the maintainer fixes a mechanical issue. Thank you for your patience. Line 6 is owned by Metrolinx, maintained by Mosaic Transit Partners Maintenance and proudly operated by the TTC.",
+  "header": "Line 6 Finch West: Delays eastbo"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
