@@ -35,10 +35,6 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
- "96 Wilson: Detour via Woodbine A": {
-  "desc": "96 Wilson: Detour via Woodbine Ave, Downsview Park Blvd, Finch Ave W and 2a W Kingston Rd Ramp due to a collision.",
-  "header": "96 Wilson: Detour via Woodbine A"
- },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
