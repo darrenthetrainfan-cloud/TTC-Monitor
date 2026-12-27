@@ -46,5 +46,9 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
+ },
+ "Victoria Park: Elevator 14D2L ou": {
+  "desc": "Victoria Park: Elevator out of service between concourse and Line 2 westbound platform due to a technical problem.",
+  "header": "Victoria Park: Elevator 14D2L ou"
  }
 }
