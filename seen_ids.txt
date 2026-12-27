@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "23 Dawes: Detour via Victoria Pk": {
+  "desc": "23 Dawes: Detour via Victoria Pk Station due to a collision.",
+  "header": "23 Dawes: Detour via Victoria Pk"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -34,6 +38,10 @@
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
+ },
+ "64 Main: Detour via Main St, Dan": {
+  "desc": "64 Main: Detour via Main St, Danforth Ave and Victoria Pk Station due to a blocked road.",
+  "header": "64 Main: Detour via Main St, Dan"
  },
  "67 Pharmacy: Detour southbound v": {
   "desc": "67 Pharmacy: Detour southbound via St Clair Ave E, Victoria Park Ave and Victoria Pk Station due to police activity.",
