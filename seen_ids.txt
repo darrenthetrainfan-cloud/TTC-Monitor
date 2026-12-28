@@ -59,6 +59,10 @@
   "desc": "87 Cosburn: Detour via Cosburn Ave, Broadview Ave, Mortimer Ave and Pape Ave due to a Toronto fire investigation.",
   "header": "87 Cosburn: Detour via Cosburn A"
  },
+ "925 Don Mills Express: Detour vi": {
+  "desc": "925 Don Mills Express: Detour via Mortimer Ave, Pape Ave and Pape Station due to a Toronto fire investigation.",
+  "header": "925 Don Mills Express: Detour vi"
+ },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
