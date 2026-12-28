@@ -15,10 +15,6 @@
   "desc": "37 Islington: Detour northbound via Rexdale Blvd, Morning Star Dr and Humberwood Blvd due to a collision.",
   "header": "37 Islington: Detour northbound"
  },
- "39 Finch East: Detour westbound": {
-  "desc": "39 Finch East: Detour westbound via Bridletowne Crcl and Warden Ave due to a collision.",
-  "header": "39 Finch East: Detour westbound"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -46,10 +42,6 @@
  "90 Vaughan: Detour northbound vi": {
   "desc": "90 Vaughan: Detour northbound via Vaughan Rd, Glenholme Ave and Eglinton Ave W due to a collision.",
   "header": "90 Vaughan: Detour northbound vi"
- },
- "939 Finch Express: Detour westbo": {
-  "desc": "939 Finch Express: Detour westbound via Bridletowne Crcl and Warden Ave due to a collision.",
-  "header": "939 Finch Express: Detour westbo"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
