@@ -24,7 +24,7 @@
   "header": "504 King: Detour westbound via C"
  },
  "504 King: No service between Kin": {
-  "desc": "504 King: No service between King St East at Parliament St and Queen St East at Broadview Ave due to a Toronto fire investigation.",
+  "desc": "504 King: No service between King St East at Parliament St and Queen St East at Broadview Ave due to a Toronto fire investigation. Shuttle buses are running between Broadview Ave at Dundas St East and Broadview Ave at Gerrard St East.",
   "header": "504 King: No service between Kin"
  },
  "505 Dundas: No service between D": {
