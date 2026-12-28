@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "25 Don Mills: Detour via Mortime": {
-  "desc": "25 Don Mills: Detour via Mortimer Ave due to a Toronto fire investigation.",
-  "header": "25 Don Mills: Detour via Mortime"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -31,21 +27,9 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
- "62 Mortimer: Detour via Pape Ave": {
-  "desc": "62 Mortimer: Detour via Pape Ave and Pape Station. Due to a Toronto fire investigation.",
-  "header": "62 Mortimer: Detour via Pape Ave"
- },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "8 Broadview: Detour via O'connor": {
-  "desc": "8 Broadview: Detour via O'connor Dr and Pape Station. Due to a Toronto fire investigation.",
-  "header": "8 Broadview: Detour via O'connor"
- },
- "925 Don Mills Express: Detour vi": {
-  "desc": "925 Don Mills Express: Detour via Mortimer Ave, Pape Ave and Pape Station. Due to a Toronto fire investigation.",
-  "header": "925 Don Mills Express: Detour vi"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
