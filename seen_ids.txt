@@ -23,10 +23,6 @@
   "desc": "506 Carlton: Detour westbound via Parliament St, Dundas St E and Church St due to obstructed overhead wires.",
   "header": "506 Carlton: Detour westbound vi"
  },
- "510 Spadina: Detour via College": {
-  "desc": "510 Spadina: Detour via College St, Bathurst St and Bathurst Station while we respond to a medical emergency.",
-  "header": "510 Spadina: Detour via College"
- },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
