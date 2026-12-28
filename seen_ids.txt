@@ -47,6 +47,10 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
+ "62 Mortimer: Detour via Pape Ave": {
+  "desc": "62 Mortimer: Detour via Pape Ave and Pape Station due to a Toronto fire investigation.",
+  "header": "62 Mortimer: Detour via Pape Ave"
+ },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
