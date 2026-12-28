@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "300 Bloor-Danforth: Detour eastb": {
+  "desc": "300 Bloor-Danforth: Detour eastbound via Parliament St, Gerrard St E, Jones Ave and Danforth Ave due to a Toronto fire investigation.",
+  "header": "300 Bloor-Danforth: Detour eastb"
+ },
  "300 Bloor-Danforth: Detour westb": {
   "desc": "300 Bloor-Danforth: Detour westbound via Ellerbeck St, Pretoria Ave, Cambridge Ave and Danforth Ave due to a Toronto fire investigation.",
   "header": "300 Bloor-Danforth: Detour westb"
