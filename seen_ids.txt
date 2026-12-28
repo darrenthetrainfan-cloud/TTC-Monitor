@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "120 Calvington: Detour via Calvi": {
-  "desc": "120 Calvington: Detour via Calvington Dr, Exbury Rd and Jane St due to a collision.",
-  "header": "120 Calvington: Detour via Calvi"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -50,10 +46,6 @@
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
- },
- "Line 6 Finch West: No service be": {
-  "desc": "Line 6 Finch West: No service between Norfinch Oakdale and Driftwood stations due to a security incident. Shuttle buses are on the way. Thank you for your patience.",
-  "header": "Line 6 Finch West: No service be"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
