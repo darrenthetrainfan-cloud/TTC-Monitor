@@ -7,9 +7,17 @@
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
  },
+ "304 King: No service between Kin": {
+  "desc": "304 King: No service between King St East at Parliament St and Queen St East at Broadview Ave due to a Toronto fire investigation.",
+  "header": "304 King: No service between Kin"
+ },
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
+ },
+ "305 Dundas: No service between D": {
+  "desc": "305 Dundas: No service between Dundas St East at Parliament St and Broadview Station at Bay 6 due to a Toronto fire investigation.",
+  "header": "305 Dundas: No service between D"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
