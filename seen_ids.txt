@@ -3,18 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "129 Mccowan North: No service be": {
-  "desc": "129 Mccowan North: No service between Tara Mooregate and Ellesmere while we respond to a security incident.",
-  "header": "129 Mccowan North: No service be"
- },
- "131 Nugget: No service between T": {
-  "desc": "131 Nugget: No service between Tara Mooregate and Ellesmere while we respond to a security incident.",
-  "header": "131 Nugget: No service between T"
- },
- "133 Neilson: No service between": {
-  "desc": "133 Neilson: No service between Tara Mooregate and Ellesmere while we respond to a security incident.",
-  "header": "133 Neilson: No service between"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -26,10 +14,6 @@
  "37 Islington: Detour northbound": {
   "desc": "37 Islington: Detour northbound via Rexdale Blvd, Morning Star Dr and Humberwood Blvd due to a collision.",
   "header": "37 Islington: Detour northbound"
- },
- "38 Highland Creek: No service be": {
-  "desc": "38 Highland Creek: No service between Tara Mooregate and Ellesmere while we respond to a security incident.",
-  "header": "38 Highland Creek: No service be"
  },
  "39 Finch East: Detour westbound": {
   "desc": "39 Finch East: Detour westbound via Bridletowne Crcl and Warden Ave due to a collision.",
@@ -62,10 +46,6 @@
  "90 Vaughan: Detour northbound vi": {
   "desc": "90 Vaughan: Detour northbound via Vaughan Rd, Glenholme Ave and Eglinton Ave W due to a collision.",
   "header": "90 Vaughan: Detour northbound vi"
- },
- "903 Kennedy-Progress Express: No": {
-  "desc": "903 Kennedy-Progress Express: No service between Tara Mooregate and Ellesmere while we respond to a security incident.",
-  "header": "903 Kennedy-Progress Express: No"
  },
  "939 Finch Express: Detour westbo": {
   "desc": "939 Finch Express: Detour westbound via Bridletowne Crcl and Warden Ave due to a collision.",
