@@ -43,10 +43,6 @@
   "desc": "8 Broadview: Detour via O'connor Dr and Pape Station. Due to a Toronto fire investigation.",
   "header": "8 Broadview: Detour via O'connor"
  },
- "87 Cosburn: Detour via Cosburn A": {
-  "desc": "87 Cosburn: Detour via Cosburn Ave, Broadview Ave, Mortimer Ave, Pape Ave and Pape Station due to a Toronto fire investigation.",
-  "header": "87 Cosburn: Detour via Cosburn A"
- },
  "925 Don Mills Express: Detour vi": {
   "desc": "925 Don Mills Express: Detour via Mortimer Ave, Pape Ave and Pape Station. Due to a Toronto fire investigation.",
   "header": "925 Don Mills Express: Detour vi"
