@@ -16,6 +16,10 @@
   "header": "501 Queen: Detour eastbound via"
  },
  "501 Queen: No service between Qu": {
+  "desc": "501 Queen: No service between Queen St East at Neville Park Blvd and Queen St East at Kingston Rd while we respond to a medical emergency.",
+  "header": "501 Queen: No service between Qu"
+ },
+ "501 Queen: No service between Qu #2": {
   "desc": "501 Queen: No service between Queen St West at Roncesvalles Ave and Humber Loop at the Queensway due to a blocked track.",
   "header": "501 Queen: No service between Qu"
  },
