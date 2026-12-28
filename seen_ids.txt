@@ -7,14 +7,6 @@
   "desc": "25 Don Mills: Detour via Mortimer Ave and Pape Ave due to a Toronto fire investigation.",
   "header": "25 Don Mills: Detour via Mortime"
  },
- "300 Bloor-Danforth: Detour eastb": {
-  "desc": "300 Bloor-Danforth: Detour eastbound via Parliament St, Gerrard St E, Jones Ave and Danforth Ave due to a Toronto fire investigation.",
-  "header": "300 Bloor-Danforth: Detour eastb"
- },
- "300 Bloor-Danforth: Detour westb": {
-  "desc": "300 Bloor-Danforth: Detour westbound via Jones Ave, Gerrard St E, Parliament St and Bloor St E due to a Toronto fire investigation.",
-  "header": "300 Bloor-Danforth: Detour westb"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
