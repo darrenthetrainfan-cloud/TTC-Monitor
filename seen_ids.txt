@@ -8,7 +8,7 @@
   "header": "300 Bloor-Danforth: Detour eastb"
  },
  "300 Bloor-Danforth: Detour westb": {
-  "desc": "300 Bloor-Danforth: Detour westbound via Ellerbeck St, Pretoria Ave, Cambridge Ave and Danforth Ave due to a Toronto fire investigation.",
+  "desc": "300 Bloor-Danforth: Detour westbound via Jones Ave, Gerrard St E, Parliament St and Bloor St E due to a Toronto fire investigation.",
   "header": "300 Bloor-Danforth: Detour westb"
  },
  "301 Queen: No service near Lake": {
