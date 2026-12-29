@@ -3,6 +3,14 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "109 Ranee: Buses are not stoppin": {
+  "desc": "109 Ranee: Bypass near Cedarvale Station at Bus Bay 4 while we respond to a security incident.",
+  "header": "109 Ranee: Buses are not stoppin"
+ },
+ "164 Castlefield: Buses are not s": {
+  "desc": "164 Castlefield: Bypass near Cedarvale Station at Bus Bay 4 while we respond to a security incident.",
+  "header": "164 Castlefield: Buses are not s"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -10,6 +18,10 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
+ },
+ "34 Eglinton: Buses are not stopp": {
+  "desc": "34 Eglinton: Bypass near Cedarvale Station at Bus Bay 4 while we respond to a security incident.",
+  "header": "34 Eglinton: Buses are not stopp"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -39,6 +51,10 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
+ "63 Ossington: Buses are not stop": {
+  "desc": "63 Ossington: Bypass near Cedarvale Station at Bus Bay 4 while we respond to a security incident.",
+  "header": "63 Ossington: Buses are not stop"
+ },
  "63 Ossington: Detour northbound": {
   "desc": "63 Ossington: Detour northbound via King St W, Strachan Ave and Queen St W due to a collision.",
   "header": "63 Ossington: Detour northbound"
@@ -46,6 +62,10 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
+ },
+ "90 Vaughan: Buses are not stoppi": {
+  "desc": "90 Vaughan: Bypass near Cedarvale Station at Bus Bay 4 while we respond to a security incident.",
+  "header": "90 Vaughan: Buses are not stoppi"
  },
  "94A Wellesley: Buses are not sto": {
   "desc": "94A Wellesley: Bypass near Wellesley Station at Bus Bay 1 while we respond to a medical emergency.",
