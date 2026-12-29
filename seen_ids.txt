@@ -23,10 +23,6 @@
   "desc": "506 Carlton: Detour westbound via Parliament St, Dundas St E and Church St due to obstructed overhead wires.",
   "header": "506 Carlton: Detour westbound vi"
  },
- "52 Lawrence West: Detour via Der": {
-  "desc": "52 Lawrence West: Detour via Derry Rd E, Hull and Airport Rd due to a collision.",
-  "header": "52 Lawrence West: Detour via Der"
- },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
