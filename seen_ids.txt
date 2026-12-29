@@ -47,6 +47,14 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
+ "94A Wellesley: Buses are not sto": {
+  "desc": "94A Wellesley: Bypass near Wellesley Station at Bus Bay 1 while we respond to a medical emergency.",
+  "header": "94A Wellesley: Buses are not sto"
+ },
+ "94B Wellesley: Detour via Yonge": {
+  "desc": "94B Wellesley: Detour via Yonge St, Isabella St and Church St while we respond to a medical emergency.",
+  "header": "94B Wellesley: Detour via Yonge"
+ },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
@@ -59,9 +67,17 @@
   "desc": "Keele: Elevator out of service between Keele St entrance and bus platform to Line 2 Kipling (Westbound) while we perform maintenance.",
   "header": "Keele: Elevator 9B1L out of serv"
  },
+ "Line 1 Yonge-University: Trains": {
+  "desc": "Line 1 Yonge-University: Bypass at Cedarvale station due to a security incident. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Trains"
+ },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
+ },
+ "Line 5 Eglinton: Trains are not": {
+  "desc": "Line 5 Eglinton: Bypass at Cedarvale station due to a TPS investigation. Thank you for your patience.",
+  "header": "Line 5 Eglinton: Trains are not"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
