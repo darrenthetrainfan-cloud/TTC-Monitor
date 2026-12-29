@@ -15,17 +15,9 @@
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
- "504 King: Detour eastbound via Q": {
-  "desc": "504 King: Detour eastbound via Queen St W, Spadina Ave and King St W due to a collision.",
-  "header": "504 King: Detour eastbound via Q"
- },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
- },
- "504 King: Detour westbound via S": {
-  "desc": "504 King: Detour westbound via Spadina Ave and Queen St W due to a collision.",
-  "header": "504 King: Detour westbound via S"
  },
  "505 Dundas: Detour via College S": {
   "desc": "505 Dundas: Detour via College St and Spadina Ave while we respond to a medical emergency.",
@@ -38,10 +30,6 @@
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
- },
- "63 Ossington: Detour northbound": {
-  "desc": "63 Ossington: Detour northbound via King St W, Strachan Ave and Queen St W due to a collision.",
-  "header": "63 Ossington: Detour northbound"
  },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
