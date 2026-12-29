@@ -7,6 +7,14 @@
   "desc": "171 Mount Dennis: Detour northbound via Lambton Ave, Weston Rd and Black Creek Dr due to a Toronto fire investigation.",
   "header": "171 Mount Dennis: Detour northbo"
  },
+ "171 Mount Dennis: Detour southbo": {
+  "desc": "171 Mount Dennis: Detour southbound via Weston Rd, Lambton Ave and Rockcliffe Blvd due to a Toronto fire investigation.",
+  "header": "171 Mount Dennis: Detour southbo"
+ },
+ "171 Mount Dennis: Detour southbo #2": {
+  "desc": "171 Mount Dennis: Detour southbound via Weston Rd, Lambton Ave and Rockcliffe Blvd due to a Toronto fire investigation.",
+  "header": "171 Mount Dennis: Detour southbo"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
