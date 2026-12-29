@@ -31,6 +31,14 @@
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
  },
+ "504 King: No service between Dun": {
+  "desc": "504 King: No service between Dundas West Station at Bay 4 and Roncesvalles Ave at Queen St West while we fix a mechanical problem. Shuttle buses are on the way.",
+  "header": "504 King: No service between Dun"
+ },
+ "505 Dundas: No service between D": {
+  "desc": "505 Dundas: No service between Dundas West Station at Bay 5 and Dundas St West at Lansdowne Ave while we fix a mechanical problem.",
+  "header": "505 Dundas: No service between D"
+ },
  "506 Carlton: Detour westbound vi": {
   "desc": "506 Carlton: Detour westbound via Parliament St, Dundas St E and Church St due to obstructed overhead wires.",
   "header": "506 Carlton: Detour westbound vi"
