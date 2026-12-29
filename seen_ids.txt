@@ -35,14 +35,6 @@
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
  },
- "94A Wellesley: Buses are not sto": {
-  "desc": "94A Wellesley: Bypass near Wellesley Station at Bus Bay 1 while we respond to a medical emergency.",
-  "header": "94A Wellesley: Buses are not sto"
- },
- "94B Wellesley: Detour via Yonge": {
-  "desc": "94B Wellesley: Detour via Yonge St, Isabella St and Church St while we respond to a medical emergency.",
-  "header": "94B Wellesley: Detour via Yonge"
- },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
@@ -62,9 +54,5 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
- },
- "Sherbourne: Elevator 4D1L out of": {
-  "desc": "Sherbourne: Elevator out of service between Sherbourne Street entrance, concourse and Line 2 Kennedy (eastbound) while we perform maintenance.",
-  "header": "Sherbourne: Elevator 4D1L out of"
  }
 }
