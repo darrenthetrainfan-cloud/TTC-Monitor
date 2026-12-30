@@ -16,8 +16,12 @@
   "header": "501 Queen: Detour eastbound via"
  },
  "501 Queen: Detour via Gerrard St": {
-  "desc": "501 Queen: Detour via Gerrard St E and Parliament St while we complete track work.",
+  "desc": "501 Queen: Detour via Gerrard St E and Parliament St due to a watermain break.",
   "header": "501 Queen: Detour via Gerrard St"
+ },
+ "504 King: Detour via Dundas St E": {
+  "desc": "504 King: Detour via Dundas St E and Parliament St due to a watermain break.",
+  "header": "504 King: Detour via Dundas St E"
  },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
@@ -46,10 +50,6 @@
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
- },
- "Line 2 Bloor-Danforth: Delays be": {
-  "desc": "Line 2 Bloor-Danforth: Delays between Kipling and Keele stations while we fix a signal problem. Shuttle buses are running between Kipling and Keele. Thank you for your patience.",
-  "header": "Line 2 Bloor-Danforth: Delays be"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
