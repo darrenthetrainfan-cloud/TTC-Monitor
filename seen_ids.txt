@@ -19,6 +19,10 @@
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
+ "504 King: Detour via Parliament": {
+  "desc": "504 King: Detour via Parliament St, Dundas St E and Broadview Ave due to a security incident.",
+  "header": "504 King: Detour via Parliament"
+ },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
   "header": "504 King: Detour westbound via C"
@@ -26,6 +30,10 @@
  "505 Dundas: Detour via College S": {
   "desc": "505 Dundas: Detour via College St and Spadina Ave while we respond to a medical emergency.",
   "header": "505 Dundas: Detour via College S"
+ },
+ "505 Dundas: Detour via Parliamen": {
+  "desc": "505 Dundas: Detour via Parliament St, Gerrard St E and Broadview Ave due to a security incident.",
+  "header": "505 Dundas: Detour via Parliamen"
  },
  "506 Carlton: Detour westbound vi": {
   "desc": "506 Carlton: Detour westbound via Parliament St, Dundas St E and Church St due to obstructed overhead wires.",
