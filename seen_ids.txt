@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "129 Mccowan North: Detour northb": {
-  "desc": "129 Mccowan North: Detour northbound via Fourteenth St, Kennedy Rd and S Unionville Ave due to a collision.",
-  "header": "129 Mccowan North: Detour northb"
- },
  "21 Brimley: Detour southbound vi": {
   "desc": "21 Brimley: Detour southbound via Dorcot Ave, Midland Ave and Lawrence Ave E due to a collision.",
   "header": "21 Brimley: Detour southbound vi"
