@@ -43,6 +43,10 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
+ "78 St Andrews: Detour via The Li": {
+  "desc": "78 St Andrews: Detour via The Links Rd, Old Yonge St and Upper Canada Dr due to a blocked road.",
+  "header": "78 St Andrews: Detour via The Li"
+ },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
@@ -50,6 +54,10 @@
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
+ },
+ "Cedarvale: Elevator ELV02-B out": {
+  "desc": "Cedarvale: Elevator out of service between Line 5 platform, Line 1 northbound platform/east concourse, and upper concourse while we perform maintenance.",
+  "header": "Cedarvale: Elevator ELV02-B out"
  },
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
