@@ -62,5 +62,9 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
+ },
+ "Wellesley: Elevator 12Y1L out of": {
+  "desc": "Wellesley: Elevator out of service between Wellesley St entrance to Line 1 southbound platform while we perform maintenance.",
+  "header": "Wellesley: Elevator 12Y1L out of"
  }
 }
