@@ -11,10 +11,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "35 Jane: Detour southbound via W": {
-  "desc": "35 Jane: Detour southbound via Weston Rd due to a collision.",
-  "header": "35 Jane: Detour southbound via W"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
@@ -42,10 +38,6 @@
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
- },
- "73 Royal York: Detour via Eglint": {
-  "desc": "73 Royal York: Detour via Eglinton Ave W due to a collision.",
-  "header": "73 Royal York: Detour via Eglint"
  },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
