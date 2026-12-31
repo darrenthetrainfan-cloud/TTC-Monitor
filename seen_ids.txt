@@ -7,10 +7,6 @@
   "desc": "113 Danforth: Detour via Main St, Gerrard St E and Victoria Park Ave due to a Toronto fire investigation.",
   "header": "113 Danforth: Detour via Main St"
  },
- "20 Cliffside: Detour via Main St": {
-  "desc": "20 Cliffside: Detour via Main St, Gerrard St E and Victoria Ave E due to a Toronto fire investigation.",
-  "header": "20 Cliffside: Detour via Main St"
- },
  "23 Dawes: Detour via Main St, Ge": {
   "desc": "23 Dawes: Detour via Main St, Gerrard St E and Victoria Park Ave due to a Toronto fire investigation.",
   "header": "23 Dawes: Detour via Main St, Ge"
@@ -46,10 +42,6 @@
  "506 Carlton: Detour westbound vi": {
   "desc": "506 Carlton: Detour westbound via Parliament St, Dundas St E and Church St due to obstructed overhead wires.",
   "header": "506 Carlton: Detour westbound vi"
- },
- "507 Long Branch: No service betw": {
-  "desc": "507 Long Branch: No service between Lake Shore Blvd West at Kipling Ave and Lake Shore Blvd West at Long Branch Ave while we respond to a medical emergency.",
-  "header": "507 Long Branch: No service betw"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
