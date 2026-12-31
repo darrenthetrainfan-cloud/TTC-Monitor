@@ -7,10 +7,6 @@
   "desc": "114 Queens Quay East: Detour eastbound via Yonge St, Lakeshore Blvd E and Lower Jarvis St due to a blocked road.",
   "header": "114 Queens Quay East: Detour eas"
  },
- "114 Queens Quay East: Detour eas #2": {
-  "desc": "114 Queens Quay East: Detour eastbound via Yonge St, Lakeshore Blvd E and Lower Jarvis St due to a blocked road.",
-  "header": "114 Queens Quay East: Detour eas"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
