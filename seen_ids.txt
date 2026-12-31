@@ -3,18 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "129 Mccowan North: Detour northb": {
-  "desc": "129 Mccowan North: Detour northbound via Milner Ave, Markham Rd and Sheppard Ave E due to a Toronto fire investigation.",
-  "header": "129 Mccowan North: Detour northb"
- },
- "131 Nugget: Detour eastbound via": {
-  "desc": "131 Nugget: Detour eastbound via Milner Ave, Markham Rd and Sheppard Ave E due to a Toronto fire investigation.",
-  "header": "131 Nugget: Detour eastbound via"
- },
- "169 Huntingwood: Detour westboun": {
-  "desc": "169 Huntingwood: Detour westbound via Milner Ave, Scunthorpe Rd and Sheppard Ave E due to a collision.",
-  "header": "169 Huntingwood: Detour westboun"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -54,10 +42,6 @@
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
- },
- "939 Finch Express: Detour westbo": {
-  "desc": "939 Finch Express: Detour westbound via Milner Ave, Markham Rd and Sheppard Ave E due to a collision.",
-  "header": "939 Finch Express: Detour westbo"
  },
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
