@@ -31,10 +31,6 @@
   "desc": "501 Queen: Detour via Parliament St, Gerrard St E and Coxwell Ave due to a watermain break.",
   "header": "501 Queen: Detour via Parliament"
  },
- "504 King: Detour eastbound via S": {
-  "desc": "504 King: Detour eastbound via Spadina Ave, Adelaide St W and Church St due to a blocked track.",
-  "header": "504 King: Detour eastbound via S"
- },
  "504 King: Detour via Parliament": {
   "desc": "504 King: Detour via Parliament St, Dundas St E and Broadview Ave due to a watermain break.",
   "header": "504 King: Detour via Parliament"
