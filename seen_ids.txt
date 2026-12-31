@@ -15,10 +15,6 @@
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
- "501 Queen: Detour via Gerrard St": {
-  "desc": "501 Queen: Detour via Gerrard St E and Parliament St due to a watermain break.",
-  "header": "501 Queen: Detour via Gerrard St"
- },
  "504 King: Detour via Dundas St E": {
   "desc": "504 King: Detour via Dundas St E and Parliament St due to a watermain break.",
   "header": "504 King: Detour via Dundas St E"
@@ -46,10 +42,6 @@
  "Cedarvale: Elevator 06-ELV-B out": {
   "desc": "Cedarvale: Elevator out of service between platform and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator 06-ELV-B out"
- },
- "Don Mills: Elevator 61P1L out of": {
-  "desc": "Don Mills: Elevator out of service between Sheppard Ave E north side entrance and concourse due to a technical problem.",
-  "header": "Don Mills: Elevator 61P1L out of"
  },
  "Forest Hill: Elevator ELV02-B ou": {
   "desc": "Forest Hill: Elevator out of service between Eglinton Avenue north east side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 31, 2026.",
