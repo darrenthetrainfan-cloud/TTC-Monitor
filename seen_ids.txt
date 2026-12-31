@@ -51,6 +51,14 @@
   "desc": "Cedarvale: Elevator out of service between Line 5 platform, Line 1 northbound platform/east concourse, and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator ELV02-B out"
  },
+ "Don Mills: Elevator 61P1L out of": {
+  "desc": "Don Mills: Elevator out of service between Sheppard Ave E north side entrance and concourse due to a technical problem.",
+  "header": "Don Mills: Elevator 61P1L out of"
+ },
+ "Dufferin: Elevator 6B1L out of s": {
+  "desc": "Dufferin: Elevator out of service between Dufferin St west side entrance and concourse while we perform maintenance.",
+  "header": "Dufferin: Elevator 6B1L out of s"
+ },
  "Forest Hill: Elevator ELV02-B ou": {
   "desc": "Forest Hill: Elevator out of service between Eglinton Avenue north east side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 31, 2026.",
   "header": "Forest Hill: Elevator ELV02-B ou"
