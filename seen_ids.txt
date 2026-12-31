@@ -47,6 +47,10 @@
   "desc": "506 Carlton: Detour westbound via Parliament St, Dundas St E and Church St due to obstructed overhead wires.",
   "header": "506 Carlton: Detour westbound vi"
  },
+ "507 Long Branch: No service betw": {
+  "desc": "507 Long Branch: No service between Lake Shore Blvd West at Kipling Ave and Lake Shore Blvd West at Long Branch Ave while we respond to a medical emergency.",
+  "header": "507 Long Branch: No service betw"
+ },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
@@ -74,5 +78,13 @@
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
   "header": "Please look both ways"
+ },
+ "Victoria Park: Elevator 14D1L ou": {
+  "desc": "Victoria Park: Elevator out of service between overpass, Victoria Park Ave entrance and concourse while we perform maintenance.",
+  "header": "Victoria Park: Elevator 14D1L ou"
+ },
+ "Victoria Park: Elevator 14D1L ou #2": {
+  "desc": "Victoria Park: Elevator out of service between overpass, Victoria Park Ave entrance and concourse while we perform maintenance.",
+  "header": "Victoria Park: Elevator 14D1L ou"
  }
 }
