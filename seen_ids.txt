@@ -55,6 +55,10 @@
   "desc": "Cedarvale: Elevator out of service between Line 5 platform, Line 1 northbound platform/east concourse, and upper concourse while we perform maintenance.",
   "header": "Cedarvale: Elevator ELV02-B out"
  },
+ "Forest Hill: Elevator ELV02-B ou": {
+  "desc": "Forest Hill: Elevator out of service between Eglinton Avenue north east side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 31, 2026.",
+  "header": "Forest Hill: Elevator ELV02-B ou"
+ },
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
