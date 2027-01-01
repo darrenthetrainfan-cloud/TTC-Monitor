@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "301 Queen: Delays between Queen": {
+  "desc": "301 Queen: Delays between Queen St West at University Ave - Osgoode Station and Queen St West at Spadina Ave due to traffic congestion.",
+  "header": "301 Queen: Delays between Queen"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -10,10 +14,6 @@
  "305 Dundas: Detour eastbound via": {
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
- },
- "501 Queen: Delays between Queen": {
-  "desc": "501 Queen: Delays between Queen St West at University Ave - Osgoode Station and Queen St West at Spadina Ave due to traffic congestion.",
-  "header": "501 Queen: Delays between Queen"
  },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
@@ -46,6 +46,10 @@
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
+ },
+ "Line 1 Yonge-University: Delays": {
+  "desc": "Line 1 Yonge-University: Delays northbound at Bloor-Yonge station due to a TPS investigation. Thank you for your patience.",
+  "header": "Line 1 Yonge-University: Delays"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
