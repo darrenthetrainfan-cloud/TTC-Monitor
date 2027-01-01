@@ -35,6 +35,10 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
+ "68 Warden: Detour southbound via": {
+  "desc": "68 Warden: Detour southbound via Sheppard Ave E, Birchmount Rd, Cass Ave and Warden Ave due to a collision.",
+  "header": "68 Warden: Detour southbound via"
+ },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
@@ -46,6 +50,10 @@
  "Have proof of payment ready for": {
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
+ },
+ "Line 2 Bloor-Danforth: Delays ea": {
+  "desc": "Line 2 Bloor-Danforth: Delays eastbound at Bay station due to an emergency alarm on board a train. Thank you for your patience.",
+  "header": "Line 2 Bloor-Danforth: Delays ea"
  },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
