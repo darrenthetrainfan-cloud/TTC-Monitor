@@ -47,13 +47,13 @@
   "desc": "Have proof of payment ready for inspection.",
   "header": "Have proof of payment ready for"
  },
- "Line 2 Bloor-Danforth: No servic": {
-  "desc": "Line 2 Bloor-Danforth: No service between Warden and Kennedy stations while we fix a signal problem. Thank you for your patience.",
-  "header": "Line 2 Bloor-Danforth: No servic"
- },
  "Line 2 Bloor-Danforth: Trains ar": {
   "desc": "Line 2 Bloor-Danforth: Bypass eastbound at Broadview station due to a security incident. Thank you for your patience.",
   "header": "Line 2 Bloor-Danforth: Trains ar"
+ },
+ "Line 6 Finch West: Delays westbo": {
+  "desc": "Line 6 Finch West: Delays westbound at Stevenson station while the maintainer fixes a mechanical issue. Thank you for your patience. Line 6 is owned by Metrolinx, maintained by Mosaic Transit Partners Maintenance and proudly operated by the TTC.",
+  "header": "Line 6 Finch West: Delays westbo"
  },
  "Please look both ways": {
   "desc": "Please look both ways for cyclists before exiting.",
