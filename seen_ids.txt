@@ -19,10 +19,6 @@
   "desc": "352 Lawrence West: Detour westbound via Skyview Cres, Galaxy Blvd, International Blvd and Carlingview Dr due to a collision.",
   "header": "352 Lawrence West: Detour westbo"
  },
- "352 Lawrence West: Detour westbo #2": {
-  "desc": "352 Lawrence West: Detour westbound via Skyway Ave, Galaxy Blvd, International Blvd and Carlingview Dr due to a collision.",
-  "header": "352 Lawrence West: Detour westbo"
- },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
