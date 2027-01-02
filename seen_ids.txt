@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "114 Queens Quay East: Detour via": {
+  "desc": "114 Queens Quay East: Detour via Carlaw Ave, Lakeshore Blvd E and Don Roadway due to a collision.",
+  "header": "114 Queens Quay East: Detour via"
+ },
  "162 Lawrence-Donway: Detour via": {
   "desc": "162 Lawrence-Donway: Detour via St Edmunds Dr, Lympstone Ave and Yonge St due to a blocked road.",
   "header": "162 Lawrence-Donway: Detour via"
