@@ -3,6 +3,10 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
+ "162 Lawrence-Donway: Detour via": {
+  "desc": "162 Lawrence-Donway: Detour via St Edmunds Dr, Lympstone Ave and Yonge St due to a blocked road.",
+  "header": "162 Lawrence-Donway: Detour via"
+ },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
