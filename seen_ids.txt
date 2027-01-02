@@ -43,6 +43,10 @@
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
   "header": "53 Steeles East: Detour via Maxo"
  },
+ "72 Pape: Detour via Commissioner": {
+  "desc": "72 Pape: Detour via Commissioners St and Lake Shore Blvd E due to a collision.",
+  "header": "72 Pape: Detour via Commissioner"
+ },
  "79 Scarlett Rd: Detour northboun": {
   "desc": "79 Scarlett Rd: Detour northbound via Runnymede Rd, St Clair Ave W and Castleton Ave due to construction.",
   "header": "79 Scarlett Rd: Detour northboun"
