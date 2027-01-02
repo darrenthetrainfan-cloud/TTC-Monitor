@@ -4,7 +4,11 @@
   "header": "107 Alness-Chesswood: Detour sou"
  },
  "300 Bloor-Danforth: Detour westb": {
-  "desc": "300 Bloor-Danforth: Detour westbound via Ellerbeck St, Erindale Ave and Broadview Ave due to a blocked road.",
+  "desc": "300 Bloor-Danforth: Detour westbound via Falmouth Ave and Danforth Rd due to a collision.",
+  "header": "300 Bloor-Danforth: Detour westb"
+ },
+ "300 Bloor-Danforth: Detour westb #2": {
+  "desc": "300 Bloor-Danforth: Detour westbound via Ellerbeck St, Erindale Ave and Broadview Ave due to a watermain break.",
   "header": "300 Bloor-Danforth: Detour westb"
  },
  "301 Queen: No service near Lake": {
