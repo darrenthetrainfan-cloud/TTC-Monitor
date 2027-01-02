@@ -15,6 +15,10 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
+ "352 Lawrence West: Detour westbo": {
+  "desc": "352 Lawrence West: Detour westbound via Skyview Cres, International Blvd and Carlingview Dr due to a collision.",
+  "header": "352 Lawrence West: Detour westbo"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
