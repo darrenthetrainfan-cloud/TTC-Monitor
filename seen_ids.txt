@@ -3,10 +3,6 @@
   "desc": "107 Alness-Chesswood: Detour southbound via York University Busway, Leitch Ave and Murray Ross Pkwy due to a collision.",
   "header": "107 Alness-Chesswood: Detour sou"
  },
- "121 Esplanade-River: Detour east": {
-  "desc": "121 Esplanade-River: Detour eastbound via Wyatt, Sumach St and Oak St due to a collision.",
-  "header": "121 Esplanade-River: Detour east"
- },
  "301 Queen: No service near Lake": {
   "desc": "301 Queen: No service near Lake Shore Blvd West at Kipling Ave while we respond to a medical emergency.",
   "header": "301 Queen: No service near Lake"
@@ -30,6 +26,10 @@
  "506 Carlton: Detour westbound vi": {
   "desc": "506 Carlton: Detour westbound via Parliament St, Dundas St E and Church St due to obstructed overhead wires.",
   "header": "506 Carlton: Detour westbound vi"
+ },
+ "510 Spadina: Detour northbound v": {
+  "desc": "510 Spadina: Detour northbound via Queens Quay W, Bathurst St and King St W due to a blocked track.",
+  "header": "510 Spadina: Detour northbound v"
  },
  "53 Steeles East: Detour via Maxo": {
   "desc": "53 Steeles East: Detour via Maxome Ave, Newton Dr and Bayview Ave due to construction.",
