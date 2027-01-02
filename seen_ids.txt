@@ -15,10 +15,6 @@
   "desc": "305 Dundas: Detour eastbound via Parliament St and Gerrard St E while we respond to a medical emergency.",
   "header": "305 Dundas: Detour eastbound via"
  },
- "341 Keele: Detour via Weston Rd,": {
-  "desc": "341 Keele: Detour via Weston Rd, Black Creek Dr and Eglinton Ave W due to downed hydro wires.",
-  "header": "341 Keele: Detour via Weston Rd,"
- },
  "352 Lawrence West: Detour westbo": {
   "desc": "352 Lawrence West: Detour westbound via Skyview Cres, Galaxy Blvd, International Blvd and Carlingview Dr due to a collision.",
   "header": "352 Lawrence West: Detour westbo"
@@ -27,13 +23,17 @@
   "desc": "352 Lawrence West: Detour westbound via Skyway Ave, Galaxy Blvd, International Blvd and Carlingview Dr due to a collision.",
   "header": "352 Lawrence West: Detour westbo"
  },
+ "41 Keele: Detour via Rogers Rd,": {
+  "desc": "41 Keele: Detour via Rogers Rd, Weston Rd, Black Creek Dr, Eglinton Ave W and Trethewey Dr due to a blocked road.",
+  "header": "41 Keele: Detour via Rogers Rd,"
+ },
  "501 Queen: Detour eastbound via": {
   "desc": "501 Queen: Detour eastbound via King St E and Church St while we deal with an operational problem.",
   "header": "501 Queen: Detour eastbound via"
  },
- "504 King: Detour eastbound via B": {
-  "desc": "504 King: Detour eastbound via Bathurst St, Queens Quay W and Spadina Ave due to a Toronto Police investigation.",
-  "header": "504 King: Detour eastbound via B"
+ "504 King: Detour via Bathurst St": {
+  "desc": "504 King: Detour via Bathurst St, Queens Quay W and Spadina Ave due to a Toronto Police investigation.",
+  "header": "504 King: Detour via Bathurst St"
  },
  "504 King: Detour westbound via C": {
   "desc": "504 King: Detour westbound via Church St, Richmond St E, York St, Queen St E and Spadina Ave due to a collision.",
