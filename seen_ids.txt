@@ -16,7 +16,7 @@
   "header": "305 Dundas: Detour eastbound via"
  },
  "352 Lawrence West: Detour westbo": {
-  "desc": "352 Lawrence West: Detour westbound via Skyview Cres, International Blvd and Carlingview Dr due to a collision.",
+  "desc": "352 Lawrence West: Detour westbound via Skyview Cres, Galaxy Blvd, International Blvd and Carlingview Dr due to a collision.",
   "header": "352 Lawrence West: Detour westbo"
  },
  "501 Queen: Detour eastbound via": {
